@@ -1,5 +1,127 @@
 const strikeData = [
   {
+    "date": "20.11.2026",
+    "lat": 54.9614,
+    "lng": 33.2797,
+    "distance": 407,
+    "ru": {
+      "region": "Смоленская область, Дорогобужский район (пгт Верхнеднепровский)",
+      "target": "Химзавод ПАО «Дорогобуж» (Группа «Акрон»)",
+      "category": "ВПК / Химическая промышленность",
+      "weapon": "Ударные БПЛА (СБС и СОУ)",
+      "details": "В ночь на 20 ноября 2026 года Силы беспилотных систем (СБС) во взаимодействии с другими подразделениями Сил обороны Украины нанесли удар БПЛА по химическому предприятию ПАО «Дорогобуж» в Смоленской области. На кадрах объективного контроля зафиксированы множественные попадания и крупный пожар, предположительно в цехе по производству аммиака. Губернатор региона подтвердил повреждения промышленного объекта и объекта энергетики. Завод входит в группу «Акрон» и производит аммиак, азотную кислоту и аммиачную селитру — базовые компоненты для промышленных взрывчатых веществ и боеприпасов. Предприятие обеспечивает около 10% российского выпуска аммиачной селитры и является важной сырьевой базой ВПК РФ; это второй результативный удар по заводу за ноябрь.",
+      "source": "СБС ВСУ (Роберт Бровди), ASTRA, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Смоленська область, Дорогобузький район (смт Верхньодніпровський)",
+      "target": "Хімзавод ПАТ «Дорогобуж» (Група «Акрон»)",
+      "category": "ВПК / Хімічна промисловість",
+      "weapon": "Ударні БпЛА (СБС та СОУ)",
+      "details": "У ніч на 20 листопада 2026 року Сили безпілотних систем (СБС) у взаємодії з іншими складовими Сил оборони України завдали удару БпЛА по хімічному підприємству ПАТ «Дорогобуж» у Смоленській області. На кадрах об'єктивного контролю зафіксовано численні влучання та масштабну пожежу, ймовірно в цеху з виробництва аміаку. Губернатор регіону підтвердив пошкодження промислового об'єкта та об'єкта енергетики. Завод входить до групи «Акрон» і виробляє аміак, азотну кислоту та аміачну селітру — базові компоненти для промислових вибухових речовин і боєприпасів. Підприємство забезпечує близько 10% російського випуску аміачної селітри та є важливою сировинною базою ВПК РФ; це другий результативний удар по заводу за листопад.",
+      "source": "СБС ЗСУ (Роберт Бровді), ASTRA, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Smolensk Oblast, Dorogobuzh District (Verkhnedneprovsky)",
+      "target": "PJSC Dorogobuzh Chemical Plant (Acron Group)",
+      "category": "Military-Industrial Complex / Chemical Industry",
+      "weapon": "Strike UAVs (USF and Ukrainian Defense Forces)",
+      "details": "On the night of November 20, 2026, Ukraine's Unmanned Systems Forces (USF), in coordination with other Defense Forces units, carried out a drone strike on the PJSC Dorogobuzh chemical plant in Smolensk Oblast. Footage confirmed multiple impacts and a major fire, likely affecting the ammonia production workshop. The regional governor acknowledged damage to both an industrial facility and an energy site. Part of the Acron Group, the plant produces ammonia, nitric acid, and ammonium nitrate—essential precursors for industrial explosives and military munitions. Accounting for roughly 10% of Russia's ammonium nitrate output, Dorogobuzh is a critical supplier for the Russian defense industry; this marks the second successful strike on the plant in November.",
+      "source": "USF of Ukraine (Robert Brovdi), ASTRA, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/dorogobuzh_2011_img1.jpg",
+      "images/dorogobuzh_2011_img2.jpg",
+      "images/dorogobuzh_2011_img3.jpg"
+    ],
+    "video": [
+      "video/dorogobuzh_2011_vid1.mp4",
+      "video/dorogobuzh_2011_vid2.mp4"
+    ],
+    "id": 597
+  },
+  {
+    "date": "19.11.2026",
+    "lat": 54.9167,
+    "lng": 52.2125,
+    "distance": 1210,
+    "ru": {
+      "region": "Республика Татарстан, Альметьевский район (с. Калейкино)",
+      "target": "НПС «Калейкино» (АО «Транснефть — Прикамье»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА",
+      "details": "Утром 19 ноября 2026 года Силы обороны Украины нанесли удар беспилотниками по нефтеперекачивающей станции «Калейкино» близ Альметьевска в Республике Татарстан, более чем в 1000 км от линии фронта. По подтвержденным данным Генштаба ВСУ, на территории НПС «Калейкино-1» поражены три нефтяных резервуара РВСПА-50000 емкостью до 50 тыс. кубометров каждый: один из них загорелся, еще два получили повреждения. Власти Татарстана подтвердили атаку БПЛА на резервуары с нефтью; над станцией поднимался густой столб черного дыма. НПС «Калейкино» является одним из ключевых узлов нефтепровода «Дружба», где принимается и смешивается нефть из разных регионов РФ для дальнейших поставок на российские НПЗ и на экспорт.",
+      "source": "Генштаб ВСУ, ASTRA, Crimeanwind, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Республіка Татарстан, Альметьєвський район (с. Калейкіно)",
+      "target": "НПС «Калейкіно» (АТ «Транснафта — Прикам'я»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА",
+      "details": "Уранці 19 листопада 2026 року Сили оборони України завдали удару безпілотниками по нафтоперекачувальній станції «Калейкіно» поблизу Альметьєвська в Республіці Татарстан, більш ніж за 1000 км від лінії фронту. За підтвердженими даними Генштабу ЗСУ, на території НПС «Калейкіно-1» уражено три нафтові резервуари РВСПА-50000 місткістю до 50 тис. кубометрів кожен: один із них загорівся, ще два зазнали пошкоджень. Влада Татарстану підтвердила атаку БпЛА на резервуари з нафтою; над станцією здійнявся густий стовп чорного диму. НПС «Калейкіно» є одним із ключових вузлів нафтопроводу «Дружба», де приймається та змішується нафта з різних регіонів РФ для подальшого постачання на російські НПЗ та на експорт.",
+      "source": "Генштаб ЗСУ, ASTRA, Crimeanwind, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Republic of Tatarstan, Almetyevsk District (Kaleikino)",
+      "target": "Kaleikino Oil Pumping Station (Transneft-Prikamye)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs",
+      "details": "On the morning of November 19, 2026, Ukrainian Defense Forces struck the Kaleikino oil pumping station near Almetyevsk in the Republic of Tatarstan, over 1,000 km from the front line. According to the AFU General Staff, three RVSPA-50000 crude oil storage tanks—each holding up to 50,000 cubic meters—were hit at the Kaleikino-1 facility: one tank caught fire while two others were damaged. Tatarstan authorities confirmed a drone attack on oil storage reservoirs, as thick black smoke rose above the station. Kaleikino is one of the primary hubs of the Druzhba pipeline system, where crude from multiple Russian regions is received and blended before being routed to domestic refineries and export terminals.",
+      "source": "AFU General Staff, ASTRA, Crimeanwind, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/kaleikino_1911_img1.jpg",
+      "images/kaleikino_1911_img2.jpg",
+      "images/kaleikino_1911_img3.jpg",
+      "images/kaleikino_1911_img4.jpg"
+    ],
+    "video": [
+      "video/kaleikino_1911_vid1.mp4",
+      "video/kaleikino_1911_vid2.mp4"
+    ],
+    "id": 596
+  },
+  {
+    "date": "19.11.2026",
+    "lat": 45.3117,
+    "lng": 36.5126,
+    "distance": 300,
+    "ru": {
+      "region": "Керченский пролив (Крым / Краснодарский край)",
+      "target": "Крымский мост (железнодорожная часть)",
+      "category": "Логистика",
+      "weapon": "Крылатые ракеты Р-360 «Нептун» (ВМС ВСУ)",
+      "details": "В ночь на 19 ноября 2026 года береговые ракетные комплексы ВМС ВСУ «Нептун» нанесли удар по железнодорожной составляющей Крымского моста. Около 00:50 по местному времени в Керчи прогремели 15–16 взрывов на фоне работы ПВО, а взрывная волна выбила окна в районе автовокзала. По данным Минобороны Украины, зафиксированы попадания в районе арки и железнодорожных путей, что подтверждено спутниковыми снимками и кадрами визуального контроля. Минтранс РФ временно остановил движение поездов, пассажирские составы задерживались в пути. После разрушения автомобильного пролета 16 ноября железнодорожная ветка оставалась последней действующей магистралью переправы для снабжения российских войск в Крыму и на южном фронте.",
+      "source": "Минобороны Украины, ВМС ВСУ, ASTRA, Exilenova+, Dnipro Osint, Crimeanwind"
+    },
+    "uk": {
+      "region": "Керченська протока (Крим / Краснодарський край)",
+      "target": "Кримський міст (залізнична частина)",
+      "category": "Логістика",
+      "weapon": "Крилаті ракети Р-360 «Нептун» (ВМС ЗСУ)",
+      "details": "У ніч на 19 листопада 2026 року берегові ракетні комплекси ВМС ЗСУ «Нептун» завдали удару по залізничній складовій Кримського мосту. Близько 00:50 за місцевим часом у Керчі пролунали 15–16 вибухів на тлі роботи ППО, а вибухова хвиля вибила вікна в районі автовокзалу. За даними Міноборони України, зафіксовано влучання в районі арки та залізничних колій, що підтверджено супутниковими знімками та кадрами візуального контролю. Мінтранс РФ тимчасово зупинив рух поїздів, пасажирські склади затримувалися в дорозі. Після руйнування автомобільного прольоту 16 листопада залізнична гілка залишалася останньою діючою магістраллю переправи для постачання російських військ у Криму та на півдні.",
+      "source": "Міноборони України, ВМС ЗСУ, ASTRA, Exilenova+, Dnipro Osint, Crimeanwind"
+    },
+    "en": {
+      "region": "Kerch Strait (Crimea / Krasnodar Krai)",
+      "target": "Crimean Bridge (Railway Section)",
+      "category": "Logistics",
+      "weapon": "R-360 Neptune Cruise Missiles (Ukrainian Navy)",
+      "details": "On the night of November 19, 2026, coastal missile systems of the Ukrainian Navy launched R-360 Neptune cruise missiles at the railway section of the Crimean Bridge. Around 00:50 local time, 15 to 16 explosions were heard in Kerch amid air defense activity, with blast waves shattering windows near the bus station. According to Ukraine's Ministry of Defense, hits were recorded near the main arch and railway tracks, corroborated by satellite imagery and visual inspection photos. Russia's Transport Ministry temporarily halted rail traffic, causing train delays. Following the destruction of a road span on November 16, the rail line remained the last operational link across the Kerch Strait for supplying Russian forces in Crimea.",
+      "source": "Ministry of Defense of Ukraine, Ukrainian Navy, ASTRA, Exilenova+, Dnipro Osint, Crimeanwind"
+    },
+    "images": [
+      "images/kerch_bridge_1911_img1.jpg",
+      "images/kerch_bridge_1911_img2.jpg",
+      "images/kerch_bridge_1911_img3.jpg",
+      "images/kerch_bridge_1911_img4.jpg"
+    ],
+    "video": [
+      "video/kerch_bridge_1911_vid1.mp4",
+      "video/kerch_bridge_1911_vid2.mp4"
+    ],
+    "id": 595
+  },
+  {
     "date": "18.11.2026",
     "lat": 44.8717,
     "lng": 38.8336,
