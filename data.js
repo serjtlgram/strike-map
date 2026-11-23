@@ -1,5 +1,86 @@
 const strikeData = [
   {
+    "date": "22.11.2026",
+    "lat": 45.0652,
+    "lng": 39.027,
+    "distance": 423,
+    "ru": {
+      "region": "Краснодарский край, г. Краснодар (ул. Черкасская, 70)",
+      "target": "Главное управление Росгвардии по Краснодарскому краю (бывш. в/ч 3702)",
+      "category": "Военная инфраструктура / ВПК",
+      "weapon": "Ударные БПЛА",
+      "details": "В ночь на 22 ноября 2026 года ударные беспилотники атаковали военные и тыловые объекты в Краснодарском крае. Около часа ночи в Краснодаре прогремела серия взрывов и сработали сирены воздушной тревоги, а местный аэропорт временно прекратил прием и выпуск рейсов. По итогам OSINT-геолокации видео и фото очевидцев издание ASTRA и мониторинговые каналы установили, что очаг возгорания и плотного задымления находился на улице Черкасской, 70 — на территории Главного управления Росгвардии по Краснодарскому краю, где ранее базировалась 47-я бригада оперативного назначения (в/ч 3702). Местные жители сообщали о едком запахе гари в городе. Власти заявили об отражении налета ПВО и падении обломков дронов в Северском и Тимашевском районах, не комментируя повреждения ведомственного объекта.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, Крымский ветер, @ASupersharij"
+    },
+    "uk": {
+      "region": "Краснодарський край, м. Краснодар (вул. Черкаська, 70)",
+      "target": "Головне управління Росгвардії у Краснодарському краю (кол. в/ч 3702)",
+      "category": "Військова інфраструктура / ВПК",
+      "weapon": "Ударні БпЛА",
+      "details": "У ніч проти 22 листопада 2026 року ударні безпілотники атакували військові та тилові об'єкти в Краснодарському краю. Близько першої години ночі в Краснодарі пролунала серія вибухів і спрацювали сирени повітряної тривоги, а місцевий аеропорт тимчасово припинив приймання та відправлення рейсів. За підсумками OSINT-геолокації відео та фото очевидців видання ASTRA та моніторингові канали встановили, що осередок займання і щільного задимлення знаходився на вулиці Черкаській, 70 — на території Головного управління Росгвардії у Краснодарському краю, де раніше базувалася 47-ма бригада оперативного призначення (в/ч 3702). Місцеві жителі повідомляли про їдкий запах гару в місті. Влада заявила про відбиття атаки ППО та падіння уламків дронів у районах краю, не коментуючи пошкодження відомчого об'єкта.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, Кримський вітер, @ASupersharij"
+    },
+    "en": {
+      "region": "Krasnodar Krai, Krasnodar (70 Cherkasskaya St.)",
+      "target": "Main Directorate of Rosgvardiya for Krasnodar Krai (former Military Unit 3702)",
+      "category": "Military Infrastructure",
+      "weapon": "Strike UAVs",
+      "details": "On the night of November 22, 2026, strike UAVs targeted military and rear logistics sites in Russia's Krasnodar Krai. Around 01:00 local time, a series of explosions rocked Krasnodar as air-raid sirens sounded and the city's airport temporarily suspended flight operations. Using eyewitness footage and photos, ASTRA's OSINT analysts and monitoring channels geolocated the smoke plume and fire to 70 Cherkasskaya Street—the compound of the Main Directorate of Rosgvardiya for Krasnodar Krai, formerly home to Military Unit 3702. Local residents reported an acrid smell of burning across nearby neighborhoods. Regional officials claimed air defenses intercepted the raid and attributed damage in Seversky and Timashevsky districts to falling debris, without commenting on the strike inside Krasnodar.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, Crimean Wind, @ASupersharij"
+    },
+    "images": [
+      "images/krasnodar_2211_img1.jpg",
+      "images/krasnodar_2211_img2.jpg",
+      "images/krasnodar_2211_img3.jpg",
+      "images/krasnodar_2211_img4.jpg"
+    ],
+    "video": [
+      "video/krasnodar_2211_vid1.mp4",
+      "video/krasnodar_2211_vid2.mp4"
+    ],
+    "id": 599
+  },
+  {
+    "date": "21.11.2026",
+    "lat": 60.135,
+    "lng": 26.72,
+    "distance": 1001,
+    "ru": {
+      "region": "Ленинградская область, акватория Финского залива (западнее о. Гогланд)",
+      "target": "Сухогруз-контейнеровоз «Sparta II» (ООО «Оборонлогистика», Минобороны РФ)",
+      "category": "Логистика / ВПК",
+      "weapon": "Ударные БПЛА",
+      "details": "Утром 21 ноября 2026 года два ударных беспилотника поразили российский сухогруз «Sparta II» (IMO 9160994) в восточной части Финского залива к западу от острова Гогланд. Судно, принадлежащее структуре Минобороны РФ «Оборонлогистика» и находящееся под санкциями США за перевозки вооружений, следовало из Санкт-Петербурга в Калининградскую область. В результате попаданий на борту загорелись контейнеры, была повреждена надстройка, судно потеряло ход и начало дрейфовать в сторону финских территориальных вод. Губернатор Ленобласти Александр Дрозденко подтвердил атаку БПЛА. Экипаж из 16 человек эвакуировали на спасательных шлюпках, а пожар более суток тушили спасательные суда Финляндии, Эстонии и России, после чего поврежденный сухогруз взяли на буксир.",
+      "source": "Погранохрана Финляндии, Департамент полиции и погранохраны Эстонии (PPA), ASTRA, Exilenova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Ленінградська область, акваторія Фінської затоки (західніше о. Гогланд)",
+      "target": "Суховантаж-контейнеровоз «Sparta II» (ТОВ «Оборонлогістика», Міноборони РФ)",
+      "category": "Логістика / ВПК",
+      "weapon": "Ударні БпЛА",
+      "details": "Вранці 21 листопада 2026 року два ударні безпілотники уразили російський суховантаж «Sparta II» (IMO 9160994) у східній частині Фінської затоки на захід від острова Гогланд. Судно, що належить структурі Міноборони РФ «Оборонлогістика» та перебуває під санкціями США за перевезення озброєння, прямувало із Санкт-Петербурга до Калінінградської області. Внаслідок влучань на палубі спалахнули контейнери, зазнала пошкоджень надбудова, а судно втратило хід і почало дрейфувати в бік фінських територіальних вод. Губернатор Ленобласті Олександр Дрозденко підтвердив атаку БпЛА. Екіпаж із 16 осіб евакуювали рятувальними шлюпками, а пожежу понад добу гасили рятувальні судна Фінляндії, Естонії та Росії, після чого пошкоджене судно взяли на буксир.",
+      "source": "Прикордонна охорона Фінляндії, Департамент поліції та прикордонної охорони Естонії (PPA), ASTRA, Exilenova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Leningrad Oblast, Gulf of Finland (west of Gogland Island)",
+      "target": "Cargo Vessel Sparta II (Oboronlogistika LLC, Russian Ministry of Defense)",
+      "category": "Logistics / Military",
+      "weapon": "Strike UAVs",
+      "details": "On the morning of November 21, 2026, two strike drones hit the Russian cargo ship Sparta II (IMO 9160994) in the eastern Gulf of Finland west of Gogland Island. Operated by the Russian Defense Ministry's Oboronlogistika and under US sanctions for transporting military hardware, the vessel was sailing from St. Petersburg to Kaliningrad Oblast. The impacts ignited deck containers and damaged the superstructure, leaving the ship adrift without propulsion toward Finnish territorial waters. Leningrad Oblast Governor Alexander Drozdenko confirmed the UAV attack. All 16 crew members evacuated via lifeboats while Finnish, Estonian, and Russian rescue vessels spent over 24 hours extinguishing the blaze before the damaged freighter was taken under tow.",
+      "source": "Finnish Border Guard, Estonian Police and Border Guard Board (PPA), ASTRA, Exilenova+, @ASupersharij"
+    },
+    "images": [
+      "images/sparta2_2111_img1.jpg",
+      "images/sparta2_2111_img2.jpg",
+      "images/sparta2_2111_img3.jpg",
+      "images/sparta2_2111_img4.jpg"
+    ],
+    "video": [
+      "video/sparta2_2111_vid1.mp4"
+    ],
+    "id": 598
+  },
+  {
     "date": "20.11.2026",
     "lat": 54.9614,
     "lng": 33.2797,
