@@ -1,5 +1,240 @@
 const strikeData = [
   {
+    "date": "25.11.2026",
+    "lat": 53.0854,
+    "lng": 48.3971,
+    "distance": 898,
+    "ru": {
+      "region": "Самарская область, г. Сызрань",
+      "target": "Сызранский НПЗ (АО «Сызранский НПЗ» / ПАО «НК «Роснефть»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА",
+      "details": "В ночь на 25 ноября 2026 года Силы обороны Украины и СБУ во взаимодействии с движением «Черная искра» нанесли удар беспилотниками по Сызранскому нефтеперерабатывающему заводу «Роснефти». Очевидцы зафиксировали десятки взрывов и крупный пожар, продолжавшийся до утра; глава города подтвердил повреждения на промышленных предприятиях и сбои электроснабжения. По предварительным данным Генштаба ВСУ, поражены установка первичной переработки нефти АВТ-6, установки очистки серы, каталитического риформинга, гидроочистки и изомеризации, а также два резервуара. Завод мощностью 8,5 млн тонн в год ускоренно ремонтировали после сентябрьского удара; он выпускает бензин, дизельное топливо и авиакеросин, обеспечивая горючим российскую армию.",
+      "source": "Генштаб ВСУ, СБУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Самарська область, м. Сизрань",
+      "target": "Сизранський НПЗ (АТ «Сизранський НПЗ» / ПАТ «НК «Роснефть»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА",
+      "details": "У ніч на 25 листопада 2026 року Сили оборони України та СБУ у взаємодії з рухом «Черная искра» завдали удару безпілотниками по Сизранському нафтопереробному заводу «Роснефти». Очевидці зафіксували десятки вибухів і масштабну пожежу, яка тривала до ранку; очільник міста підтвердив пошкодження на промислових підприємствах і перебої з електропостачанням. За попередніми даними Генштабу ЗСУ, уражено установку первинної переробки нафти АВТ-6, установки очищення сірки, каталітичного риформінгу, гідроочищення та ізомеризації, а також два резервуари. Завод потужністю 8,5 млн тонн на рік прискорено ремонтували після вересневої атаки; він випускає бензин, дизель і авіагас для армії РФ.",
+      "source": "Генштаб ЗСУ, СБУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Samara Oblast, Syzran",
+      "target": "Syzran Oil Refinery (JSC Syzran Refinery / Rosneft)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs",
+      "details": "On the night of November 25, 2026, Ukrainian Defense Forces and the SBU, working with the Chernaya Iskra resistance movement, carried out a drone strike on Rosneft's Syzran Oil Refinery in Samara Oblast. Eyewitnesses recorded dozens of explosions and a major fire burning into the morning, while the city mayor acknowledged damage to local industrial sites and power outages. According to preliminary AFU General Staff data, the strike hit the AVT-6 primary crude distillation unit, sulfur recovery, catalytic reforming, hydrotreating, and isomerization units, as well as two storage tanks. With a capacity of 8.5 million tons per year, the plant had been undergoing rushed repairs since September and supplies gasoline, diesel, and jet fuel to Russian forces.",
+      "source": "AFU General Staff, SBU, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/syzran_2511_img1.jpg",
+      "images/syzran_2511_img2.jpg",
+      "images/syzran_2511_img3.jpg",
+      "images/syzran_2511_img4.jpg"
+    ],
+    "video": [
+      "video/syzran_2511_vid1.mp4",
+      "video/syzran_2511_vid2.mp4"
+    ],
+    "id": 605
+  },
+  {
+    "date": "25.11.2026",
+    "lat": 53.1001,
+    "lng": 50.051,
+    "distance": 997,
+    "ru": {
+      "region": "Самарская область, г. Самара (Куйбышевский район)",
+      "target": "Куйбышевский НПЗ (АО «Куйбышевский НПЗ» / ПАО «НК «Роснефть»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА (СБС, СБУ и СОУ)",
+      "details": "В ночь на 25 ноября 2026 года операторы СБС, СБУ и другие подразделения Сил обороны во взаимодействии с движением «Черная искра» атаковали Куйбышевский НПЗ в Самаре. Губернатор Вячеслав Федорищев заявил о сбитии более 145 БПЛА, одном погибшем и последствиях на земле, а в Самаре и Новокуйбышевске фиксировались отключения света. По данным Генштаба и спутниковым снимкам, поражены установки первичной переработки АВТ-4 и АВТ-5, установка каталитического риформинга и резервуары в двух резервуарных парках, где пожар продолжался и на следующие сутки. Крупнейший завод самарской группы «Роснефти» мощностью около 7 млн тонн нефти в год выпускает автобензины, зимнее и летнее дизельное топливо и сжиженные газы для нужд войск РФ.",
+      "source": "Генштаб ВСУ, СБУ, СБС ВСУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Самарська область, м. Самара (Куйбишевський район)",
+      "target": "Куйбишевський НПЗ (АТ «Куйбишевський НПЗ» / ПАТ «НК «Роснефть»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА (СБС, СБУ та СОУ)",
+      "details": "У ніч на 25 листопада 2026 року оператори СБС, СБУ та інші підрозділи Сил оборони у взаємодії з рухом «Черная искра» атакували Куйбишевський НПЗ у Самарі. Губернатор В'ячеслав Федорищев заявив про збиття понад 145 БпЛА, одного загиблого та наслідки на землі, а в Самарі й Новокуйбишевську фіксувалися відключення світла. За даними Генштабу та супутниковими знімками, уражено установки первинної переробки АВТ-4 і АВТ-5, установку каталітичного риформінгу та резервуари у двох резервуарних парках, де пожежа тривала й наступної доби. Найбільший завод самарської групи «Роснефти» потужністю близько 7 млн тонн нафти на рік виробляє бензини, дизельне пальне та скраплені гази для забезпечення військ РФ.",
+      "source": "Генштаб ЗСУ, СБУ, СБС ЗСУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Samara Oblast, Samara (Kuibyshevsky District)",
+      "target": "Kuibyshev Oil Refinery (JSC Kuibyshev Refinery / Rosneft)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs (USF, SBU, and Ukrainian Defense Forces)",
+      "details": "On the night of November 25, 2026, Unmanned Systems Forces, SBU, and other Defense Forces units, alongside the Chernaya Iskra movement, struck the Kuibyshev Oil Refinery in Samara. Governor Vyacheslav Fedorishchev reported over 145 drones downed, one fatality, and ground damage, while power outages hit parts of Samara and Novokuibyshevsk. General Staff reports and satellite imagery confirmed hits on the AVT-4 and AVT-5 primary distillation units, a catalytic reforming unit, and tanks in two tank farms where fires persisted into the next day. As the largest Rosneft plant in Samara Oblast with a capacity of around 7 million tons per year, the refinery produces gasoline, diesel, and LPG supporting Russian military logistics.",
+      "source": "AFU General Staff, SBU, USF, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/kuibyshev_2511_img1.jpg",
+      "images/kuibyshev_2511_img2.jpg",
+      "images/kuibyshev_2511_img3.jpg",
+      "images/kuibyshev_2511_img4.jpg"
+    ],
+    "video": [
+      "video/kuibyshev_2511_vid1.mp4",
+      "video/kuibyshev_2511_vid2.mp4"
+    ],
+    "id": 604
+  },
+  {
+    "date": "24.11.2026",
+    "lat": 55.4483,
+    "lng": 42.5028,
+    "distance": 719,
+    "ru": {
+      "region": "Нижегородская область, г.о. Навашинский, п. Саваслейка",
+      "target": "Военный аэродром «Саваслейка» (база носителей Х-47М2 «Кинжал»)",
+      "category": "Аэродромы",
+      "weapon": "Ударные БПЛА",
+      "details": "24 ноября и в ночь на 25 ноября 2026 года Силы обороны Украины нанесли серию ударов дальнобойными беспилотниками по военному аэродрому «Саваслейка» в Нижегородской области. Авиабаза является ключевым пунктом базирования истребителей-перехватчиков МиГ-31К, которые применяются для пусков гиперзвуковых аэробаллистических ракет «Кинжал» по городам и инфраструктуре Украины. По предварительным данным Генерального штаба ВСУ, на стоянках аэродрома были поражены три истребителя МиГ-31 и два фронтовых бомбардировщика Су-34; позднее в суточной сводке подтверждено поражение четырех боевых самолетов. Поврежденные машины на длительное время выведены из строя и не смогут выполнять боевые вылеты.",
+      "source": "Генштаб ВСУ, ASTRA, Supernova+"
+    },
+    "uk": {
+      "region": "Нижньогородська область, м.о. Навашинський, сел. Саваслейка",
+      "target": "Військовий аеродром «Саваслейка» (база носіїв Х-47М2 «Кинджал»)",
+      "category": "Аеродроми",
+      "weapon": "Ударні БпЛА",
+      "details": "24 листопада та в ніч на 25 листопада 2026 року Сили оборони України завдали серії ударів далекобійними безпілотниками по військовому аеродрому «Саваслейка» в Нижньогородській області. Авіабаза є ключовим пунктом базування винищувачів-перехоплювачів МіГ-31К, що застосовуються для пусків аеробалістичних ракет «Кинджал» по українських містах та інфраструктурі. За попередніми даними Генерального штабу ЗСУ, на стоянках аеродрому було уражено три винищувачі МіГ-31 та два бомбардувальники Су-34; згодом у добовому зведенні підтверджено ураження чотирьох бойових літаків. Пошкоджені борти на тривалий час виведені з ладу та втратили здатність виконувати бойові вильоти.",
+      "source": "Генштаб ЗСУ, ASTRA, Supernova+"
+    },
+    "en": {
+      "region": "Nizhny Novgorod Oblast, Navashinsky District, Savasleyka",
+      "target": "Savasleyka Military Airbase (MiG-31K Kinzhal Carrier Base)",
+      "category": "Airfields",
+      "weapon": "Strike UAVs",
+      "details": "On November 24 and overnight into November 25, 2026, Ukrainian Defense Forces conducted a series of long-range drone strikes against the Savasleyka military airbase in Nizhny Novgorod Oblast. The airbase serves as a primary staging hub for MiG-31K interceptor aircraft used to launch Kinzhal aeroballistic missiles at Ukrainian cities and critical infrastructure. According to preliminary data from the AFU General Staff, three MiG-31 jets and two Su-34 bombers were hit on the tarmac; the following morning's operational tally confirmed four aircraft struck. The damaged warplanes were rendered unable to conduct combat sorties for an extended period.",
+      "source": "AFU General Staff, ASTRA, Supernova+"
+    },
+    "id": 603
+  },
+  {
+    "date": "23.11.2026",
+    "lat": 57.915,
+    "lng": 56.175,
+    "distance": 1565,
+    "ru": {
+      "region": "Пермский край, г. Пермь (промузел Осенцы)",
+      "target": "НПЗ «ЛУКОЙЛ-Пермнефтеоргсинтез» (ООО «ЛУКОЙЛ-ПНОС»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА FP-1",
+      "details": "Утром 23 ноября 2026 года дальнобойные беспилотники Сил обороны Украины во взаимодействии с движением «Черная искра» атаковали нефтеперерабатывающий завод «ЛУКОЙЛ-Пермнефтеоргсинтез» в Перми, более чем в 1500 км от границы. Губернатор Дмитрий Махонин сообщил о налете 56 БПЛА, гибели одного человека, двоих раненых и повреждениях на промышленных площадках. По данным Генштаба ВСУ и OSINT-анализа ASTRA, на площадке ЭЛОУ-АВТ вспыхнули множественные пожары: поражены установки первичной переработки АВТ-2, АВТ-5 и установка изомеризации. Мощность предприятия превышает 13 млн тонн нефти в год и обеспечивает топливом российские войска; после удара на пермских АЗС возникли очереди.",
+      "source": "Генштаб ВСУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Военный Осведомитель"
+    },
+    "uk": {
+      "region": "Пермський край, м. Перм (промвузол Осенці)",
+      "target": "НПЗ «ЛУКОЙЛ-Пермнафтооргсинтез» (ТОВ «ЛУКОЙЛ-ПНОС»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА FP-1",
+      "details": "Вранці 23 листопада 2026 року далекобійні безпілотники Сил оборони України у взаємодії з рухом «Черная искра» атакували нафтопереробний завод «ЛУКОЙЛ-Пермнафтооргсинтез» у Пермі за понад 1500 км від кордону. Губернатор Дмитро Махонін повідомив про наліт 56 БпЛА, загибель однієї людини, двох поранених і пошкодження на промислових майданчиках. За даними Генштабу ЗСУ та OSINT-аналізу ASTRA, на майданчику ЕЛОУ-АВТ спалахнули численні пожежі: уражено установки первинної переробки АВТ-2, АВТ-5 та установку ізомеризації. Потужність заводу перевищує 13 млн тонн нафти на рік; після удару на АЗС у Пермі утворилися черги за пальним.",
+      "source": "Генштаб ЗСУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Военный Осведомитель"
+    },
+    "en": {
+      "region": "Perm Krai, Perm (Osentsy Industrial Zone)",
+      "target": "LUKOIL-Permnefteorgsintez Refinery (PNOS)",
+      "category": "Oil & Gas",
+      "weapon": "FP-1 Long-Range Strike UAVs",
+      "details": "On the morning of November 23, 2026, Ukrainian long-range drones, acting with the Chernaya Iskra movement, struck the LUKOIL-Permnefteorgsintez oil refinery in Perm over 1,500 km from Ukraine's border. Governor Dmitry Makhonin reported a raid of 56 UAVs, one fatality, two injuries, and damage across industrial sites. According to the AFU General Staff and ASTRA OSINT geolocation, multiple fires erupted in the ELOU-AVT crude processing area, hitting the AVT-2 and AVT-5 distillation units and an isomerization unit. Processing over 13 million tons of crude annually and supplying over 60 fuel products, the plant's damage immediately triggered queues at local gas stations.",
+      "source": "AFU General Staff, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Military Informant"
+    },
+    "images": [
+      "images/perm_2311_img1.jpg",
+      "images/perm_2311_img2.jpg",
+      "images/perm_2311_img3.jpg",
+      "images/perm_2311_img4.jpg"
+    ],
+    "video": [
+      "video/perm_2311_vid1.mp4",
+      "video/perm_2311_vid2.mp4"
+    ],
+    "id": 602
+  },
+  {
+    "date": "23.11.2026",
+    "lat": 54.9167,
+    "lng": 52.2125,
+    "distance": 1210,
+    "ru": {
+      "region": "Республика Татарстан, Альметьевский район (с. Калейкино)",
+      "target": "НПС «Калейкино» (АО «Транснефть — Прикамье»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА (СБУ «Альфа»)",
+      "details": "Ранним утром 23 ноября 2026 года дальнобойные беспилотники ЦСО «Альфа» СБУ повторно атаковали нефтеперекачивающую станцию «Калейкино» в Альметьевском районе Татарстана на удалении около 1300 км от границы с Украиной. После попаданий на территории объекта вспыхнул сильный пожар: по предварительным данным СБУ и Генштаба ВСУ, загорелись четыре нефтяных резервуара вместимостью по 20 тыс. кубометров каждый. Пресс-служба главы республики подтвердила атаку БПЛА на резервуары для хранения нефти и повреждение нескольких объектов. Станция «Калейкино» служит ключевым узлом магистральной сети «Транснефти», смешивая и подавая нефть в нефтепровод «Дружба» и на российские НПЗ.",
+      "source": "Генштаб ВСУ, СБУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Республіка Татарстан, Альметьєвський район (с. Калейкіно)",
+      "target": "НПС «Калейкіно» (АТ «Транснафта — Прикам'я»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА (СБУ «Альфа»)",
+      "details": "Рано-вранці 23 листопада 2026 року далекобійні безпілотники ЦСО «Альфа» СБУ повторно атакували нафтоперекачувальну станцію «Калейкіно» в Альметьєвському районі Татарстану на відстані близько 1300 км від кордону з Україною. Після влучань на території об'єкта спалахнула сильна пожежа: за попередніми даними СБУ та Генштабу ЗСУ, зайнялися чотири нафтові резервуари місткістю по 20 тис. кубометрів кожен. Пресслужба очільника республіки підтвердила атаку БпЛА на резервуари для зберігання нафти та пошкодження кількох об'єктів. Станція «Калейкіно» є ключовим вузлом магістральної мережі «Транснафти», що змішує та подає сировину до нафтопроводу «Дружба» і на російські НПЗ.",
+      "source": "Генштаб ЗСУ, СБУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Republic of Tatarstan, Almetyevsk District (Kaleikino)",
+      "target": "Kaleikino Oil Pumping Station (Transneft-Prikamye)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs (SBU Alpha)",
+      "details": "In the early morning of November 23, 2026, long-range drones operated by the SBU's Alpha Special Operations Center struck the Kaleikino oil pumping station again near Almetyevsk in Tatarstan, roughly 1,300 km from Ukraine. Following the impacts, a large fire broke out on site; according to preliminary SBU and AFU General Staff reports, four oil storage tanks holding 20,000 cubic meters each caught fire. The Tatarstan leadership's press service confirmed a UAV attack on crude storage reservoirs and damage to several facilities. Kaleikino serves as a strategic hub of Transneft's trunk pipeline network, blending crude from Western Siberia, Tatarstan, and Bashkortostan for the Druzhba pipeline and domestic refineries.",
+      "source": "AFU General Staff, SBU, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/kaleikino_2311_img1.jpg",
+      "images/kaleikino_2311_img2.jpg",
+      "images/kaleikino_2311_img3.jpg"
+    ],
+    "video": [
+      "video/kaleikino_2311_vid1.mp4",
+      "video/kaleikino_2311_vid2.mp4"
+    ],
+    "id": 601
+  },
+  {
+    "date": "23.11.2026",
+    "lat": 47.782,
+    "lng": 39.851,
+    "distance": 199,
+    "ru": {
+      "region": "Ростовская область, Красносулинский район (г. Новошахтинск)",
+      "target": "Новошахтинский завод нефтепродуктов (АО «НЗНП») и ООО «Тата-Газ»",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА и ракеты (ГУР МО и СБУ)",
+      "details": "В ночь на 23 ноября 2026 года ГУР МО и СБУ нанесли комбинированный удар по Новошахтинскому заводу нефтепродуктов и прилегающей топливной базе ООО «Тата-Газ» в Ростовской области. Губернатор Юрий Слюсарь подтвердил атаку более 80 БПЛА и остановку работы НЗНП; спутниковый анализ подтвердил поражение обеих установок АВТ-2,5, битумной установки, ребойлерной печи и резервуарных парков, где пожары горели более двух суток. Также были поражены комплекс РЭБ «Поле-21» и ЗРПК «Панцирь». Завод мощностью до 7,5 млн тонн в год является ключевым поставщиком дизельного и судового топлива для российской группировки на юге.",
+      "source": "Генштаб ВСУ, ГУР МО, СБУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Ростовська область, Красносулинський район (м. Новошахтинськ)",
+      "target": "Новошахтинський завод нафтопродуктів (АТ «НЗНП») та ТОВ «Тата-Газ»",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА та ракети (ГУР МО і СБУ)",
+      "details": "У ніч на 23 листопада 2026 року ГУР МО та СБУ завдали комбінованого удару по Новошахтинському заводу нафтопродуктів та прилеглій паливній базі ТОВ «Тата-Газ» у Ростовській області. Губернатор Юрій Слюсар підтвердив атаку понад 80 БпЛА та зупинку роботи НЗНП; супутниковий аналіз засвідчив ураження обох установок АВТ-2,5, бітумної установки, ребойлерної печі та резервуарних парків, де пожежі тривали понад дві доби. Також було уражено комплекс РЕБ «Поле-21» та ЗРГК «Панцир». Завод потужністю до 7,5 млн тонн на рік є ключовим постачальником дизельного й суднового пального для угруповання військ РФ на півдні.",
+      "source": "Генштаб ЗСУ, ГУР МО, СБУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Rostov Oblast, Krasnosulinsky District (Novoshakhtinsk)",
+      "target": "Novoshakhtinsk Oil Products Plant (NZNP) & Tata-Gaz Fuel Base",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs and Missiles (GUR MO & SBU)",
+      "details": "On the night of November 23, 2026, Ukraine's Defense Intelligence (GUR) and SBU conducted a combined strike against the Novoshakhtinsk Oil Products Plant (NZNP) and the adjacent Tata-Gaz fuel facility in Rostov Oblast. Governor Yuri Slyusar reported an attack by over 80 drones and confirmed NZNP halted operations. Satellite imagery verified damage to both AVT-2.5 distillation units, a bitumen unit, a reboiler furnace, and tank farms where fires burned for over two days, alongside hits on a Pole-21 EW system and a Pantsir air defense unit. With a 7.5-million-ton annual capacity, NZNP is a vital diesel and marine fuel supplier for Russian forces in the south.",
+      "source": "AFU General Staff, GUR MO, SBU, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/novoshakhtinsk_2311_img1.jpg",
+      "images/novoshakhtinsk_2311_img2.jpg",
+      "images/novoshakhtinsk_2311_img3.jpg",
+      "images/novoshakhtinsk_2311_img4.jpg"
+    ],
+    "video": [
+      "video/novoshakhtinsk_2311_vid1.mp4",
+      "video/novoshakhtinsk_2311_vid2.mp4"
+    ],
+    "id": 600
+  },
+  {
     "date": "22.11.2026",
     "lat": 45.0652,
     "lng": 39.027,
