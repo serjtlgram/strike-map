@@ -1,5 +1,309 @@
 const strikeData = [
   {
+    "date": "28.11.2026",
+    "lat": 47.782,
+    "lng": 39.851,
+    "distance": 199,
+    "ru": {
+      "region": "Ростовская область, Красносулинский район (г. Новошахтинск)",
+      "target": "Новошахтинский завод нефтепродуктов (АО «НЗНП»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА (СБУ и СОУ)",
+      "details": "В ночь на 28 ноября 2026 года дальнобойные беспилотники ЦСО «Альфа» СБУ совместно с Силами обороны Украины нанесли повторный удар по Новошахтинскому заводу нефтепродуктов в Ростовской области. Это вторая атака на предприятие за неделю после удара 23 ноября, когда были уничтожены 20 и повреждены еще 32 резервуара. Очевидцы зафиксировали серию взрывов и крупный пожар, а спутниковый мониторинг NASA FIRMS подтвердил больше очагов горения в резервуарном парке, чем пятью днями ранее. Губернатор Юрий Слюсарь заявил о сбитии более 50 дронов в Новошахтинске и семи районах, не упомянув пожар на НПЗ. Завод мощностью до 7,5 млн тонн в год является главным поставщиком топлива на юге РФ и обеспечивает российскую армию бензином, дизелем и авиакеросином.",
+      "source": "Генштаб ВСУ, СБУ, ASTRA (OSINT), Exilenova+, Crimeanwind, @ASupersharij"
+    },
+    "uk": {
+      "region": "Ростовська область, Красносулинський район (м. Новошахтинськ)",
+      "target": "Новошахтинський завод нафтопродуктів (АТ «НЗНП»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА (СБУ та СОУ)",
+      "details": "У ніч на 28 листопада 2026 року далекобійні безпілотники ЦСО «Альфа» СБУ спільно з Силами оборони України завдали повторного удару по Новошахтинському заводу нафтопродуктів у Ростовській області. Це вже друга атака на підприємство за тиждень після ураження 23 листопада, коли було знищено 20 і пошкоджено ще 32 резервуари. Очевидці зафіксували серію вибухів і масштабну пожежу, а супутниковий моніторинг NASA FIRMS показав більше осередків займання у резервуарному парку, ніж п'ять днів тому. Губернатор Юрій Слюсар відзвітував про збиття понад 50 дронів у Новошахтинську та семи районах, промовчавши про наслідки на НПЗ. Завод потужністю до 7,5 млн тонн на рік є ключовим постачальником пального на півдні РФ і забезпечує війська бензином, дизелем та авіагасом.",
+      "source": "Генштаб ЗСУ, СБУ, ASTRA (OSINT), Exilenova+, Crimeanwind, @ASupersharij"
+    },
+    "en": {
+      "region": "Rostov Oblast, Krasnosulinsky District (Novoshakhtinsk)",
+      "target": "Novoshakhtinsk Oil Products Plant (JSC NZNP)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs (SBU and Ukrainian Defense Forces)",
+      "details": "On the night of November 28, 2026, long-range drones of the SBU's Alpha Special Operations Center, together with Ukrainian Defense Forces, carried out a follow-up strike on the Novoshakhtinsk Oil Products Plant in Rostov Oblast. It was the second attack on the refinery in a week following the November 23 strike that destroyed 20 storage tanks and damaged 32 others. Eyewitnesses recorded explosions and a major blaze, while NASA FIRMS satellite data showed even more thermal hotspots across the tank farm than five days earlier. Governor Yuri Slyusar reported over 50 drones downed over Novoshakhtinsk and seven districts without mentioning the refinery fire. With an annual capacity of up to 7.5 million tons, the plant is southern Russia's key supplier of gasoline, diesel, and jet fuel for military logistics.",
+      "source": "AFU General Staff, SBU, ASTRA (OSINT), Exilenova+, Crimeanwind, @ASupersharij"
+    },
+    "images": [
+      "images/novoshakhtinsk_2811_img1.jpg",
+      "images/novoshakhtinsk_2811_img2.jpg",
+      "images/novoshakhtinsk_2811_img3.jpg",
+      "images/novoshakhtinsk_2811_img4.jpg"
+    ],
+    "video": [
+      "video/novoshakhtinsk_2811_vid1.mp4",
+      "video/novoshakhtinsk_2811_vid2.mp4"
+    ],
+    "id": 613
+  },
+  {
+    "date": "28.11.2026",
+    "lat": 52.9874,
+    "lng": 50.5431,
+    "distance": 1023,
+    "ru": {
+      "region": "Самарская область, Волжский район, пос. Просвет",
+      "target": "ЛПДС «Самара» (АО «Транснефть — Приволга»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА (СБУ и СОУ)",
+      "details": "В ночь на 28 ноября 2026 года операторы ЦСО «Альфа» СБУ во взаимодействии с Силами обороны Украины нанесли очередной удар беспилотниками по линейной производственно-диспетчерской станции «Самара» в районе поселка Просвет. На кадрах очевидцев зафиксированы зарево над промзоной и густой столб черного дыма, поднимавшийся над станцией и в утренние часы; в Генштабе ВСУ подтвердили пожар в резервуарном парке. ЛПДС «Самара» объединяет перекачивающие станции «Самара-1» и «Самара-2» и располагает 71 резервуаром общей вместимостью более 1,6 млн кубометров. Этот объект является ключевым узлом «Транснефти», где формируется экспортная смесь Urals и через который проходит до половины российского нефтяного экспорта.",
+      "source": "Генштаб ВСУ, СБУ, ASTRA, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Самарська область, Волзький район, сел. Просвіт",
+      "target": "ЛВДС «Самара» (АТ «Транснефть — Приволга»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА (СБУ та СОУ)",
+      "details": "У ніч на 28 листопада 2026 року оператори ЦСО «Альфа» СБУ у взаємодії з Силами оборони України завдали чергового удару безпілотниками по лінійній виробничо-диспетчерській станції «Самара» поблизу селища Просвіт. На кадрах очевидців зафіксовано заграву над промзоною та густий стовп чорного диму, який здіймався над об'єктом і вранці; у Генштабі ЗСУ підтвердили пожежу в резервуарному парку. ЛВДС «Самара» об'єднує перекачувальні станції «Самара-1» та «Самара-2» і має 71 резервуар загальною місткістю понад 1,6 млн кубометрів. Цей об'єкт є ключовим вузлом «Транснефти», де формується експортна суміш Urals і через який проходить до половини російського нафтового експорту.",
+      "source": "Генштаб ЗСУ, СБУ, ASTRA, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Samara Oblast, Volzhsky District, Prosvet",
+      "target": "Samara Linear Production and Dispatching Station (Transneft-Privolga)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs (SBU and Ukrainian Defense Forces)",
+      "details": "On the night of November 28, 2026, operators from the SBU's Alpha Special Operations Center, working with Ukrainian Defense Forces, carried out another drone strike on the Samara Linear Production and Dispatching Station near the village of Prosvet. Eyewitness footage captured a bright glow over the industrial zone and a dense column of black smoke still rising through the morning, while the AFU General Staff confirmed a fire in the tank farm. The facility combines the Samara-1 and Samara-2 pumping stations and operates 71 storage tanks with a combined capacity exceeding 1.6 million cubic meters. As a core Transneft hub blending the Urals export grade, the station handles up to half of Russia's crude oil exports.",
+      "source": "AFU General Staff, SBU, ASTRA, Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/samara_lpds_2811_img1.jpg",
+      "images/samara_lpds_2811_img2.jpg",
+      "images/samara_lpds_2811_img3.jpg",
+      "images/samara_lpds_2811_img4.jpg"
+    ],
+    "video": [
+      "video/samara_lpds_2811_vid1.mp4",
+      "video/samara_lpds_2811_vid2.mp4"
+    ],
+    "id": 612
+  },
+  {
+    "date": "28.11.2026",
+    "lat": 54.7956,
+    "lng": 55.5456,
+    "distance": 1402,
+    "ru": {
+      "region": "Республика Башкортостан, Уфимский район, с. Нурлино",
+      "target": "ЛПДС «Нурлино» (АО «Транснефть — Урал»)",
+      "category": "Нефтегаз",
+      "weapon": "Дальнобойные БПЛА (ЦСО «Альфа» СБУ)",
+      "details": "В ночь на 28 ноября 2026 года дальнобойные беспилотники ЦСО «Альфа» СБУ совместно с другими подразделениями Сил обороны Украины поразили линейную производственно-диспетчерскую станцию «Нурлино» под Уфой в Башкортостане. Объект расположен более чем в 1200 километрах от украинской границы; местные жители сообщали о свыше десяти взрывов в районе промзоны. Власти региона атаку на нефтеперекачивающий узел не комментировали, а открытых кадров пожара в момент удара не публиковалось. ЛПДС «Нурлино» входит в систему магистральных нефтепроводов «Транснефть — Урал» и обеспечивает перекачку крупных объемов российской нефти, поддерживая экспортную логистику и снабжение НПЗ.",
+      "source": "Генштаб ВСУ, СБУ, ASTRA, Exilenova+"
+    },
+    "uk": {
+      "region": "Республіка Башкортостан, Уфимський район, с. Нурліно",
+      "target": "ЛВДС «Нурліно» (АТ «Транснефть — Урал»)",
+      "category": "Нафтогаз",
+      "weapon": "Далекобійні БпЛА (ЦСО «Альфа» СБУ)",
+      "details": "У ніч на 28 листопада 2026 року далекобійні безпілотники ЦСО «Альфа» СБУ спільно з іншими підрозділами Сил оборони України уразили лінійну виробничо-диспетчерську станцію «Нурліно» поблизу Уфи в Башкортостані. Об'єкт розташований на відстані понад 1200 кілометрів від українського кордону; місцеві жителі повідомляли про понад десять вибухів у районі промзони. Регіональна влада атаку на нафтоперекачувальний вузол не коментувала, а відкритих кадрів пожежі на момент зведення не оприлюднено. ЛВДС «Нурліно» входить до системи магістральних нафтопроводів «Транснефть — Урал» і забезпечує перекачування значних обсягів російської нафти на експорт і до НПЗ.",
+      "source": "Генштаб ЗСУ, СБУ, ASTRA, Exilenova+"
+    },
+    "en": {
+      "region": "Republic of Bashkortostan, Ufimsky District, Nurlino",
+      "target": "Nurlino Linear Production and Dispatching Station (Transneft-Ural)",
+      "category": "Oil & Gas",
+      "weapon": "Long-range UAVs (SBU Alpha)",
+      "details": "On the night of November 28, 2026, long-range drones operated by the SBU's Alpha Special Operations Center, together with other Ukrainian Defense Forces units, struck the Nurlino Linear Production and Dispatching Station near Ufa in Bashkortostan. Located more than 1,200 kilometers from the Ukrainian border, the area saw local residents report over ten explosions around the industrial zone. Regional authorities did not acknowledge the attack on the oil facility, and no open-source footage of a fire had surfaced at the time of reporting. The Nurlino station is part of Transneft-Ural's trunk pipeline network and pumps substantial volumes of Russian crude toward domestic refineries and export routes.",
+      "source": "AFU General Staff, SBU, ASTRA, Exilenova+"
+    },
+    "id": 611
+  },
+  {
+    "date": "27.11.2026",
+    "lat": 53.136,
+    "lng": 38.113,
+    "distance": 336,
+    "ru": {
+      "region": "Тульская область, г. Ефремов",
+      "target": "ОАО «Ефремовский завод синтетического каучука» (ЕЗСК) и Ефремовская ТЭЦ",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА (СОУ и движение «Черная искра»)",
+      "details": "В ночь на 27 ноября 2026 года Силы обороны Украины во взаимодействии с повстанческим движением «Черная искра» нанесли удар беспилотниками по Ефремовскому заводу синтетического каучука в Тульской области. По данным OSINT-анализа ASTRA, взрывы и пожар также затронули соседнюю Ефремовскую ТЭЦ на улице Заводской, 3, питающую предприятие и город теплом и электричеством. Очевидцы сообщали о более чем двадцати взрывах и перебоях с отоплением, тогда как губернатор Дмитрий Миляев заявил о сбитии четырех БПЛА и отсутствии повреждений инфраструктуры. ЕЗСК выпускает полимеры и гидроксилированный полибутадиен — основу твердого ракетного топлива, применяемого в том числе в ракетах ОТРК «Искандер».",
+      "source": "Генштаб ВСУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Тульська область, м. Єфремов",
+      "target": "ВАТ «Єфремовський завод синтетичного каучуку» (ЄЗСК) та Єфремовська ТЕЦ",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА (СОУ та рух «Черная искра»)",
+      "details": "У ніч на 27 листопада 2026 року Сили оборони України у взаємодії з повстанським рухом «Черная искра» завдали удару безпілотниками по Єфремовському заводу синтетичного каучуку в Тульській області. За даними OSINT-аналізу ASTRA, вибухи та пожежа також зачепили сусідню Єфремовську ТЕЦ на вулиці Заводській, 3, яка живить підприємство та місто теплом і електрикою. Очевидці повідомляли про понад двадцять вибухів і зникнення опалення, тоді як губернатор Дмитро Міляєв заявив лише про чотири збиті БпЛА без пошкоджень інфраструктури. ЄЗСК виробляє полімери та гідроксильований полібутадієн — основу твердого ракетного палива, зокрема для балістичних ракет ОТРК «Іскандер».",
+      "source": "Генштаб ЗСУ, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Tula Oblast, Yefremov",
+      "target": "Yefremov Synthetic Rubber Plant (EZSK) and Yefremov CHP Plant",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs (Ukrainian Defense Forces and Chernaya Iskra)",
+      "details": "On the night of November 27, 2026, Ukrainian Defense Forces, cooperating with the Chernaya Iskra resistance movement, struck the Yefremov Synthetic Rubber Plant in Tula Oblast with drones. According to ASTRA's OSINT geolocation, explosions and a major fire also hit the adjacent Yefremov Combined Heat and Power Plant at 3 Zavodskaya Street, which supplies electricity and heating to both the factory and the city. Residents reported over twenty blasts and heating outages, while Governor Dmitry Milyaev claimed four drones were downed with no infrastructure damage. EZSK produces polymers and hydroxyl-terminated polybutadiene, a critical binder in solid rocket propellant for Iskander ballistic missiles.",
+      "source": "AFU General Staff, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/efremov_2711_img1.jpg",
+      "images/efremov_2711_img2.jpg",
+      "images/efremov_2711_img3.jpg",
+      "images/efremov_2711_img4.jpg"
+    ],
+    "video": [
+      "video/efremov_2711_vid1.mp4",
+      "video/efremov_2711_vid2.mp4"
+    ],
+    "id": 610
+  },
+  {
+    "date": "26.11.2026",
+    "lat": 45.242,
+    "lng": 38.106,
+    "distance": 367,
+    "ru": {
+      "region": "Краснодарский край, г. Славянск-на-Кубани",
+      "target": "Славянский НПЗ (ООО «Славянск ЭКО»)",
+      "category": "Нефтегаз",
+      "weapon": "Дальнобойные БПЛА (ГУР МО Украины)",
+      "details": "В ночь на 26 ноября 2026 года дальнобойные беспилотники ГУР МО Украины повторно атаковали нефтеперерабатывающий завод «Славянск ЭКО» в Славянске-на-Кубани. Видео очевидцев и камер наблюдения зафиксировали прямое попадание в наливную эстакаду и крупный пожар на промплощадке, а профильное издание Neftegaz.ru подтвердило поражение установки атмосферной дистилляции, резервуаров и трубопроводов темных нефтепродуктов с разливом сырья. Оперштаб Кубани сообщил о четырех пострадавших и повреждении жилых домов. Завод мощностью до 5,2 млн тонн в год стоял на ремонте после сентябрьской атаки, и новый удар сорвал его восстановление для снабжения войск РФ горючим.",
+      "source": "ГУР МО Украины, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Краснодарський край, м. Слов'янськ-на-Кубані",
+      "target": "Слов'янський НПЗ (ТОВ «Слов'янськ ЕКО»)",
+      "category": "Нафтогаз",
+      "weapon": "Далекобійні БпЛА (ГУР МО України)",
+      "details": "У ніч на 26 листопада 2026 року далекобійні безпілотники ГУР МО України повторно атакували нафтопереробний завод «Слов'янськ ЕКО» у Слов'янську-на-Кубані. Відео очевидців і камер спостереження зафіксували пряме влучання в наливну естакаду та масштабну пожежу на проммайданчику, а профільне видання Neftegaz.ru підтвердило ураження установки атмосферної дистиляції, резервуарів і трубопроводів темних нафтопродуктів із розливом сировини. Оперштаб Кубані повідомив про чотирьох постраждалих і пошкодження будинків. Завод потужністю до 5,2 млн тонн на рік простоював на ремонті після вересневої атаки, і новий удар зірвав його відновлення.",
+      "source": "ГУР МО України, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Krasnodar Krai, Slavyansk-on-Kuban",
+      "target": "Slavyansk Oil Refinery (Slavyansk ECO LLC)",
+      "category": "Oil & Gas",
+      "weapon": "Long-range UAVs (HUR)",
+      "details": "On the night of November 26, 2026, long-range drones of Ukraine's Defense Intelligence (HUR) conducted a follow-up strike on the Slavyansk ECO oil refinery in Slavyansk-on-Kuban. Eyewitness and CCTV footage captured a direct impact on the loading rack and intense flames inside the plant, while industry outlet Neftegaz.ru confirmed damage to an atmospheric distillation unit, storage tanks, and heavy-product pipelines with an oil spill. Regional authorities reported four injured residents and damaged nearby apartments. With an annual capacity of up to 5.2 million tons, the plant had already been offline for repairs since September, and the new strike delayed its restart for Russian military fuel supplies.",
+      "source": "HUR, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/slavyansk_2611_img1.jpg",
+      "images/slavyansk_2611_img2.jpg"
+    ],
+    "video": [
+      "video/slavyansk_2611_vid1.mp4",
+      "video/slavyansk_2611_vid2.mp4"
+    ],
+    "id": 609
+  },
+  {
+    "date": "26.11.2026",
+    "lat": 54.5449,
+    "lng": 53.8389,
+    "distance": 1290,
+    "ru": {
+      "region": "Республика Башкортостан, Туймазинский район, с. Субханкулово",
+      "target": "ЛПДС «Субханкулово» (АО «Транснефть — Урал»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА",
+      "details": "В ночь на 26 ноября 2026 года украинские ударные беспилотники атаковали линейную производственно-диспетчерскую станцию «Субханкулово» компании «Транснефть — Урал» в Башкортостане более чем в 1200 км от границы. Очевидцы насчитали до 25 взрывов и сняли крупный пожар с высоким столбом черного дыма, а глава Туймазинского района Булат Мусин подтвердил возгорание в промзоне. По данным Генштаба ВСУ и OSINT-проекта «КиберБорошно», на станции повреждены два резервуара РВС-10000, несколько РВС-5000 и загорелись два РВС-3000 с нефтью. Узел обеспечивает прием, хранение до 160 тысяч кубометров сырья и перекачку нефти из Западной Сибири и Башкортостана в направлении Альметьевска и Самары.",
+      "source": "Генштаб ВСУ, КиберБорошно, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "uk": {
+      "region": "Республіка Башкортостан, Туймазинський район, с. Субханкулово",
+      "target": "ЛВДС «Субханкулово» (АТ «Транснефть — Урал»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА",
+      "details": "У ніч на 26 листопада 2026 року українські ударні безпілотники атакували лінійну виробничо-диспетчерську станцію «Субханкулово» компанії «Транснефть — Урал» у Башкортостані на відстані понад 1200 км від кордону. Очевидці нарахували до 25 вибухів і зафільмували масштабну пожежу з високим стовпом чорного диму, а голова Туймазинського району Булат Мусін підтвердив займання в промзоні. За даними Генштабу ЗСУ та OSINT-проєкту «КіберБорошно», на станції пошкоджено два резервуари РВС-10000, кілька РВС-5000 і загорілися два РВС-3000 з нафтою. Вузол приймає, зберігає до 160 тисяч кубометрів сировини та перекачує нафту із Західного Сибіру в бік Альметьєвська і Самари.",
+      "source": "Генштаб ЗСУ, КіберБорошно, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "en": {
+      "region": "Republic of Bashkortostan, Tuymazinsky District, Subkhankulovo",
+      "target": "Subkhankulovo Linear Production and Dispatching Station (Transneft-Ural)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs",
+      "details": "On the night of November 26, 2026, Ukrainian strike drones targeted Transneft-Ural's Subkhankulovo Linear Production and Dispatching Station in Bashkortostan, over 1,200 kilometers from the border. Eyewitnesses reported up to 25 explosions and filmed a major fire sending a towering plume of black smoke into the sky, while district head Bulat Musin confirmed an industrial-zone blaze. According to the AFU General Staff and OSINT group CyberBoroshno, two RVS-10000 tanks and several RVS-5000 tanks were damaged, and two RVS-3000 crude tanks caught fire. With 160,000 cubic meters of storage, the hub routes oil from Western Siberia and Bashkortostan toward Almetyevsk and Samara.",
+      "source": "AFU General Staff, CyberBoroshno, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij"
+    },
+    "images": [
+      "images/subhankulovo_2611_img1.jpg",
+      "images/subhankulovo_2611_img2.jpg",
+      "images/subhankulovo_2611_img3.jpg",
+      "images/subhankulovo_2611_img4.jpg"
+    ],
+    "video": [
+      "video/subhankulovo_2611_vid1.mp4",
+      "video/subhankulovo_2611_vid2.mp4"
+    ],
+    "id": 608
+  },
+  {
+    "date": "26.11.2026",
+    "lat": 48.6394,
+    "lng": 43.785,
+    "distance": 455,
+    "ru": {
+      "region": "Волгоградская область, Калачевский район, пос. Октябрьский",
+      "target": "Военный аэродром «Мариновка» ВКС РФ",
+      "category": "Аэродромы",
+      "weapon": "Крылатые ракеты «Нептун» (ВМС ВСУ)",
+      "details": "В ночь на 26 ноября 2026 года ракетные войска Украины нанесли удар крылатыми ракетами берегового ракетного комплекса «Нептун» Военно-морских сил ВСУ по военному аэродрому «Мариновка» в Волгоградской области. По официальному заявлению Генерального штаба ВСУ, результаты попадания и степень повреждений инфраструктуры аэродрома уточняются. Авиабаза «Мариновка» используется Воздушно-космическими силами РФ для базирования истребителей-бомбардировщиков Су-34, которые ежедневно задействуются для нанесения ударов управляемыми авиационными бомбами по прифронтовым городам и позициям украинских войск на южном и восточном направлениях.",
+      "source": "Генштаб ВСУ, ASTRA, Exilenova+"
+    },
+    "uk": {
+      "region": "Волгоградська область, Калачевський район, сел. Октябрський",
+      "target": "Військовий аеродром «Мариновка» ВКС РФ",
+      "category": "Аеродроми",
+      "weapon": "Крилаті ракети «Нептун» (ВМС ЗСУ)",
+      "details": "У ніч на 26 листопада 2026 року ракетні війська України завдали удару крилатими ракетами берегового ракетного комплексу «Нептун» Військово-морських сил ЗСУ по військовому аеродрому «Мариновка» у Волгоградській області. За офіційним повідомленням Генерального штабу ЗСУ, результати влучання та ступінь пошкоджень інфраструктури авіабази уточнюються. Аеродром «Мариновка» використовується Повітряно-космічними силами РФ для базування винищувачів-бомбардувальників Су-34, які регулярно застосовуються для скидання керованих авіабомб по українських містах і позиціях Сил оборони на фронті, тож повторні удари по летовищу знижують інтенсивність ворожої авіації.",
+      "source": "Генштаб ЗСУ, ASTRA, Exilenova+"
+    },
+    "en": {
+      "region": "Volgograd Oblast, Kalachyovsky District, Oktyabrsky",
+      "target": "Marinovka Military Airbase (Russian Aerospace Forces)",
+      "category": "Airfields",
+      "weapon": "Neptune Cruise Missiles (Ukrainian Navy)",
+      "details": "On the night of November 26, 2026, Ukrainian missile forces struck the Marinovka military airbase in Volgograd Oblast using Neptune coastal cruise missiles operated by the Ukrainian Navy. According to an official statement from the AFU General Staff, the exact impact results and extent of damage to base infrastructure remain under assessment. Marinovka serves as a key forward staging airfield for Russian Su-34 fighter-bombers, which regularly launch guided aerial bomb sorties against Ukrainian frontline cities and defensive positions. Repeated strikes against the base aim to degrade Russian tactical air operations.",
+      "source": "AFU General Staff, ASTRA, Exilenova+"
+    },
+    "id": 607
+  },
+  {
+    "date": "26.11.2026",
+    "lat": 44.6555,
+    "lng": 41.9329,
+    "distance": 562,
+    "ru": {
+      "region": "Ставропольский край, г. Невинномысск",
+      "target": "Невинномысская ГРЭС (ПГУ-410) и промзона АО «Невинномысский Азот»",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА",
+      "details": "В ночь на 26 ноября 2026 года ударные беспилотники атаковали промышленную зону Невинномысска в Ставропольском крае, где расположены химкомбинат «Невинномысский Азот» и питающая его Невинномысская ГРЭС. По видео с камер наблюдения OSINT-аналитики ASTRA установили прямое попадание в парогазовую установку ПГУ-410 мощностью 410 МВт; очевидцы сообщали о более чем 30 взрывах. Губернатор Владимир Владимиров подтвердил повреждения производственных и энергетических объектов и двоих пострадавших, школы и вузы перевели на дистанционное обучение. «Невинномысский Азот» поставляет уксусную кислоту, аммиак и селитру российским предприятиям ВПК для производства взрывчатки.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Crimeanwind"
+    },
+    "uk": {
+      "region": "Ставропольський край, м. Невинномиськ",
+      "target": "Невинномиська ДРЕС (ПГУ-410) та промзона АТ «Невинномиський Азот»",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА",
+      "details": "У ніч на 26 листопада 2026 року ударні безпілотники атакували промислову зону Невинномиська у Ставропольському краї, де розташовані хімкомбінат «Невинномиський Азот» та Невинномиська ДРЕС, що його живить. За відео з камер спостереження OSINT-аналітики ASTRA зафіксували пряме влучання у парогазову установку ПГУ-410 потужністю 410 МВт; очевидці повідомляли про понад 30 вибухів. Губернатор Володимир Владіміров підтвердив пошкодження виробничих та енергетичних об'єктів і двох постраждалих, навчальні заклади перевели на дистанційний режим. «Невинномиський Азот» постачає оцтову кислоту, аміак і селітру підприємствам ВПК РФ для виготовлення вибухівки.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Crimeanwind"
+    },
+    "en": {
+      "region": "Stavropol Krai, Nevinnomyssk",
+      "target": "Nevinnomyssk State District Power Plant (CCGT-410) and Nevinnomyssky Azot Industrial Zone",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs",
+      "details": "On the night of November 26, 2026, strike drones targeted the industrial zone of Nevinnomyssk in Stavropol Krai, home to the Nevinnomyssky Azot chemical plant and the adjacent Nevinnomyssk power plant supplying it. Using surveillance footage, ASTRA OSINT analysts geolocated a direct hit on the 410 MW CCGT-410 combined-cycle gas turbine unit, while residents reported over 30 explosions. Governor Vladimir Vladimirov confirmed damage to industrial and energy facilities and two injuries, prompting schools to shift online. Nevinnomyssky Azot supplies acetic acid, ammonia, and nitrate compounds used by Russian defense plants to manufacture explosives.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Crimeanwind"
+    },
+    "images": [
+      "images/nevinnomyssk_2611_img1.jpg",
+      "images/nevinnomyssk_2611_img2.jpg"
+    ],
+    "video": [
+      "video/nevinnomyssk_2611_vid1.mp4",
+      "video/nevinnomyssk_2611_vid2.mp4"
+    ],
+    "id": 606
+  },
+  {
     "date": "25.11.2026",
     "lat": 53.0854,
     "lng": 48.3971,
