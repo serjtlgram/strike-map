@@ -1,5 +1,104 @@
 const strikeData = [
   {
+    "date": "30.11.2026",
+    "lat": 46.6806,
+    "lng": 38.2514,
+    "distance": 234,
+    "ru": {
+      "region": "Краснодарский край, г. Ейск",
+      "target": "Военный аэродром «Ейск» и ЗРК «Оса»",
+      "category": "Аэродромы",
+      "weapon": "Ударные БПЛА (1-й ОЦ БпС СБС и СОУ)",
+      "details": "29 ноября и в ночь на 30 ноября 2026 года операторы 1-го отдельного центра беспилотных систем СБС во взаимодействии с другими подразделениями Сил обороны Украины нанесли удар по военному аэродрому «Ейск» в Краснодарском крае. По данным Генштаба ВСУ и командования СБС, на территории авиабазы поражены ангары для хранения авиационной техники и резервуар с горючим. Кроме того, в районе Ейска зафиксировано точное попадание по зенитному ракетному комплексу «Оса», который прикрывал объект от воздушных атак. Минобороны РФ сообщило об отражении ночной атаки дронов над Кубанью и Азовским морем без подробностей о последствиях. На аэродроме базируется 859-й центр морской авиации ВМФ РФ и тактическая авиация, применяемая для ударов по южным регионам Украины.",
+      "source": "Генштаб ВСУ, Силы беспилотных систем (СБС), ASTRA"
+    },
+    "uk": {
+      "region": "Краснодарський край, м. Єйськ",
+      "target": "Військовий аеродром «Єйськ» та ЗРК «Оса»",
+      "category": "Аеродроми",
+      "weapon": "Ударні БпЛА (1-й ОЦ БпС СБС та СОУ)",
+      "details": "29 листопада та в ніч на 30 листопада 2026 року оператори 1-го окремого центру безпілотних систем СБС у взаємодії з іншими складовими Сил оборони України завдали удару по військовому аеродрому «Єйськ» у Краснодарському краї. За даними Генштабу ЗСУ та командування СБС, на авіабазі уражено ангари для зберігання авіаційної техніки й резервуар із пальним. Крім того, у районі Єйська зафіксовано влучання в зенітний ракетний комплекс «Оса», яким російські військові прикривали летовище від атак із повітря. Міноборони РФ звітувало про перехоплення безпілотників над Кубанню та Азовським морем, не коментуючи пошкодження бази. На летовищі дислокується 859-й центр морської авіації та бойові літаки, що завдають ударів по півдню України.",
+      "source": "Генштаб ЗСУ, Сили безпілотних систем (СБС), ASTRA"
+    },
+    "en": {
+      "region": "Krasnodar Krai, Yeysk",
+      "target": "Yeysk Military Airfield and Osa SAM System",
+      "category": "Airfields",
+      "weapon": "Strike UAVs (1st Separate Unmanned Systems Center and Ukrainian Defense Forces)",
+      "details": "On November 29 and overnight into November 30, 2026, operators of the Unmanned Systems Forces' 1st Separate Center, working with other Ukrainian Defense Forces units, struck the Yeysk military airfield in Krasnodar Krai. According to the AFU General Staff and USF command, the attack hit aircraft storage hangars and a fuel tank on the base. A strike also hit an Osa surface-to-air missile system deployed near Yeysk to defend the airfield from air raids. Russia's Defense Ministry claimed drone interceptions over Krasnodar Krai and the Sea of Azov without mentioning damage at the base. Yeysk hosts the Russian Navy's 859th Naval Aviation Training Center and tactical aircraft used to launch strikes against southern Ukraine.",
+      "source": "AFU General Staff, Unmanned Systems Forces (USF), ASTRA"
+    },
+    "id": 616
+  },
+  {
+    "date": "30.11.2026",
+    "lat": 54.5138,
+    "lng": 36.2612,
+    "distance": 413,
+    "ru": {
+      "region": "Калужская область, г. Калуга",
+      "target": "Промышленное предприятие в Калуге",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА",
+      "details": "В ночь на 30 ноября 2026 года беспилотные летательные аппараты атаковали промышленное предприятие на территории Калуги. Удар официально подтвердил губернатор Калужской области Владислав Шапша, не уточняя название пострадавшего завода из-за действующих региональных ограничений на публикацию сведений о последствиях атак. По словам главы региона, в результате попадания на объекте погиб один мужчина, еще один сотрудник получил ранения и был доставлен в областную больницу в состоянии средней тяжести. В Минобороны РФ заявили о перехвате части дронов над Калужской областью из 161 БПЛА, атаковавших российские регионы за ночь. На фоне налета в калужском аэропорту «Грабцево» вводились временные ограничения на прием и отправку авиарейсов.",
+      "source": "Губернатор Калужской области Владислав Шапша, ASTRA, Exilenova+, Meduza"
+    },
+    "uk": {
+      "region": "Калузька область, м. Калуга",
+      "target": "Промислове підприємство у Калузі",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА",
+      "details": "У ніч на 30 листопада 2026 року безпілотні літальні апарати атакували промислове підприємство в місті Калуга. Факт удару офіційно підтвердив губернатор Калузької області Владислав Шапша, однак назву ураженого заводу влада не розкрила через чинні обмеження на публікацію даних про наслідки атак. За повідомленням очільника регіону, внаслідок влучання на території підприємства загинув один чоловік, ще одного постраждалого госпіталізували до обласної лікарні у стані середньої тяжкості. У Міноборони РФ заявили про перехоплення частини дронів над Калужчиною серед 161 БпЛА, що атакували російські регіони тієї ночі. Через повітряну загрозу в калузькому аеропорту «Грабцево» запроваджувалися тимчасові обмеження на польоти.",
+      "source": "Губернатор Калузької області Владислав Шапша, ASTRA, Exilenova+, Meduza"
+    },
+    "en": {
+      "region": "Kaluga Oblast, Kaluga",
+      "target": "Industrial Facility in Kaluga",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs",
+      "details": "On the night of November 30, 2026, Ukrainian attack drones struck an industrial facility in the city of Kaluga. Regional Governor Vladislav Shapsha officially confirmed the drone hit on an industrial enterprise, withholding the plant's name under local reporting restrictions on strike aftermath. According to Shapsha, one man was killed at the site and another worker suffered moderate injuries and was taken to the regional hospital. Russia's Defense Ministry claimed air defenses intercepted drones over Kaluga Oblast as part of a 161-UAV overnight wave across multiple regions. During the raid, temporary flight restrictions were also imposed at Kaluga's Grabtsevo Airport.",
+      "source": "Kaluga Oblast Governor Vladislav Shapsha, ASTRA, Exilenova+, Meduza"
+    },
+    "id": 615
+  },
+  {
+    "date": "29.11.2026",
+    "lat": 53.5505,
+    "lng": 49.4697,
+    "distance": 985,
+    "ru": {
+      "region": "Самарская область, г. Тольятти (Северный промышленный узел)",
+      "target": "Химкомбинат «КуйбышевАзот» и завод «Тольяттикаучук» (ПАО «КуйбышевАзот» / ООО «Тольяттикаучук»)",
+      "category": "ВПК",
+      "weapon": "Дальнобойные БПЛА (ГУР МО и СОУ)",
+      "details": "В ночь на 29 ноября 2026 года операторы дальнобойных дронов ГУР МО Украины атаковали промышленную зону Тольятти в Самарской области. В украинской разведке официально подтвердили поражение химпредприятия «КуйбышевАзот», производящего сырье для взрывчатки, боеприпасов и высоковязкие полиамиды для ракетной отрасли. Одновременно очевидцы насчитали около 15 прилетов, а OSINT-анализ ASTRA зафиксировал крупный пожар и густой столб дыма на соседнем заводе «Тольяттикаучук», выпускающем синтетические каучуки для твердого ракетного топлива и военных шин. Губернатор Вячеслав Федорищев заявил о сбитии более 20 дронов, нацеленных на промышленные объекты, утверждая об отсутствии пострадавших. На кадрах местных жителей видны ночное зарево и утреннее задымление промзоны.",
+      "source": "ГУР МО Украины, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, власти Самарской области"
+    },
+    "uk": {
+      "region": "Самарська область, м. Тольятті (Північний промисловий вузол)",
+      "target": "Хімкомбінат «КуйбишевАзот» та завод «Тольяттікаучук» (ПАТ «КуйбишевАзот» / ТОВ «Тольяттікаучук»)",
+      "category": "ВПК",
+      "weapon": "Далекобійні БпЛА (ГУР МО та СОУ)",
+      "details": "У ніч на 29 листопада 2026 року оператори далекобійних дронів ГУР МО України атакували промислову зону Тольятті в Самарській області. В українській розвідці офіційно підтвердили ураження хімпідприємства «КуйбишевАзот», яке виробляє сировину для вибухівки, боєприпасів та високов'язкі поліаміди для ракетної галузі. Водночас очевидці нарахували близько 15 прильотів, а OSINT-аналіз ASTRA зафіксував велику пожежу та густий стовп диму на сусідньому заводі «Тольяттікаучук», що випускає синтетичні каучуки для твердого ракетного палива й військових шин. Губернатор В'ячеслав Федорищев заявив про збиття понад 20 безпілотників, спрямованих на промпідприємства, запевняючи про відсутність постраждалих. На кадрах очевидців видно нічну заграву та ранкове задимлення.",
+      "source": "ГУР МО України, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, влада Самарської області"
+    },
+    "en": {
+      "region": "Samara Oblast, Tolyatti (Northern Industrial Hub)",
+      "target": "KuibyshevAzot Chemical Plant and Tolyattikauchuk Plant (PJSC KuibyshevAzot / LLC Tolyattikauchuk)",
+      "category": "Military-Industrial Complex",
+      "weapon": "Long-range UAVs (DIU and Ukrainian Defense Forces)",
+      "details": "On the night of November 29, 2026, long-range drone operators of Ukraine's Defense Intelligence (DIU) struck the industrial zone in Tolyatti, Samara Oblast. Ukrainian intelligence officially confirmed hits on the KuibyshevAzot chemical plant, which produces raw materials for explosives and ammunition as well as high-viscosity polyamides for missile manufacturing. Eyewitnesses reported around 15 impacts, and ASTRA's OSINT geolocation identified a major fire and thick smoke rising from the adjacent Tolyattikauchuk plant, which supplies synthetic rubbers used in solid rocket propellants and military tires. Governor Vyacheslav Fedorishchev claimed over 20 drones targeting industrial facilities were downed with no casualties. Local footage showed a bright night blaze and heavy smoke plumes over the industrial district.",
+      "source": "DIU of Ukraine, ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Samara Oblast authorities"
+    },
+    "images": [
+      "images/tolyatti_2911_img1.jpg",
+      "images/tolyatti_2911_img2.jpg",
+      "images/tolyatti_2911_img3.jpg",
+      "images/tolyatti_2911_img4.jpg"
+    ],
+    "id": 614
+  },
+  {
     "date": "28.11.2026",
     "lat": 47.782,
     "lng": 39.851,
