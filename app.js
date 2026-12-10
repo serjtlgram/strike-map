@@ -116,13 +116,180 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const supportedLangs = ['uk', 'ru', 'en'];
+    function toAssetUrl(src) {
+        if (!src) return src;
+        if (window.location.protocol === 'file:' || src.startsWith('/') || /^https?:\/\//i.test(src) || src.startsWith('data:')) {
+            return src;
+        }
+        return '/' + src;
+    }
+
+    function parseRouteFromUrl() {
+        const injected = (typeof window.__INITIAL_ROUTE__ === 'object' && window.__INITIAL_ROUTE__) ? window.__INITIAL_ROUTE__ : {};
+        const pathName = window.location.pathname || '/';
+        const pathMatch = pathName.match(/^\/(uk|ru|en)(?:\/(.*))?$/i);
+        const langFromPath = injected.lang || (pathMatch ? pathMatch[1].toLowerCase() : null);
+        const subPath = (pathMatch ? (pathMatch[2] || '') : pathName.replace(/^\/+/, '')).replace(/\/+$/, '');
+
+        let section = injected.section || null;
+        let id = injected.id || null;
+
+        if (!section && /^(npz|wb|ozon)$/i.test(subPath)) {
+            section = subPath.toLowerCase();
+        }
+        const strikeMatch = subPath.match(/^strike\/(\d+)$/i);
+        if (!id && strikeMatch) {
+            id = strikeMatch[1];
+        }
+        if (!id) {
+            const urlParams = new URLSearchParams(window.location.search);
+            const qId = urlParams.get('id');
+            if (qId) id = qId;
+        }
+        const hash = (window.location.hash || '').toLowerCase();
+        if (!section && (hash === '#npz' || hash === '#wb' || hash === '#ozon')) {
+            section = hash.slice(1);
+        }
+        return { lang: langFromPath, section, id, isLangPrefixed: Boolean(pathMatch) };
+    }
+
+    const initialRoute = parseRouteFromUrl();
+    let isLangPrefixedPath = initialRoute.isLangPrefixed;
+    let activeSection = null;
+    let activeStrikeItem = null;
+
+    const seoMeta = {
+        home: {
+            en: {
+                title: 'Deep Strike Map — Struck Military, Oil & Industrial Facilities in Russia (OSINT)',
+                description: 'Interactive OSINT map of struck military, oil refining, energy, and industrial facilities in Russia with geolocation, dates, photos, and videos.'
+            },
+            ru: {
+                title: 'Карта ударов по РФ — Поражённые военные, НПЗ и промышленные объекты (OSINT)',
+                description: 'Интерактивная OSINT-карта ударов по военным объектам, НПЗ, нефтебазам, заводам ВПК, аэродромам и складам в России с фото, видео и геолокацией.'
+            },
+            uk: {
+                title: 'Карта ударів по РФ — Уражені військові, НПЗ та промислові об’єкти (OSINT)',
+                description: 'Інтерактивна OSINT-карта ударів по військових об’єктах, НПЗ, нафтобазах, заводах ВПК, аеродромах та складах у Росії з фото, відео та геолокацією.'
+            }
+        },
+        npz: {
+            en: {
+                title: '35 Largest Russian Oil Refineries (NPZ) — Strike Status & Capacity | Deep Strike Map',
+                description: 'Ranking of the 35 largest Russian oil refineries by refining capacity (~317.7M tons/yr), drone strike status, and operational impact.'
+            },
+            ru: {
+                title: '35 крупнейших НПЗ России — карта ударов, статус и мощность | Карта ударов',
+                description: 'Рейтинг 35 крупнейших нефтеперерабатывающих заводов России по мощности переработки, статус поражения и вывода из строя.'
+            },
+            uk: {
+                title: '35 найбільших НПЗ Росії — карта ударів, статус та потужність | Карта ударів',
+                description: 'Рейтинг 35 найбільших нафтопереробних заводів Росії за потужністю переробки, статус ураження та виведення з ладу.'
+            }
+        },
+        wb: {
+            en: {
+                title: 'Largest Wildberries Warehouses in Russia — Strike & Fire Status | Deep Strike Map',
+                description: 'Tracking the largest Wildberries fulfillment centers in Russia (45,000+ m²) by area, strike status, fires, and operational disruptions.'
+            },
+            ru: {
+                title: 'Крупнейшие склады Wildberries в России — статус ударов и пожаров | Карта ударов',
+                description: 'Мониторинг крупнейших логистических центров и складов Wildberries от 45 000 м²: площадь, статус поражения и пожаров.'
+            },
+            uk: {
+                title: 'Найбільші склади Wildberries у Росії — статус ударів та пожеж | Карта ударів',
+                description: 'Моніторинг найбільших логістичних центрів і складів Wildberries від 45 000 м²: площа, статус ураження та пожеж.'
+            }
+        },
+        ozon: {
+            en: {
+                title: 'Largest Ozon Warehouses in Russia — Strike & Fire Status | Deep Strike Map',
+                description: 'Tracking the largest Ozon fulfillment centers in Russia (45,000+ m²) by area, strike status, fires, and operational disruptions.'
+            },
+            ru: {
+                title: 'Крупнейшие склады Ozon в России — статус ударов и пожаров | Карта ударов',
+                description: 'Мониторинг крупнейших фулфилмент-центров и складов Ozon от 45 000 м²: площадь, статус поражения и пожаров.'
+            },
+            uk: {
+                title: 'Найбільші склади Ozon у Росії — статус ударів та пожеж | Карта ударів',
+                description: 'Моніторинг найбільших фулфілмент-центрів і складів Ozon від 45 000 м²: площа, статус ураження та пожеж.'
+            }
+        }
+    };
+
+    function updateSeoMeta({ section = null, strike = null } = {}) {
+        const lang = supportedLangs.includes(currentLang) ? currentLang : 'en';
+        let title = seoMeta.home[lang].title;
+        let description = seoMeta.home[lang].description;
+
+        if (strike) {
+            const loc = strike[lang] || strike.en || strike.ru || {};
+            const target = loc.target || '';
+            const region = loc.region || '';
+            const date = strike.date || '';
+            const details = (loc.details || '').replace(/\s+/g, ' ').trim();
+            title = `${target}${date ? ' (' + date + ')' : ''}${region ? ' — ' + region : ''} | Deep Strike Map`;
+            if (details) {
+                description = details.length > 160 ? details.slice(0, 157).trimEnd() + '...' : details;
+            }
+        } else if (section && seoMeta[section] && seoMeta[section][lang]) {
+            title = seoMeta[section][lang].title;
+            description = seoMeta[section][lang].description;
+        }
+
+        document.title = title;
+        const descEl = document.querySelector('meta[name="description"]');
+        if (descEl) descEl.setAttribute('content', description);
+    }
+
+    function buildCleanPath(section = null, langOverride = null) {
+        const lang = langOverride || currentLang;
+        const prefix = isLangPrefixedPath ? `/${lang}` : '';
+        if (section) {
+            return `${prefix}/${section}`;
+        }
+        return prefix ? `${prefix}/` : '/';
+    }
+
+    function getLatestUpdatedLabel(lang) {
+        if (typeof strikeData === 'undefined' || !Array.isArray(strikeData) || strikeData.length === 0) return null;
+        let maxVal = -1;
+        let maxMonth = null;
+        let maxYear = null;
+        for (const item of strikeData) {
+            if (!item || !item.date) continue;
+            const parts = String(item.date).split('.');
+            if (parts.length !== 3) continue;
+            const d = parseInt(parts[0], 10);
+            const m = parseInt(parts[1], 10);
+            const y = parseInt(parts[2], 10);
+            if (!d || !m || !y) continue;
+            const val = y * 10000 + m * 100 + d;
+            if (val > maxVal) {
+                maxVal = val;
+                maxMonth = m;
+                maxYear = y;
+            }
+        }
+        if (!maxMonth || !maxYear) return null;
+        const months = {
+            ru: ['', 'Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'],
+            uk: ['', 'Січень', 'Лютий', 'Березень', 'Квітень', 'Травень', 'Червень', 'Липень', 'Серпень', 'Вересень', 'Жовтень', 'Листопад', 'Грудень'],
+            en: ['', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+        };
+        const prefixes = { ru: 'Обновлено:', uk: 'Оновлено:', en: 'Updated:' };
+        const mName = (months[lang] || months.en)[maxMonth];
+        if (!mName) return null;
+        return `${prefixes[lang] || prefixes.en} ${mName} ${maxYear}`;
+    }
+
     function getDefaultLang() {
         const browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
         if (browserLang.startsWith('ru')) return 'ru';
         if (browserLang.startsWith('uk')) return 'uk';
         return 'en';
     }
-    let currentLang = localStorage.getItem('strike-map-lang') || getDefaultLang();
+    let currentLang = initialRoute.lang || localStorage.getItem('strike-map-lang') || getDefaultLang();
 
     function setLang(lang) {
         currentLang = lang;
@@ -130,6 +297,11 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Update HTML lang attribute
         document.documentElement.lang = lang;
+
+        const dynamicUpdated = getLatestUpdatedLabel(lang);
+        if (dynamicUpdated && i18n.updated) {
+            i18n.updated[lang] = dynamicUpdated;
+        }
         
         document.querySelectorAll('.lang-selector').forEach(btn => {
             if (btn.getAttribute('data-set-lang') === lang) {
@@ -150,6 +322,16 @@ document.addEventListener('DOMContentLoaded', () => {
             const key = el.getAttribute('data-i18n-placeholder');
             if (i18n[key] && i18n[key][lang]) el.placeholder = i18n[key][lang];
         });
+
+        if (isLangPrefixedPath && window.location.protocol !== 'file:') {
+            const targetPath = activeStrikeItem
+                ? `/${lang}/strike/${activeStrikeItem.id}`
+                : buildCleanPath(activeSection, lang);
+            if (window.location.pathname !== targetPath) {
+                history.replaceState(null, '', targetPath + window.location.search);
+            }
+        }
+        updateSeoMeta({ section: activeSection, strike: activeStrikeItem });
 
         // Populate/update month filter options with correct lang
         if (typeof populateMonthFilter === 'function') populateMonthFilter();
@@ -423,12 +605,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 thumbnailsHtml = `<div class="desktop-only-flex flex-col gap-2 mt-2 w-full">`;
                 for (let i = 1; i < sortedImages.length; i++) {
                     const isVideo = sortedImages[i].toLowerCase().endsWith('.mp4');
+                    const mediaUrl = toAssetUrl(sortedImages[i]);
                     thumbnailsHtml += `
                         <div class="w-full h-16 rounded-lg shadow-sm overflow-hidden relative border theme-border hover:opacity-90 transition group" onclick="event.stopPropagation(); window.openFullscreenGallery('${imagesJson}', ${i})">
                             ${isVideo ? videoIconBadge : photoIconBadge}
                             ${isVideo ? 
-                        `<video src="${sortedImages[i]}#t=0.1" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500 pointer-events-none" preload="metadata" muted playsinline></video><div class="absolute inset-0 flex items-center justify-center bg-black/20 pointer-events-none"><svg class="w-6 h-6 text-white drop-shadow-md" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>` : 
-                        `<img src="${sortedImages[i]}" alt="${item.target}" class="absolute inset-0 w-full h-full object-cover hover:scale-105 transition duration-500">`}
+                        `<video src="${mediaUrl}#t=0.1" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500 pointer-events-none" preload="metadata" muted playsinline></video><div class="absolute inset-0 flex items-center justify-center bg-black/20 pointer-events-none"><svg class="w-6 h-6 text-white drop-shadow-md" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>` : 
+                        `<img src="${mediaUrl}" alt="${item.target}" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover hover:scale-105 transition duration-500">`}
                         </div>
                     `;
                 }
@@ -436,13 +619,14 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             
             const mainIsVideo = mainImg.toLowerCase().endsWith('.mp4');
+            const mainMediaUrl = toAssetUrl(mainImg);
             imageHtml = `
                 <div class="popup-image-col shrink-0 w-full md:w-40 lg:w-48 flex flex-col justify-start cursor-pointer group">
                     <div class="popup-image-container w-full h-32 md:h-auto md:min-h-[140px] rounded-xl shadow-sm overflow-hidden relative border theme-border" onclick="window.openFullscreenGallery('${imagesJson}', 0)">
                         ${mainIsVideo ? videoIconBadge : photoIconBadge}
                         ${mainIsVideo ? 
-                        `<video src="${mainImg}#t=0.1" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" preload="metadata" muted playsinline></video><div class="absolute inset-0 flex items-center justify-center bg-black/20 pointer-events-none"><svg class="w-12 h-12 text-white drop-shadow-md" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>` : 
-                        `<img src="${mainImg}" alt="${item.target}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500">`}
+                        `<video src="${mainMediaUrl}#t=0.1" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" preload="metadata" muted playsinline></video><div class="absolute inset-0 flex items-center justify-center bg-black/20 pointer-events-none"><svg class="w-12 h-12 text-white drop-shadow-md" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>` : 
+                        `<img src="${mainMediaUrl}" alt="${item.target}" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500">`}
                         ${countHtml}
                         <div class="absolute bottom-2 right-2 bg-black/70 text-white text-[10px] font-medium px-2 py-1 rounded-md flex items-center gap-1 shadow-lg pointer-events-none">
                             <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
@@ -457,13 +641,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const videoIconBadge = `<div class="absolute top-2 left-2 bg-black/60 text-white p-1 rounded-md shadow-sm pointer-events-none z-10"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg></div>`;
             const photoIconBadge = `<div class="absolute top-2 left-2 bg-black/60 text-white p-1 rounded-md shadow-sm pointer-events-none z-10"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg></div>`;
 
+            const singleMediaUrl = toAssetUrl(item.image);
             imageHtml = `
                 <div class="popup-image-col shrink-0 w-full md:w-40 lg:w-48 flex flex-col justify-start cursor-pointer group" onclick="window.openFullscreenImage('${item.image}')">
                     <div class="popup-image-container w-full h-32 md:h-auto md:min-h-[140px] rounded-xl shadow-sm overflow-hidden relative border theme-border">
                         ${isVideo ? videoIconBadge : photoIconBadge}
                         ${isVideo ? 
-                        `<video src="${item.image}#t=0.1" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" preload="metadata" muted playsinline></video><div class="absolute inset-0 flex items-center justify-center bg-black/20 pointer-events-none"><svg class="w-12 h-12 text-white drop-shadow-md" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>` : 
-                        `<img src="${item.image}" alt="${item.target}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500">`}
+                        `<video src="${singleMediaUrl}#t=0.1" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" preload="metadata" muted playsinline></video><div class="absolute inset-0 flex items-center justify-center bg-black/20 pointer-events-none"><svg class="w-12 h-12 text-white drop-shadow-md" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>` : 
+                        `<img src="${singleMediaUrl}" alt="${item.target}" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500">`}
                         <div class="absolute bottom-2 right-2 bg-black/70 text-white text-[10px] font-medium px-2 py-1 rounded-md flex items-center gap-1 shadow-lg pointer-events-none">
                             <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                             <span>${textExpand}</span>
@@ -548,9 +733,10 @@ document.addEventListener('DOMContentLoaded', () => {
     window.copyEventLink = function(id, e) {
         if (e) e.stopPropagation();
         if (window.va) window.va('track', 'CopyLinkClicked', { id: String(id) });
-        const url = new URL(window.location.href);
-        url.searchParams.set('id', id);
-        navigator.clipboard.writeText(url.toString()).then(() => {
+        const shareUrl = window.location.protocol === 'file:'
+            ? (() => { const u = new URL(window.location.href); u.searchParams.set('id', id); return u.toString(); })()
+            : `${window.location.origin}/${currentLang}/strike/${id}`;
+        navigator.clipboard.writeText(shareUrl).then(() => {
             showToast(i18n.copied[currentLang]);
         }).catch(err => {
             console.error('Failed to copy: ', err);
@@ -600,7 +786,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const modalVideo = document.getElementById('modalVideo');
         const counter = document.getElementById('imageCounter');
         if (currentGalleryImages.length > 0) {
-            const currentSrc = currentGalleryImages[currentGalleryIndex];
+            const currentSrc = toAssetUrl(currentGalleryImages[currentGalleryIndex]);
             const isVideo = currentSrc.toLowerCase().endsWith('.mp4');
             const activeElement = isVideo ? modalVideo : modalImg;
             const hiddenElement = isVideo ? modalImg : (modalVideo || null);
@@ -794,6 +980,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
             marker.on('popupopen', () => {
                 listItem.classList.add('theme-active-item');
+                activeStrikeItem = item;
+                updateSeoMeta({ strike: item });
                 if (window.innerWidth >= 768) {
                     listItem.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
                 }
@@ -801,6 +989,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
             marker.on('popupclose', () => {
                 listItem.classList.remove('theme-active-item');
+                if (activeStrikeItem && activeStrikeItem.id === item.id) {
+                    activeStrikeItem = null;
+                    updateSeoMeta({ section: activeSection });
+                }
             });
 
             objectList.appendChild(listItem);
@@ -1496,8 +1688,13 @@ document.addEventListener('DOMContentLoaded', () => {
             backdrop.classList.add('opacity-100', 'pointer-events-auto');
         }
         renderNpzDrawer();
-        if (window.location.hash !== '#npz') {
-            history.replaceState(null, '', '#npz');
+        activeSection = 'npz';
+        updateSeoMeta({ section: 'npz' });
+        if (window.location.protocol !== 'file:') {
+            const targetUrl = buildCleanPath('npz');
+            if (window.location.pathname !== targetUrl || window.location.hash) {
+                history.replaceState(null, '', targetUrl);
+            }
         }
         if (window.va) window.va('track', 'NpzDrawerOpened');
     }
@@ -1514,8 +1711,12 @@ document.addEventListener('DOMContentLoaded', () => {
             backdrop.classList.remove('opacity-100', 'pointer-events-auto');
         }
         hideNpzTooltip();
-        if (window.location.hash === '#npz') {
-            history.replaceState(null, '', window.location.pathname + window.location.search);
+        if (activeSection === 'npz') {
+            activeSection = null;
+            updateSeoMeta({ strike: activeStrikeItem });
+            if (window.location.protocol !== 'file:') {
+                history.replaceState(null, '', buildCleanPath(null));
+            }
         }
     }
 
@@ -1900,8 +2101,13 @@ document.addEventListener('DOMContentLoaded', () => {
             backdrop.classList.add('opacity-100');
         }
         renderWbDrawer();
-        if (window.location.hash !== '#wb') {
-            history.replaceState(null, '', '#wb');
+        activeSection = 'wb';
+        updateSeoMeta({ section: 'wb' });
+        if (window.location.protocol !== 'file:') {
+            const targetUrl = buildCleanPath('wb');
+            if (window.location.pathname !== targetUrl || window.location.hash) {
+                history.replaceState(null, '', targetUrl);
+            }
         }
         if (window.va) window.va('track', 'WbDrawerOpened');
     }
@@ -1916,8 +2122,12 @@ document.addEventListener('DOMContentLoaded', () => {
             backdrop.classList.remove('opacity-100');
         }
         hideWbTooltip();
-        if (window.location.hash === '#wb') {
-            history.replaceState(null, '', window.location.pathname + window.location.search);
+        if (activeSection === 'wb') {
+            activeSection = null;
+            updateSeoMeta({ strike: activeStrikeItem });
+            if (window.location.protocol !== 'file:') {
+                history.replaceState(null, '', buildCleanPath(null));
+            }
         }
     }
 
@@ -2303,8 +2513,13 @@ document.addEventListener('DOMContentLoaded', () => {
             backdrop.classList.add('opacity-100');
         }
         renderOzonDrawer();
-        if (window.location.hash !== '#ozon') {
-            history.replaceState(null, '', '#ozon');
+        activeSection = 'ozon';
+        updateSeoMeta({ section: 'ozon' });
+        if (window.location.protocol !== 'file:') {
+            const targetUrl = buildCleanPath('ozon');
+            if (window.location.pathname !== targetUrl || window.location.hash) {
+                history.replaceState(null, '', targetUrl);
+            }
         }
         if (window.va) window.va('track', 'OzonDrawerOpened');
     }
@@ -2319,8 +2534,12 @@ document.addEventListener('DOMContentLoaded', () => {
             backdrop.classList.remove('opacity-100');
         }
         hideOzonTooltip();
-        if (window.location.hash === '#ozon') {
-            history.replaceState(null, '', window.location.pathname + window.location.search);
+        if (activeSection === 'ozon') {
+            activeSection = null;
+            updateSeoMeta({ strike: activeStrikeItem });
+            if (window.location.protocol !== 'file:') {
+                history.replaceState(null, '', buildCleanPath(null));
+            }
         }
     }
 
@@ -2377,8 +2596,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 2500);
     }
 
-    function copyDrawerLink(hashTag) {
-        const url = window.location.origin + window.location.pathname + window.location.search + hashTag;
+    function copyDrawerLink(section) {
+        const cleanSection = String(section || '').replace(/^#/, '');
+        const url = window.location.protocol === 'file:'
+            ? (window.location.origin + window.location.pathname + window.location.search + '#' + cleanSection)
+            : `${window.location.origin}/${currentLang}/${cleanSection}`;
         if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(url).then(() => {
                 showShareToast();
@@ -2412,7 +2634,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (shareNpzBtn) {
         shareNpzBtn.addEventListener('click', (e) => {
             e.stopPropagation();
-            copyDrawerLink('#npz');
+            copyDrawerLink('npz');
         });
     }
 
@@ -2420,7 +2642,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (shareWbBtn) {
         shareWbBtn.addEventListener('click', (e) => {
             e.stopPropagation();
-            copyDrawerLink('#wb');
+            copyDrawerLink('wb');
         });
     }
 
@@ -2428,17 +2650,18 @@ document.addEventListener('DOMContentLoaded', () => {
     if (shareOzonBtn) {
         shareOzonBtn.addEventListener('click', (e) => {
             e.stopPropagation();
-            copyDrawerLink('#ozon');
+            copyDrawerLink('ozon');
         });
     }
 
     function checkUrlHash() {
-        const hash = (window.location.hash || '').toLowerCase();
-        if (hash === '#npz') {
+        const route = parseRouteFromUrl();
+        const section = route.section;
+        if (section === 'npz') {
             openNpzDrawer();
-        } else if (hash === '#wb') {
+        } else if (section === 'wb') {
             openWbDrawer();
-        } else if (hash === '#ozon') {
+        } else if (section === 'ozon') {
             openOzonDrawer();
         }
     }
@@ -2448,13 +2671,14 @@ document.addEventListener('DOMContentLoaded', () => {
     setLang(currentLang);
     checkUrlHash();
 
-    // Check for ID in URL to automatically open a specific popup
+    // Check for ID in URL (/strike/:id or ?id=) to automatically open a specific popup
     try {
-        const urlParams = new URLSearchParams(window.location.search);
-        const eventIdToOpen = urlParams.get('id');
+        const eventIdToOpen = initialRoute.id;
         if (eventIdToOpen) {
-            const targetMarkerObj = activeMarkers.find(m => m && m.data && m.data.id && m.data.id.toString() === eventIdToOpen);
+            const targetMarkerObj = activeMarkers.find(m => m && m.data && m.data.id && m.data.id.toString() === String(eventIdToOpen));
             if (targetMarkerObj && targetMarkerObj.marker && typeof targetMarkerObj.marker.getLatLng === 'function') {
+                activeStrikeItem = targetMarkerObj.data;
+                updateSeoMeta({ strike: targetMarkerObj.data });
                 // Wait for map to finish initial rendering
                 setTimeout(() => {
                     try {

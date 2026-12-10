@@ -1,0 +1,66 @@
+{
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "{index.html,data.js}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap"
+    },
+    {
+      "source": "/:lang(ru|uk|en)",
+      "destination": "/api/render?lang=:lang"
+    },
+    {
+      "source": "/:lang(ru|uk|en)/",
+      "destination": "/api/render?lang=:lang"
+    },
+    {
+      "source": "/:section(npz|wb|ozon)",
+      "destination": "/api/render?section=:section"
+    },
+    {
+      "source": "/:lang(ru|uk|en)/:section(npz|wb|ozon)",
+      "destination": "/api/render?lang=:lang&section=:section"
+    },
+    {
+      "source": "/strike/:id(\\d+)",
+      "destination": "/api/render?id=:id"
+    },
+    {
+      "source": "/:lang(ru|uk|en)/strike/:id(\\d+)",
+      "destination": "/api/render?lang=:lang&id=:id"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(index\\.backup|astra|astra_m|baza|baza_s|ria|unn)\\.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(images|video)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(favicon\\.webp|favicon-48\\.png|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|og-image\\.jpg|site\\.webmanifest)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ]
+}
