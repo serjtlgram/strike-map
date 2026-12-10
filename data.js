@@ -1,5 +1,351 @@
 const strikeData = [
   {
+    "id": 625,
+    "date": "09.12.2026",
+    "lat": 47.2001,
+    "lng": 38.8819,
+    "distance": 196,
+    "images": [
+      "images/atlant_aero_0912_img1.jpg",
+      "images/atlant_aero_0912_img2.jpg",
+      "images/atlant_aero_0912_img3.jpg",
+      "images/atlant_aero_0912_img4.jpg"
+    ],
+    "video": [
+      "video/atlant_aero_0912_vid1.mp4",
+      "video/atlant_aero_0912_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Ростовская область, г. Таганрог",
+      "target": "Завод ударных БПЛА «Атлант-Аеро»",
+      "category": "ВПК",
+      "weapon": "Крылатые ракеты «Нептун»",
+      "details": "Днём 9 декабря 2026 года Силы обороны Украины нанесли удар крылатыми ракетами «Нептун» по заводу «Атлант-Аеро» в Таганроге Ростовской области. По данным OSINT-анализа и спутниковых снимков, 3–4 ракеты поразили производственные корпуса предприятия прямо во время дневной смены, несмотря на натянутые над цехами антидроновые сетки. В результате попаданий полностью уничтожены три производственных цеха и ещё один получил существенные повреждения. Губернатор Ростовской области Юрий Слюсарь подтвердил гибель 9 человек и обращение за медицинской помощью 78 пострадавших, из которых 60 были госпитализированы, а в регионе на 11 декабря объявили траур. Предприятие «Атлант-Аеро» специализируется на разработке и серийной сборке ударно-разведывательных БПЛА типа «Молния» и комплектующих к беспилотникам «Орион».",
+      "source": "Кіберборошно, ASTRA, Exilenova+, губернатор Слюсарь"
+    },
+    "uk": {
+      "region": "Ростовська область, м. Таганрог",
+      "target": "Завод ударних БпЛА «Атлант-Аеро»",
+      "category": "ВПК",
+      "weapon": "Крилаті ракети «Нептун»",
+      "details": "Удень 9 грудня 2026 року Сили оборони України завдали удару крилатими ракетами «Нептун» по заводу «Атлант-Аеро» в Таганрозі Ростовської області. За даними OSINT-аналізу та супутникових знімків, 3–4 ракети влучили у виробничі корпуси підприємства безпосередньо під час денної зміни, попри встановлені над цехами антидронові сітки. Внаслідок ударів повністю знищено три виробничі цехи та ще один зазнав суттєвих пошкоджень. Губернатор Ростовської області Юрій Слюсар підтвердив загибель 9 людей і звернення по медичну допомогу 78 постраждалих, із яких 60 госпіталізовано, а в області на 11 грудня оголосили день жалоби. Підприємство «Атлант-Аеро» спеціалізується на розробці та серійному складанні ударно-розвідувальних БпЛА типу «Молнія» та комплектуючих до дронів «Оріон».",
+      "source": "Кіберборошно, ASTRA, Exilenova+, губернатор Слюсар"
+    },
+    "en": {
+      "region": "Rostov Oblast, Taganrog",
+      "target": "Atlant-Aero UAV Manufacturing Plant",
+      "category": "Military-Industrial Complex",
+      "weapon": "Neptune cruise missiles",
+      "details": "During the daytime on December 9, 2026, Ukrainian Defense Forces struck the Atlant-Aero drone manufacturing plant in Taganrog, Rostov Oblast, with Neptune cruise missiles. According to OSINT geolocation and satellite imagery, three to four missiles hit the production halls during the day shift, bypassing anti-drone netting installed over the roofs. The strike completely destroyed three production workshops and heavily damaged a fourth building. Rostov Oblast Governor Yuri Slyusar confirmed 9 fatalities and 78 injured, with 60 people hospitalized and a regional day of mourning declared for December 11. Atlant-Aero develops and mass-produces Molniya strike-reconnaissance UAVs as well as components for Orion drones used by Russian forces against Ukrainian cities.",
+      "source": "Kiberboroshno, ASTRA, Exilenova+, Governor Slyusar"
+    }
+  },
+  {
+    "id": 624,
+    "date": "08.12.2026",
+    "lat": 45.2014,
+    "lng": 39.2353,
+    "distance": 413,
+    "images": [
+      "images/dinskaya_0812_img1.jpg",
+      "images/dinskaya_0812_img2.jpg",
+      "images/dinskaya_0812_img3.jpg",
+      "images/dinskaya_0812_img4.jpg"
+    ],
+    "video": [
+      "video/dinskaya_0812_vid1.mp4",
+      "video/dinskaya_0812_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Краснодарский край, ст. Динская",
+      "target": "Нефтебаза «Динская» («Роснефть-Кубаньнефтепродукт»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА (ЦСО «Альфа» СБУ)",
+      "details": "Поздним вечером 8 декабря 2026 года беспилотники Центра спецопераций «Альфа» СБУ поразили нефтебазу «Динская» компании «Роснефть-Кубаньнефтепродукт» в Краснодарском крае. На объекте по улице Железнодорожной, 121А произошла серия мощных взрывов и вспыхнул масштабный пожар в резервуарном парке, который продолжался до утра следующего дня. Спутниковые данные NASA FIRMS зафиксировали интенсивные очаги горения на территории нефтебазы и прилегающей АЗС. По данным кубанского оперштаба, в результате атаки пострадали шесть человек, четверо из которых были переведены в больницы Краснодара, также повреждены 12 частных домов. Нефтебаза хранит бензин, дизельное топливо и масла, являясь важным звеном топливной логистики для снабжения оккупационных сил в Крыму.",
+      "source": "СБУ, ASTRA, Крымский ветер, оперштаб Кубани"
+    },
+    "uk": {
+      "region": "Краснодарський край, ст. Дінська",
+      "target": "Нафтобаза «Дінська» («Роснефть-Кубаньнефтепродукт»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА (ЦСО «Альфа» СБУ)",
+      "details": "Пізно ввечері 8 грудня 2026 року безпілотники Центру спецоперацій «Альфа» СБУ уразили нафтобазу «Дінська» компанії «Роснефть-Кубаньнефтепродукт» у Краснодарському краї. На об'єкті по вулиці Залізничній, 121А пролунала серія потужних вибухів і спалахнула масштабна пожежа в резервуарному парку, яка тривала до ранку наступного дня. Супутникові дані NASA FIRMS зафіксували інтенсивні осередки горіння на території нафтобази та сусідньої АЗС. За даними кубанського оперштабу, внаслідок атаки постраждали шестеро людей, четверо з яких були переведені до лікарень Краснодара, також пошкоджено 12 приватних будинків. Нафтобаза зберігає бензин, дизельне пальне та мастила, будучи важливою ланкою паливної логістики для забезпечення окупаційних сил у Криму.",
+      "source": "СБУ, ASTRA, Кримський вітер, оперштаб Кубані"
+    },
+    "en": {
+      "region": "Krasnodar Krai, Dinskaya",
+      "target": "Dinskaya Oil Depot (Rosneft-Kubannefteprodukt)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs (SBU Alpha Special Operations Center)",
+      "details": "Late on December 8, 2026, strike drones operated by the SBU Alpha Special Operations Center hit the Dinskaya oil depot belonging to Rosneft-Kubannefteprodukt in Krasnodar Krai. A series of powerful explosions rocked the facility at 121A Zheleznodorozhnaya Street, triggering a massive fire across the tank farm that burned into the following morning. NASA FIRMS satellite imagery confirmed intense thermal anomalies at both the depot and an adjacent fuel station. Regional authorities reported six injuries, with four patients transferred to Krasnodar hospitals, and damage to 12 nearby private homes. The depot stores gasoline, diesel, and lubricants, serving as a key fuel logistics node supplying Russian occupation forces in Crimea.",
+      "source": "SBU, ASTRA, Crimean Wind, Kuban Operational HQ"
+    }
+  },
+  {
+    "id": 623,
+    "date": "06.12.2026",
+    "lat": 56.6575,
+    "lng": 36.3015,
+    "distance": 647,
+    "video": [
+      "video/redkino_0612_vid1.mp4",
+      "video/redkino_0612_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Тверская область, Конаковский район (пгт Редкино)",
+      "target": "ОАО «Редкинский опытный завод»",
+      "category": "ВПК",
+      "weapon": "БПЛА и ракеты",
+      "details": "В ночь на 6 декабря 2026 года Силы обороны Украины нанесли комбинированный удар беспилотниками и ракетами по Редкинскому опытному заводу в Конаковском районе Тверской области. Около двух часов ночи в районе промышленной зоны прозвучало более десяти взрывов, после чего очевидцы зафиксировали яркое зарево. Губернатор Тверской области Виталий Королев подтвердил атаку БПЛА и сообщил о возгорании в одном из цехов предприятия, а также о временных перебоях с тепло- и электроснабжением в близлежащих домах. Редкинский опытный завод является предприятием малотоннажной химии, выпускающим присадки для авиационного топлива и компоненты спецтоплива «Децилин-М» для крылатых ракет Х-55 и Х-101. Предприятие уже неоднократно подвергалось ударам в 2026 году.",
+      "source": "ASTRA, Exilenova+, Крымский ветер, губернатор Королев"
+    },
+    "uk": {
+      "region": "Тверська область, Конаковський район (смт Редкіно)",
+      "target": "ВАТ «Редкінський дослідний завод»",
+      "category": "ВПК",
+      "weapon": "БпЛА та ракети",
+      "details": "У ніч проти 6 грудня 2026 року Сили оборони України завдали комбінованого удару безпілотниками та ракетами по Редкінському дослідному заводу в Конаковському районі Тверської області. Близько другої години ночі в районі промислової зони пролунало понад десять вибухів, після чого очевидці зафіксували яскраву заграву. Губернатор Тверської області Віталій Корольов підтвердив атаку БпЛА та повідомив про займання в одному з цехів підприємства, а також про тимчасові перебої з тепло- та електропостачанням у прилеглих будинках. Редкінський дослідний завод є підприємством малотоннажної хімії, що виготовляє присадки для авіаційного пального та компоненти спецпалива «Децилін-М» для крилатих ракет Х-55 і Х-101. Підприємство вже неодноразово зазнавало ударів у 2026 році.",
+      "source": "ASTRA, Exilenova+, Кримський вітер, губернатор Корольов"
+    },
+    "en": {
+      "region": "Tver Oblast, Konakovsky District (Redkino)",
+      "target": "Redkino Experimental Plant",
+      "category": "Military-Industrial Complex",
+      "weapon": "UAVs and missiles",
+      "details": "On the night of December 6, 2026, Ukrainian Defense Forces carried out a combined drone and missile strike on the Redkino Experimental Plant in Konakovsky District, Tver Oblast. Over ten explosions were heard near the industrial zone around 02:00, followed by a bright fire glow visible across the settlement. Tver Oblast Governor Vitaly Korolev confirmed the drone attack and reported a fire inside one of the plant's workshops, alongside temporary heating and power disruptions in nearby residential buildings. Redkino Experimental Plant is a specialized chemical facility producing aviation fuel additives and components of Detsilin-M specialty fuel used in Russian Kh-55 and Kh-101 cruise missiles. The plant had previously been struck multiple times in 2026.",
+      "source": "ASTRA, Exilenova+, Crimean Wind, Governor Korolev"
+    }
+  },
+  {
+    "id": 622,
+    "date": "04.12.2026",
+    "lat": 56.2714,
+    "lng": 43.3852,
+    "distance": 822,
+    "images": [
+      "images/sverdlov_0412_img1.jpg",
+      "images/sverdlov_0412_img2.jpg",
+      "images/sverdlov_0412_img3.jpg",
+      "images/sverdlov_0412_img4.jpg"
+    ],
+    "video": [
+      "video/sverdlov_0412_vid1.mp4",
+      "video/sverdlov_0412_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Нижегородская область, г. Дзержинск",
+      "target": "ФКП «Завод имени Я. М. Свердлова»",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА (1-й ОЦ БпС, 414-я бригада «Птицы Мадяра», 412-я бригада Nemesis)",
+      "details": "В ночь на 4 декабря 2026 года операторы Сил беспилотных систем во взаимодействии с другими подразделениями Сил обороны Украины поразили ФКП «Завод имени Я. М. Свердлова» в Дзержинске Нижегородской области. Губернатор региона подтвердил атаку свыше 80 БПЛА и повреждение двух предприятий. На территории завода зафиксированы пожары и вторичные детонации. Спутниковые снимки подтвердили повреждение цехов и установок в зонах производства гексогена, октогена и уксусного ангидрида, включая цех регенерации ацетона. Предприятие является крупнейшим в РФ производителем промышленных и военных взрывчатых веществ и единственным в стране производителем октогена и гексогена для артиллерийских снарядов, авиабомб и боевых частей ракет.",
+      "source": "Генштаб ВСУ, СБС, Кіберборошно, ASTRA"
+    },
+    "uk": {
+      "region": "Нижньогородська область, м. Дзержинськ",
+      "target": "ФКП «Завод імені Я. М. Свердлова»",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА (1-й ОЦ БпС, 414-та бригада «Птахи Мадяра», 412-та бригада Nemesis)",
+      "details": "У ніч проти 4 грудня 2026 року оператори Сил безпілотних систем у взаємодії з іншими складовими Сил оборони України уразили ФКП «Завод імені Я. М. Свердлова» у Дзержинську Нижньогородської області. Губернатор регіону підтвердив атаку понад 80 БпЛА та пошкодження двох підприємств. На території заводу зафіксовано пожежі та вторинні детонації. Супутникові знімки підтвердили ушкодження цехів і установок у зонах виробництва гексогену, октогену та оцтового ангідриду, зокрема цеху регенерації ацетону. Підприємство є найбільшим у рф виробником вибухових речовин і єдиним у країні виробником октогену та гексогену для спорядження артилерійських снарядів, авіабомб і бойових частин ракет.",
+      "source": "Генштаб ЗСУ, СБС, Кіберборошно, ASTRA"
+    },
+    "en": {
+      "region": "Nizhny Novgorod Oblast, Dzerzhinsk",
+      "target": "Y. M. Sverdlov State Enterprise (Explosives Plant)",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs (USF 1st Separate Center, 414th Brigade, 412th Nemesis Brigade)",
+      "details": "On the night of December 4, 2026, Unmanned Systems Forces operators working with other Ukrainian Defense Forces units struck the Sverdlov Plant in Dzerzhinsk, Nizhny Novgorod Oblast. Regional authorities acknowledged an attack by over 80 UAVs and damage at two industrial facilities. Fires and secondary detonations erupted across the plant grounds. Satellite imagery confirmed damage to workshops and equipment in the RDX, HMX, and acetic anhydride production zones, including an acetone regeneration unit. The plant is Russia's largest military explosives manufacturer and its sole producer of HMX and RDX used in artillery shells, aerial bombs, and missile warheads.",
+      "source": "AFU General Staff, USF, Kiberboroshno, ASTRA"
+    }
+  },
+  {
+    "id": 621,
+    "date": "04.12.2026",
+    "lat": 56.2597,
+    "lng": 43.2569,
+    "distance": 815,
+    "images": [
+      "images/arsenal53_0412_img1.jpg",
+      "images/arsenal53_0412_img2.jpg",
+      "images/arsenal53_0412_img3.jpg",
+      "images/arsenal53_0412_img4.jpg"
+    ],
+    "video": [
+      "video/arsenal53_0412_vid1.mp4",
+      "video/arsenal53_0412_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Нижегородская область, Володарский район (р. п. Юганец)",
+      "target": "53-й арсенал ГРАУ Минобороны РФ",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА (СБС и СОУ)",
+      "details": "В ночь на 4 декабря 2026 года Силы беспилотных систем и другие подразделения Сил обороны Украины нанесли удар по 53-му арсеналу Главного ракетно-артиллерийского управления (ГРАУ) Минобороны РФ в районе рабочего поселка Юганец под Дзержинском. Очевидцы зафиксировали мощное зарево пожара и серию вторичных детонаций на территории военного объекта. По уточненным данным Генштаба ВСУ и результатам объективного контроля от 5 декабря, в результате попадания БПЛА один производственный цех арсенала полностью уничтожен, а еще один получил существенные повреждения. 53-й арсенал ГРАУ (в/ч 64469) используется российской армией для хранения, обслуживания и снаряжения ракетно-артиллерийских боеприпасов.",
+      "source": "Генштаб ВСУ, СБС, ASTRA, Exilenova+"
+    },
+    "uk": {
+      "region": "Нижньогородська область, Володарський район (смт Юганець)",
+      "target": "53-й арсенал ГРАУ Міноборони РФ",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА (СБС та СОУ)",
+      "details": "У ніч проти 4 грудня 2026 року Сили безпілотних систем та інші підрозділи Сил оборони України завдали удару по 53-му арсеналу Головного ракетно-артилерійського управління (ГРАУ) Міноборони РФ поблизу селища Юганець під Дзержинськом. Очевидці зафіксували потужну заграву пожежі та серію вторинних детонацій на території військового об'єкта. За уточненими даними Генштабу ЗСУ та результатами об'єктивного контролю від 5 грудня, внаслідок влучання БпЛА один виробничий цех арсеналу повністю знищено, а ще один зазнав суттєвих пошкоджень. 53-й арсенал ГРАУ (в/ч 64469) використовується російською армією для зберігання, обслуговування та спорядження ракетно-артилерійських боєприпасів.",
+      "source": "Генштаб ЗСУ, СБС, ASTRA, Exilenova+"
+    },
+    "en": {
+      "region": "Nizhny Novgorod Oblast, Volodarsky District (Yuganets)",
+      "target": "53rd GRAU Arsenal of the Russian Ministry of Defense",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs (USF and Ukrainian Defense Forces)",
+      "details": "On the night of December 4, 2026, Unmanned Systems Forces and other Ukrainian Defense Forces units struck the 53rd Arsenal of the Russian Defense Ministry's Main Missile and Artillery Directorate (GRAU) near Yuganets outside Dzerzhinsk. Eyewitnesses recorded a large fire glow and secondary detonations across the military compound. According to updated battle damage assessments released by the AFU General Staff on December 5, one production workshop at the arsenal was completely destroyed and a second suffered major structural damage. The 53rd GRAU Arsenal (Military Unit 64469) is used by the Russian military for storing, servicing, and assembling missile and artillery ammunition.",
+      "source": "AFU General Staff, USF, ASTRA, Exilenova+"
+    }
+  },
+  {
+    "id": 620,
+    "date": "04.12.2026",
+    "lat": 45.3284,
+    "lng": 37.372,
+    "distance": 327,
+    "images": [
+      "images/temryuk_0412_img1.jpg",
+      "images/temryuk_0412_img2.jpg",
+      "images/temryuk_0412_img3.jpg",
+      "images/temryuk_0412_img4.jpg"
+    ],
+    "video": [
+      "video/temryuk_0412_vid1.mp4",
+      "video/temryuk_0412_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Краснодарский край, г. Темрюк",
+      "target": "Морской порт «Темрюк»",
+      "category": "Логистика",
+      "weapon": "Дальнобойные БПЛА (ГУР МО и СОУ)",
+      "details": "В ночь на 4 декабря 2026 года операторы дальнобойных средств ГУР МО Украины во взаимодействии с Силами обороны нанесли удар по морскому порту «Темрюк» в Краснодарском крае. После серии взрывов в районе порта вспыхнул крупный пожар, зафиксированный местными жителями и геолоцированный OSINT-аналитиками. По данным ГУР и Генштаба ВСУ, на территории порта повреждены нефтеналивное оборудование и резервуарный парк, а также поражен патрульный катер проекта 14310 «Мираж» и объекты энергоинфраструктуры. Порт «Темрюк» на Азовском море является ключевым логистическим узлом в системе снабжения российских группировок на территории оккупированного Крыма.",
+      "source": "ГУР МО, Генштаб ВСУ, ASTRA, Крымский ветер"
+    },
+    "uk": {
+      "region": "Краснодарський край, м. Темрюк",
+      "target": "Морський порт «Темрюк»",
+      "category": "Логістика",
+      "weapon": "Далекобійні БпЛА (ГУР МО та СОУ)",
+      "details": "У ніч проти 4 грудня 2026 року оператори далекобійних засобів ГУР МО України у взаємодії із Силами оборони завдали удару по морському порту «Темрюк» у Краснодарському краї. Після серії вибухів у районі порту спалахнула велика пожежа, яку зафіксували місцеві жителі та геолокували OSINT-аналітики. За даними ГУР і Генштабу ЗСУ, на території порту пошкоджено нафтоналивне обладнання та резервуарний парк, а також уражено патрульний катер проєкту 14310 «Міраж» і об'єкти енергоінфраструктури. Порт «Темрюк» на Азовському морі є головним логістичним хабом у системі постачання російських окупаційних військ у Криму.",
+      "source": "ГУР МО, Генштаб ЗСУ, ASTRA, Кримський вітер"
+    },
+    "en": {
+      "region": "Krasnodar Krai, Temryuk",
+      "target": "Temryuk Sea Port",
+      "category": "Logistics",
+      "weapon": "Long-range UAVs (HUR and Ukrainian Defense Forces)",
+      "details": "On the night of December 4, 2026, long-range drone operators of Ukraine's Defense Intelligence (HUR) and Defense Forces struck the Temryuk sea port in Krasnodar Krai. A series of explosions was followed by a major fire across the port area, filmed by local residents and geolocated by OSINT analysts. According to HUR and the AFU General Staff, the strike damaged oil-loading equipment and the port's tank farm, and also hit a Project 14310 Mirage patrol boat along with local power infrastructure. Located on the Sea of Azov, Temryuk serves as a primary maritime logistics hub supplying Russian occupation forces in Crimea.",
+      "source": "HUR, AFU General Staff, ASTRA, Crimean Wind"
+    }
+  },
+  {
+    "id": 619,
+    "date": "03.12.2026",
+    "lat": 55.5786,
+    "lng": 51.9365,
+    "distance": 1221,
+    "ru": {
+      "region": "Республика Татарстан, г. Нижнекамск",
+      "target": "Нефтеперерабатывающий комплекс «ТАНЕКО» (АО «ТАНЕКО» / ПАО «Татнефть»)",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА (1-й ОЦ БпС СБС, ССО и «Черная искра»)",
+      "details": "В ночь на 3 декабря 2026 года операторы 1-го отдельного центра беспилотных систем СБС во взаимодействии с ССО и движением сопротивления «Черная искра» поразили нефтеперерабатывающий завод «ТАНЕКО» в Нижнекамске на расстоянии свыше 1000 км от линии фронта. Перед ударом в промзоне проводилась эвакуация персонала, а мэр Нижнекамска Радмир Беляев подтвердил повреждения в промышленной зоне. По данным Генштаба ВСУ и мониторинговых каналов, поражены установка первичной переработки нефти АВТ-9 (и ЭЛОУ-АВТ-8) и резервуар РВС-2000, после чего предприятие остановило работу. «ТАНЕКО» мощностью до 16,2 млн тонн нефти в год является одним из крупнейших НПЗ России.",
+      "source": "Генштаб ВСУ, СБС, Exilenova+, ASTRA"
+    },
+    "uk": {
+      "region": "Республіка Татарстан, м. Нижньокамськ",
+      "target": "Нафтопереробний комплекс «ТАНЕКО» (АТ «ТАНЕКО» / ПАТ «Татнефть»)",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА (1-й ОЦ БпС СБС, ССО та «Черная искра»)",
+      "details": "У ніч проти 3 грудня 2026 року оператори 1-го окремого центру безпілотних систем СБС у взаємодії з ССО та рухом опору «Черная искра» уразили нафтопереробний завод «ТАНЕКО» у Нижньокамську на відстані понад 1000 км від лінії фронту. Перед ударом у промзоні проводилася евакуація персоналу, а мер Нижньокамська Радмір Бєляєв підтвердив пошкодження в промисловій зоні. За даними Генштабу ЗСУ та моніторингових каналів, уражено установку первинної переробки нафти АВТ-9 (та ЕЛОУ-АВТ-8) і резервуар РВС-2000, після чого підприємство зупинило роботу. «ТАНЕКО» потужністю до 16,2 млн тонн нафти на рік є одним із найбільших НПЗ Росії.",
+      "source": "Генштаб ЗСУ, СБС, Exilenova+, ASTRA"
+    },
+    "en": {
+      "region": "Republic of Tatarstan, Nizhnekamsk",
+      "target": "TANECO Oil Refinery (JSC TANECO / PJSC Tatneft)",
+      "category": "Oil & Gas",
+      "weapon": "Strike UAVs (1st Separate USF Center, SOF, and Chernaya Iskra)",
+      "details": "On the night of December 3, 2026, operators of the Unmanned Systems Forces' 1st Separate Center, working with Ukrainian Special Operations Forces and the Chernaya Iskra resistance movement, struck the TANECO oil refinery in Nizhnekamsk over 1,000 km from the front line. Workers in the industrial zone were evacuated ahead of the strike, and Nizhnekamsk Mayor Radmir Belyaev confirmed damage in the industrial area. According to the AFU General Staff and monitoring channels, the strike hit the AVT-9 primary oil refining unit (as well as ELOU-AVT-8) and an RVS-2000 storage tank, halting plant operations. With an annual capacity of up to 16.2 million tons, TANECO is one of Russia's largest refineries.",
+      "source": "AFU General Staff, USF, Exilenova+, ASTRA"
+    }
+  },
+  {
+    "id": 618,
+    "date": "01.12.2026",
+    "lat": 59.9858,
+    "lng": 30.9767,
+    "distance": 944,
+    "images": [
+      "images/morozov_0112_img1.jpg",
+      "images/morozov_0112_img2.jpg",
+      "images/morozov_0112_img3.jpg",
+      "images/morozov_0112_img4.jpg"
+    ],
+    "video": [
+      "video/morozov_0112_vid1.mp4",
+      "video/morozov_0112_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Ленинградская область, Всеволожский район (пос. им. Морозова)",
+      "target": "АО «Завод имени Морозова» (ГК «Ростех»)",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА (1-й ОЦ БпС СБС, ССО и «Черная искра»)",
+      "details": "В ночь на 1 декабря 2026 года операторы 1-го отдельного центра БпС СБС и Сил специальных операций во взаимодействии с движением «Черная искра» поразили завод имени Морозова в Ленинградской области. Очевидцы зафиксировали вспышку взрыва и столб дыма, а в аэропортах Пулково и Пскова вводились ограничения на полеты. Спутниковые снимки, опубликованные 8 декабря каналом «Кіберборошно», подтвердили поражение производственного здания и двух складских корпусов цеха подготовки смесей, а также двух зданий снаряжения. Предприятие входит в корпорацию «Ростех» и выпускает взрывчатые вещества, бездымный порох и твердотопливные заряды для баллистических ракет «Искандер-М».",
+      "source": "Генштаб ВСУ, СБС, Кіберборошно, Exilenova+"
+    },
+    "uk": {
+      "region": "Ленінградська область, Всеволожський район (с. ім. Морозова)",
+      "target": "АТ «Завод імені Морозова» (ДК «Ростех»)",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА (1-й ОЦ БпС СБС, ССО та «Черная искра»)",
+      "details": "У ніч проти 1 грудня 2026 року оператори 1-го окремого центру БпС СБС та Сил спеціальних операцій у взаємодії з рухом «Черная искра» уразили завод імені Морозова в Ленінградській області. Очевидці зафіксували спалах вибуху та стовп диму, а в аеропортах Пулково і Пскова вводилися обмеження на польоти. Супутникові знімки, оприлюднені 8 грудня каналом «Кіберборошно», підтвердили ураження виробничої будівлі та двох складських корпусів цеху підготовки сумішей, а також двох будівель спорядження. Підприємство входить до корпорації «Ростех» і виробляє вибухові речовини, бездимний порох та твердопаливні заряди для балістичних ракет «Іскандер-М».",
+      "source": "Генштаб ЗСУ, СБС, Кіберборошно, Exilenova+"
+    },
+    "en": {
+      "region": "Leningrad Oblast, Vsevolozhsky District (imeni Morozova)",
+      "target": "Morozov Plant (Rostec State Corporation)",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs (1st Separate USF Center, SOF, and Chernaya Iskra)",
+      "details": "On the night of December 1, 2026, operators of the Unmanned Systems Forces' 1st Separate Center and Special Operations Forces, working with the Chernaya Iskra resistance movement, struck the Morozov Plant near Saint Petersburg in Leningrad Oblast. Eyewitnesses filmed an explosion flash and smoke plume, while Pulkovo and Pskov airports temporarily suspended flights. Satellite imagery released on December 8 by Kiberboroshno confirmed hits on the mixing shop's production building and two storage buildings, plus two munition-loading facilities. Part of Rostec, the plant manufactures explosives, smokeless powder, and solid-propellant charges for Iskander-M ballistic missiles.",
+      "source": "AFU General Staff, USF, Kiberboroshno, Exilenova+"
+    }
+  },
+  {
+    "id": 617,
+    "date": "01.12.2026",
+    "lat": 57.655,
+    "lng": 34.1,
+    "distance": 708,
+    "images": [
+      "images/khotilovo_0112_img1.jpg"
+    ],
+    "ru": {
+      "region": "Тверская область, Бологовский район",
+      "target": "Военный аэродром «Хотилово»",
+      "category": "Аэродромы",
+      "weapon": "Ударные БПЛА",
+      "details": "В ночь на 1 декабря 2026 года Силы обороны Украины нанесли удар беспилотниками по военному аэродрому «Хотилово» в Бологовском районе Тверской области. По официальному заявлению Генерального штаба ВСУ и данным мониторинговых каналов, в результате попадания БПЛА на стоянке авиабазы был уничтожен российский истребитель-перехватчик МиГ-31. Аэродром «Хотилово» является базой совместного базирования ВКС РФ, где дислоцируется 790-й истребительный авиационный полк, оснащенный перехватчиками МиГ-31 и истребителями Су-35С. Уничтожение носителя высотных ракет позволяет снизить интенсивность патрулирования и угрозу пусков ракет по территории Украины.",
+      "source": "Генштаб ВСУ, ASTRA, Exilenova+"
+    },
+    "uk": {
+      "region": "Тверська область, Бологовський район",
+      "target": "Військовий аеродром «Хотилово»",
+      "category": "Аеродроми",
+      "weapon": "Ударні БпЛА",
+      "details": "У ніч проти 1 грудня 2026 року Сили оборони України завдали удару безпілотниками по військовому аеродрому «Хотилово» у Бологовському районі Тверської області. За офіційним повідомленням Генерального штабу ЗСУ та даними моніторингових каналів, унаслідок влучання БпЛА на стоянці авіабази було знищено російський винищувач-перехоплювач МіГ-31. Аеродром «Хотилово» є летовищем спільного базування ПКС РФ, де дислокується 790-й винищувальний авіаційний полк, озброєний перехоплювачами МіГ-31 та винищувачами Су-35С. Знищення такого перехоплювача знижує інтенсивність повітряного патрулювання та ракетну загрозу для України.",
+      "source": "Генштаб ЗСУ, ASTRA, Exilenova+"
+    },
+    "en": {
+      "region": "Tver Oblast, Bologovsky District",
+      "target": "Khotilovo Military Airfield",
+      "category": "Airfields",
+      "weapon": "Strike UAVs",
+      "details": "On the night of December 1, 2026, Ukrainian Defense Forces conducted a drone strike against the Khotilovo military airfield in Bologovsky District, Tver Oblast. According to an official statement from the AFU General Staff and OSINT monitoring channels, a Russian MiG-31 interceptor aircraft was destroyed on the airfield's tarmac as a result of the UAV hit. Khotilovo is a joint-basing Russian Aerospace Forces airbase hosting the 790th Fighter Aviation Regiment, which operates MiG-31 interceptors and Su-35S fighters. The destruction of a high-altitude interceptor degrades Russian air patrol capabilities and reduces long-range missile threats against Ukraine.",
+      "source": "AFU General Staff, ASTRA, Exilenova+"
+    }
+  },
+  {
     "date": "30.11.2026",
     "lat": 46.6806,
     "lng": 38.2514,
