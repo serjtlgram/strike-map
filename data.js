@@ -1,5 +1,79 @@
 const strikeData = [
   {
+    "id": 627,
+    "date": "10.12.2026",
+    "lat": 53.4406,
+    "lng": 36.0153,
+    "distance": 294,
+    "images": [
+      "images/bolkhov_bzpp_1012_img1.jpg",
+      "images/bolkhov_bzpp_1012_img2.jpg",
+      "images/bolkhov_bzpp_1012_img3.jpg",
+      "images/bolkhov_bzpp_1012_img4.jpg"
+    ],
+    "video": [],
+    "ru": {
+      "region": "Орловская область, г. Болхов",
+      "target": "АО «Болховский завод полупроводниковых приборов» (БЗПП)",
+      "category": "ВПК",
+      "weapon": "Крылатые ракеты Storm Shadow",
+      "details": "Днём 10 декабря 2026 года Силы обороны Украины нанесли ракетный удар по АО «Болховский завод полупроводниковых приборов» (БЗПП) в городе Болхов Орловской области. Предположительно, атака была выполнена крылатыми ракетами воздушного базирования Storm Shadow. По данным OSINT-анализа ASTRA и очевидцев, по меньшей мере один удар пришёлся по реконструированному производственному цеху, после чего на территории вспыхнул пожар и выбило стёкла в расположенной рядом школе №2. Губернатор Андрей Клычков подтвердил попадание по промышленному предприятию, гибель двух человек и ранение ещё двоих. БЗПП выпускает около 200 наименований микросхем, диодов и силовых полупроводников для более чем 500 предприятий российского ВПК, включая комплексы «Искандер-М», ракеты Х-101, беспилотники «Орион» и системы РЭБ.",
+      "source": "ASTRA (OSINT), Exilenova+, Стерненко, губернатор Клычков"
+    },
+    "uk": {
+      "region": "Орловська область, м. Болхов",
+      "target": "АТ «Болховський завод напівпровідникових приладів» (БЗПП)",
+      "category": "ВПК",
+      "weapon": "Крилаті ракети Storm Shadow",
+      "details": "Удень 10 грудня 2026 року Сили оборони України завдали ракетного удару по АТ «Болховський завод напівпровідникових приладів» (БЗПП) у місті Болхов Орловської області. За попередніми даними, удар здійснили крилатими ракетами повітряного базування Storm Shadow. За результатами OSINT-аналізу ASTRA та свідченнями очевидців, щонайменше одне влучання припало на реконструйований виробничий цех, після чого спалахнула пожежа й вибило шибки в сусідній школі №2. Губернатор Андрій Кличков підтвердив ураження промислового підприємства, загибель двох людей і поранення ще двох. БЗПП виготовляє близько 200 найменувань мікросхем, діодів і силових напівпровідників для понад 500 підприємств російського ВПК, зокрема для комплексів «Іскандер-М», ракет Х-101, дронів «Оріон» і систем РЕБ.",
+      "source": "ASTRA (OSINT), Exilenova+, Стерненко, губернатор Кличков"
+    },
+    "en": {
+      "region": "Oryol Oblast, Bolkhov",
+      "target": "Bolkhov Semiconductor Devices Plant (BZPP)",
+      "category": "Military-Industrial Complex",
+      "weapon": "Storm Shadow cruise missiles",
+      "details": "During the daytime on December 10, 2026, Ukrainian Defense Forces launched a missile strike on the Bolkhov Semiconductor Devices Plant (BZPP) in Bolkhov, Oryol Oblast. According to preliminary assessments, the attack was carried out with Storm Shadow air-launched cruise missiles. OSINT analysis by ASTRA and eyewitness footage confirmed that at least one missile struck a recently modernized production workshop, triggering a fire and shattering windows at nearby School No. 2. Oryol Oblast Governor Andrey Klychkov confirmed damage to an industrial facility, along with two fatalities and two injuries. BZPP produces roughly 200 types of microchips, diodes, and power semiconductors for over 500 Russian defense contractors, including Iskander-M missiles, Kh-101 cruise missiles, Orion UAVs, and electronic warfare systems.",
+      "source": "ASTRA (OSINT), Exilenova+, Sternenko, Governor Klychkov"
+    }
+  },
+  {
+    "id": 626,
+    "date": "10.12.2026",
+    "lat": 44.666,
+    "lng": 41.936,
+    "distance": 561,
+    "images": [],
+    "video": [
+      "video/nevinnomyssk_azot_1012_vid1.mp4",
+      "video/nevinnomyssk_azot_1012_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Ставропольский край, г. Невинномысск",
+      "target": "Химзавод АО «Невинномысский Азот»",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА",
+      "details": "В ночь на 10 декабря 2026 года ударные беспилотники повторно атаковали промышленную зону города Невинномысск в Ставропольском крае. Основной целью налёта стало крупное химическое предприятие АО «Невинномысский Азот». Очевидцы фиксировали работу ПВО, вспышки и звуки взрывов в районе промплощадки, а беспилотная опасность в регионе действовала почти шесть часов. Губернатор Ставропольского края Владимир Владимиров подтвердил отражение массированной атаки на промзону Невинномысска и падение обломков БПЛА, заявив об отсутствии пострадавших. «Невинномысский Азот» является крупнейшим производителем азотных удобрений и промышленной химии на юге РФ, поставляя азотную кислоту на завод имени Свердлова для производства взрывчатых веществ.",
+      "source": "ASTRA, @ASupersharij, Supernova+, губернатор Владимиров"
+    },
+    "uk": {
+      "region": "Ставропольський край, м. Невинномиськ",
+      "target": "Хімзавод АТ «Невинномиський Азот»",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА",
+      "details": "У ніч проти 10 грудня 2026 року ударні безпілотники повторно атакували промислову зону міста Невинномиськ у Ставропольському краї. Основною ціллю нальоту стало велике хімічне підприємство АТ «Невинномиський Азот». Очевидці фіксували роботу ППО, спалахи та звуки вибухів у районі проммайданчика, а безпілотна небезпека в регіоні тривала майже шість годин. Губернатор Ставропольського краю Володимир Владимиров підтвердив відбиття масованої атаки на промзону Невинномиська та падіння уламків БпЛА, заявивши про відсутність постраждалих. «Невинномиський Азот» є найбільшим виробником азотних добрив і промислової хімії на півдні РФ, що постачає азотну кислоту на завод імені Свердлова для виробництва вибухівки.",
+      "source": "ASTRA, @ASupersharij, Supernova+, губернатор Владимиров"
+    },
+    "en": {
+      "region": "Stavropol Krai, Nevinnomyssk",
+      "target": "Nevinnomyssky Azot Chemical Plant",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs",
+      "details": "On the night of December 10, 2026, Ukrainian strike drones carried out a repeat attack on the industrial zone of Nevinnomyssk in Stavropol Krai. The primary target of the overnight raid was the major chemical plant Nevinnomyssky Azot. Eyewitnesses recorded air defense activity, bright flashes, and explosions near the industrial site, while a drone alert remained active across the region for nearly six hours. Stavropol Krai Governor Vladimir Vladimirov confirmed an air defense response over the Nevinnomyssk industrial zone and falling drone debris, reporting no casualties. Nevinnomyssky Azot is the largest chemical producer in southern Russia, supplying nitric acid to the Sverdlov Plant for manufacturing military explosives.",
+      "source": "ASTRA, @ASupersharij, Supernova+, Governor Vladimirov"
+    }
+  },
+  {
     "id": 625,
     "date": "09.12.2026",
     "lat": 47.2001,
