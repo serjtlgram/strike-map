@@ -1,5 +1,157 @@
 const strikeData = [
   {
+    "id": 631,
+    "date": "11.12.2026",
+    "lat": 56.1485,
+    "lng": 40.4688,
+    "distance": 692,
+    "images": [
+      "images/vladimir_tec_1112_img1.jpg",
+      "images/vladimir_tec_1112_img2.jpg"
+    ],
+    "video": [
+      "video/vladimir_tec_1112_vid1.mp4"
+    ],
+    "ru": {
+      "region": "Владимирская область, г. Владимир",
+      "target": "Владимирская ТЭЦ-2 (ПАО «Т Плюс»)",
+      "category": "Энергетика",
+      "weapon": "Ударные БПЛА",
+      "details": "Поздним вечером 11 декабря 2026 года ударные беспилотники атаковали энергетическую инфраструктуру города Владимир, в результате чего возник пожар в районе Владимирской ТЭЦ-2. Очевидцы фиксировали работу систем ПВО, вспышки в небе и открытое горение со столбами дыма на территории теплоэлектроцентрали. Владимирская ТЭЦ-2 электрической мощностью около 600 МВт и тепловой свыше 1400 Гкал/ч обеспечивает до 80% потребностей областного центра в тепле. Станция также снабжает электроэнергией промышленные и оборонные предприятия региона, включая завод «Точмаш» и Владимирский электромоторный завод. Поражение ключевого энергоузла в зимний период создаёт риски перебоев теплоснабжения и снижает устойчивость энергопитания объектов ВПК.",
+      "source": "Exilenova+, Supernova+, ASTRA, Стерненко"
+    },
+    "uk": {
+      "region": "Владімірська область, м. Владімір",
+      "target": "Владімірська ТЕЦ-2 (ПАТ «Т Плюс»)",
+      "category": "Енергетика",
+      "weapon": "Ударні БпЛА",
+      "details": "Пізно ввечері 11 грудня 2026 року ударні безпілотники атакували енергетичну інфраструктуру міста Владімір, унаслідок чого виникла пожежа в районі Владімірської ТЕЦ-2. Очевидці фіксували роботу систем ППО, спалахи в небі та відкрите горіння зі стовпами диму на території теплоелектроцентралі. Владімірська ТЕЦ-2 електричною потужністю близько 600 МВт і тепловою понад 1400 Гкал/год забезпечує до 80% потреб обласного центру в теплі. Станція також живить електроенергією промислові та оборонні підприємства регіону, зокрема завод «Точмаш» і Владімірський електромоторний завод. Ураження ключового енерговузла в зимовий період створює ризики перебоїв теплопостачання та знижує стійкість живлення об'єктів ВПК.",
+      "source": "Exilenova+, Supernova+, ASTRA, Стерненко"
+    },
+    "en": {
+      "region": "Vladimir Oblast, Vladimir",
+      "target": "Vladimir CHPP-2 (PJSC T Plus)",
+      "category": "Energy",
+      "weapon": "Strike UAVs",
+      "details": "Late in the evening on December 11, 2026, Ukrainian strike drones attacked energy infrastructure in the city of Vladimir, sparking a fire near Vladimir CHPP-2. Eyewitnesses recorded air defense activity, flashes in the sky, and open flames with heavy smoke rising from the cogeneration plant grounds. With an electrical capacity of about 600 MW and thermal output exceeding 1,400 Gcal/h, Vladimir CHPP-2 supplies up to 80% of the regional capital's district heating. The station also provides electricity to local industrial and defense manufacturers, including the Tochmash plant and Vladimir Electric Motor Plant. Damaging this key energy hub during winter threatens heating stability and weakens power resilience for defense-related facilities.",
+      "source": "Exilenova+, Supernova+, ASTRA, Sternenko"
+    }
+  },
+  {
+    "id": 630,
+    "date": "11.12.2026",
+    "lat": 54.0793,
+    "lng": 38.2252,
+    "distance": 422,
+    "images": [
+      "images/novomoskovsk_azot_1112_img1.jpg",
+      "images/novomoskovsk_azot_1112_img2.jpg"
+    ],
+    "video": [],
+    "ru": {
+      "region": "Тульская область, г. Новомосковск",
+      "target": "Новомосковский химкомбинат АО «НАК \"Азот\"»",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА",
+      "details": "Поздним вечером 11 декабря 2026 года ударные беспилотники атаковали химический комбинат АО «НАК \"Азот\"» в Новомосковске Тульской области. По данным мониторинговых каналов Exilenova+ и Supernova+, в районе промышленной площадки были слышны взрывы и зафиксированы попадания по территории предприятия. На опубликованных очевидцами снимках видно ночное зарево и работу освещения промзоны во время налёта. Новомосковский «Азот» входит в холдинг «ЕвроХим» и является одним из крупнейших производителей аммиака, метанола, азотной кислоты и аммиачной селитры в РФ. Продукция комбината имеет двойное назначение и используется российским ВПК для изготовления порохов и промышленных взрывчатых веществ.",
+      "source": "Exilenova+, Supernova+, OperativnoZSU, Стерненко"
+    },
+    "uk": {
+      "region": "Тульська область, м. Новомосковськ",
+      "target": "Новомосковський хімкомбінат АТ «НАК \"Азот\"»",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА",
+      "details": "Пізно ввечері 11 грудня 2026 року ударні безпілотники атакували хімічний комбінат АТ «НАК \"Азот\"» у Новомосковську Тульської області. За даними моніторингових каналів Exilenova+ і Supernova+, у районі промислового майданчика лунали вибухи та зафіксовано влучання по території підприємства. На оприлюднених очевидцями знімках видно нічне заграву й освітлення промзони під час нальоту. Новомосковський «Азот» входить до холдингу «ЄвроХім» і є одним із найбільших виробників аміаку, метанолу, азотної кислоти та аміачної селітри в РФ. Продукція комбінату має подвійне призначення і використовується російським ВПК для виготовлення порохів та вибухових речовин.",
+      "source": "Exilenova+, Supernova+, OperativnoZSU, Стерненко"
+    },
+    "en": {
+      "region": "Tula Oblast, Novomoskovsk",
+      "target": "Novomoskovsk Chemical Plant NAK Azot",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs",
+      "details": "Late in the evening on December 11, 2026, Ukrainian strike drones attacked the NAK Azot chemical complex in Novomoskovsk, Tula Oblast. According to monitoring channels Exilenova+ and Supernova+, explosions were heard near the industrial site and drone hits were recorded on the plant grounds. Photographs shared by eyewitnesses showed the illuminated industrial zone during the overnight raid. Novomoskovsk Azot, part of the EuroChem holding, is one of Russia's largest producers of ammonia, methanol, nitric acid, and ammonium nitrate. These dual-use chemicals are key raw materials supplied to the Russian military-industrial complex for manufacturing propellants, gunpowder, and military explosives.",
+      "source": "Exilenova+, Supernova+, OperativnoZSU, Sternenko"
+    }
+  },
+  {
+    "id": 629,
+    "date": "11.12.2026",
+    "lat": 58.5914,
+    "lng": 31.2814,
+    "distance": 789,
+    "images": [
+      "images/akron_novgorod_1112_img1.jpg",
+      "images/akron_novgorod_1112_img2.jpg",
+      "images/akron_novgorod_1112_img3.jpg"
+    ],
+    "video": [
+      "video/akron_novgorod_1112_vid1.mp4",
+      "video/akron_novgorod_1112_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Новгородская область, г. Великий Новгород",
+      "target": "Химический завод ПАО «Акрон»",
+      "category": "ВПК",
+      "weapon": "Ударные БПЛА",
+      "details": "11 декабря 2026 года Великий Новгород подвергся двум волнам атак беспилотников — ранним утром и поздним вечером, целью которых стал химический комбинат ПАО «Акрон». Очевидцы сняли вспышки, взрывы и масштабный пожар с оранжевым заревом над промплощадкой; после утреннего удара в ряде районов города пропало водоснабжение и фиксировались перебои с электричеством. OSINT-анализ ASTRA и Exilenova+ подтвердил геолокацию очага возгорания непосредственно на территории завода «Акрон». Губернатор Александр Дронов сообщил об отражении атаки 35 БПЛА, умолчав о последствиях. «Акрон» выпускает аммиак, азотные удобрения и аммиачную селитру, применяемую в производстве взрывчатых веществ для нужд ВПК РФ.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, губернатор Дронов"
+    },
+    "uk": {
+      "region": "Новгородська область, м. Великий Новгород",
+      "target": "Хімічний завод ПАТ «Акрон»",
+      "category": "ВПК",
+      "weapon": "Ударні БпЛА",
+      "details": "11 грудня 2026 року Великий Новгород зазнав двох хвиль атак безпілотників — рано-вранці та пізно ввечері, ціллю яких став хімічний комбінат ПАТ «Акрон». Очевидці зафіксували спалахи, вибухи та масштабну пожежу з помаранчевою загравою над проммайданчиком; після ранкового удару в кількох районах міста зникло водопостачання та сталися перебої з електрикою. OSINT-аналіз ASTRA та Exilenova+ підтвердив геолокацію осередку займання безпосередньо на території заводу «Акрон». Губернатор Олександр Дронов заявив про відбиття атаки 35 БпЛА, не згадавши про наслідки. «Акрон» виробляє аміак, азотні добрива та аміачну селітру, що застосовується у виробництві вибухівки для потреб ВПК РФ.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, губернатор Дронов"
+    },
+    "en": {
+      "region": "Novgorod Oblast, Veliky Novgorod",
+      "target": "Acron Chemical Plant (PJSC Acron)",
+      "category": "Military-Industrial Complex",
+      "weapon": "Strike UAVs",
+      "details": "On December 11, 2026, Veliky Novgorod experienced two waves of drone strikes—in the early morning and late evening—targeting the PJSC Acron chemical plant. Eyewitnesses filmed bright flashes, blasts, and a large fire glowing over the industrial site, while parts of the city lost water and suffered power outages after the morning raid. OSINT geolocation by ASTRA and Exilenova+ confirmed the fire erupted on Acron's grounds. Governor Alexander Dronov claimed 35 drones were intercepted without disclosing damage. Acron is a major producer of ammonia, nitrogen fertilizers, and ammonium nitrate, a dual-use precursor used in manufacturing military explosives for Russia's defense sector.",
+      "source": "ASTRA (OSINT), Exilenova+, Supernova+, @ASupersharij, Governor Dronov"
+    }
+  },
+  {
+    "id": 628,
+    "date": "11.12.2026",
+    "lat": 59.6917,
+    "lng": 28.4083,
+    "distance": 929,
+    "images": [
+      "images/ust_luga_1112_img1.jpg"
+    ],
+    "video": [
+      "video/ust_luga_1112_vid1.mp4",
+      "video/ust_luga_1112_vid2.mp4"
+    ],
+    "ru": {
+      "region": "Ленинградская область, Кингисеппский район (порт Усть-Луга)",
+      "target": "НПЗ «НОВАТЭК-Усть-Луга» и терминалы морского порта Усть-Луга",
+      "category": "Нефтегаз",
+      "weapon": "Ударные БПЛА FP-1",
+      "details": "В ночь на 11 декабря 2026 года Силы обороны Украины (СБС, СБУ, ГУР МО и ССО) нанесли удар дальнобойными дронами FP-1 по комплексу «НОВАТЭК-Усть-Луга» в районе н.п. Слободка Ленинградской области. Огонь охватил насосную станцию перекачки нефтепродуктов и технологическое оборудование, а OSINT-анализ ASTRA подтвердил возгорание в районе терминалов «НОВАТЭК-Усть-Луга» и «Усть-Луга Ойл». Губернатор Александр Дрозденко заявил о сбитии 69 БПЛА, но признал пожар в порту и ранение одного сотрудника. Комплекс перерабатывает свыше 6 млн тонн газового конденсата в год, выпуская керосин, дизель и мазут для снабжения армии РФ и экспортных танкеров на Балтике.",
+      "source": "Генштаб ВСУ, СБУ, СБС, ASTRA, @ASupersharij, губернатор Дрозденко"
+    },
+    "uk": {
+      "region": "Ленінградська область, Кінгісеппський район (порт Усть-Луга)",
+      "target": "НПЗ «НОВАТЕК-Усть-Луга» та термінали морського порту Усть-Луга",
+      "category": "Нафтогаз",
+      "weapon": "Ударні БпЛА FP-1",
+      "details": "У ніч проти 11 грудня 2026 року Сили оборони України (СБС, СБУ, ГУР МО та ССО) завдали удару далекобійними дронами FP-1 по комплексу «НОВАТЕК-Усть-Луга» поблизу н.п. Слободка Ленінградської області. Вогонь охопив насосну станцію перекачування нафтопродуктів і технологічне обладнання, а OSINT-аналіз ASTRA підтвердив займання в районі терміналів «НОВАТЕК-Усть-Луга» та «Усть-Луга Ойл». Губернатор Олександр Дрозденко заявив про збиття 69 БпЛА, але визнав пожежу в порту й поранення одного працівника. Комплекс переробляє понад 6 млн тонн газового конденсату на рік, виробляючи гас, дизель і мазут для забезпечення армії РФ та експорту через Балтику.",
+      "source": "Генштаб ЗСУ, СБУ, СБС, ASTRA, @ASupersharij, губернатор Дрозденко"
+    },
+    "en": {
+      "region": "Leningrad Oblast, Kingiseppsky District (Ust-Luga Port)",
+      "target": "NOVATEK-Ust-Luga Refinery and Port Terminals",
+      "category": "Oil & Gas",
+      "weapon": "FP-1 strike UAVs",
+      "details": "On the night of December 11, 2026, Ukrainian Defense Forces—including Unmanned Systems Forces, SBU, HUR, and SOF—struck the NOVATEK-Ust-Luga gas condensate processing complex near Slobodka in Leningrad Oblast using FP-1 long-range drones. Fire engulfed a petroleum pumping station and fuel processing equipment, while ASTRA OSINT geolocation confirmed flames near the NOVATEK-Ust-Luga and Ust-Luga Oil terminals. Governor Alexander Drozdenko claimed 69 UAVs were downed but confirmed the port fire and one injured worker. Processing over 6 million tons of gas condensate annually, the facility supplies jet fuel, diesel, and fuel oil to the Russian military and Baltic export tankers.",
+      "source": "AFU General Staff, SBU, USF, ASTRA, @ASupersharij, Governor Drozdenko"
+    }
+  },
+  {
     "id": 627,
     "date": "10.12.2026",
     "lat": 53.4406,
