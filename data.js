@@ -17946,5 +17946,192 @@ const strikeData = [
       "source": "AFU General Staff, OSINT (Astra)"
     },
     "id": 403
+  },
+  {
+    "date": "12.12.2026",
+    "lat": 58.5216,
+    "lng": 31.2886,
+    "distance": 781,
+    "images": [
+      "images/2026-12-12_okb_planeta_1.jpg",
+      "images/2026-12-12_okb_planeta_2.jpg",
+      "images/2026-12-12_okb_planeta_3.jpg"
+    ],
+    "video": [
+      "video/2026-12-12_okb_planeta_1.mp4",
+      "video/2026-12-12_okb_planeta_2.mp4"
+    ],
+    "ru": {
+      "region": "Новгородская область, Великий Новгород",
+      "target": "АО «ОКБ-Планета»",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "В ночь на 12 декабря 2026 года ударные беспилотники Сил обороны Украины поразили предприятие «ОКБ-Планета» в Великом Новгороде, расположенное более чем в 700 км от границы. На территории завода вспыхнул пожар, а в ходе ночной атаки также горела расположенная неподалеку электроподстанция «Восточная» 110/10 кВ. Губернатор Новгородской области подтвердил факт атаки БПЛА на промышленный объект, а позже поражение цели официально подтвердил Генеральный штаб ВСУ и Силы беспилотных систем. Основанное в 1961 году АО «ОКБ-Планета» разрабатывает и выпускает полупроводниковые приборы, микросхемы, печатные платы и СВЧ-модули военного назначения. Продукция предприятия используется в радиолокационных системах, средствах связи, а также в производстве ракетных комплексов «Искандер-М» и «Кинжал». Удар по этому узлу микроэлектроники нарушает кооперацию по сборке высокоточного ракетного вооружения РФ.",
+      "source": "Генштаб ВСУ, СБС, губернатор Новгородской области, OSINT (ASTRA), Exilenova+, Supernova+"
+    },
+    "uk": {
+      "region": "Новгородська область, Великий Новгород",
+      "target": "АТ «ОКБ-Планета»",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "У ніч проти 12 грудня 2026 року ударні безпілотники Сил оборони України уразили підприємство «ОКБ-Планета» у Великому Новгороді, розташоване більш ніж за 700 км від кордону. На території заводу спалахнула пожежа, а під час нічної атаки також горіла розташована неподалік електропідстанція «Восточная» 110/10 кВ. Губернатор Новгородської області підтвердив атаку БПЛА на промисловий об'єкт, а згодом ураження цілі офіційно підтвердили Генеральний штаб ЗСУ та Сили безпілотних систем. Засноване у 1961 році АТ «ОКБ-Планета» розробляє та виробляє напівпровідникові прилади, мікросхеми, друковані плати й НВЧ-модулі військового призначення. Продукція підприємства застосовується у радіолокаційних системах, засобах зв'язку, а також у виробництві ракетних комплексів «Іскандер-М» і «Кинджал». Удар по цьому вузлу мікроелектроніки порушує кооперацію зі збирання високоточного ракетного озброєння рф.",
+      "source": "Генштаб ЗСУ, СБС, губернатор Новгородської області, OSINT (ASTRA), Exilenova+, Supernova+"
+    },
+    "en": {
+      "region": "Novgorod Oblast, Veliky Novgorod",
+      "target": "OKB-Planeta JSC",
+      "category": "Military-Industrial",
+      "weapon": "Drone",
+      "details": "On the night of December 12, 2026, Ukrainian Defense Forces strike drones hit the OKB-Planeta enterprise in Veliky Novgorod, located over 700 km from the border. A fire broke out on the plant grounds, while the nearby Vostochnaya 110/10 kV electrical substation also caught fire during the overnight raid. The Novgorod Oblast governor confirmed a UAV strike on an industrial facility, and the General Staff of the Armed Forces of Ukraine along with the Unmanned Systems Forces later officially confirmed the hit. Founded in 1961, OKB-Planeta develops and manufactures semiconductor devices, microcircuits, printed circuit boards, and microwave modules for military equipment. Its components are used in radar systems, communications gear, and the production of Iskander-M and Kinzhal missiles. Hitting this microelectronics hub disrupts supply chains for Russia's precision-guided missile production.",
+      "source": "AFU General Staff, USF, Novgorod Oblast Governor, OSINT (ASTRA), Exilenova+, Supernova+"
+    },
+    "id": 632
+  },
+  {
+    "date": "13.12.2026",
+    "lat": 51.6285,
+    "lng": 39.2392,
+    "distance": 279,
+    "images": [
+      "images/2026-12-13_voronezh_kauchuk_1.jpg",
+      "images/2026-12-13_voronezh_kauchuk_2.jpg",
+      "images/2026-12-13_voronezh_kauchuk_3.jpg"
+    ],
+    "video": [
+      "video/2026-12-13_voronezh_kauchuk_1.mp4",
+      "video/2026-12-13_voronezh_kauchuk_2.mp4"
+    ],
+    "ru": {
+      "region": "Воронежская область, Воронеж",
+      "target": "АО «Воронежсинтезкаучук»",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "Вечером 13 декабря 2026 года (около 22:20 мск) ударные БПЛА Сил обороны Украины совместно с повстанческим движением «Черная искра» атаковали нефтехимический завод «Воронежсинтезкаучук» в Воронеже. Очевидцы сняли мощные взрывы, факельное горение и крупный пожар, зарево от которого было видно в разных районах города. Губернатор Воронежской области Александр Гусев подтвердил возгорание в одном из цехов промышленного предприятия, а Генеральный штаб ВСУ официально подтвердил поражение завода. Предприятие ежегодно выпускает более 385 тысяч тонн синтетических каучуков и термоэластопластов. Эта продукция используется для производства шин военной авиации и тяжелой колесной техники, резинотехнических изделий для бронетехники и судостроения, а также компонентов твердого ракетного топлива для комплексов «Искандер». Поражение завода бьет по сырьевой базе российского ВПК.",
+      "source": "Генштаб ВСУ, губернатор Воронежской области, OSINT (ASTRA), Exilenova+, Supernova+"
+    },
+    "uk": {
+      "region": "Воронезька область, Воронеж",
+      "target": "АТ «Воронежсинтезкаучук»",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "Увечері 13 грудня 2026 року (близько 22:20 мск) ударні БПЛА Сил оборони України спільно з повстанським рухом «Черная искра» атакували нафтохімічний завод «Воронежсинтезкаучук» у Воронежі. Очевидці зафіксували потужні вибухи, смолоскипне горіння та масштабну пожежу, заграву від якої було видно в різних районах міста. Губернатор Воронезької області Олександр Гусєв підтвердив займання в одному з цехів промислового підприємства, а Генеральний штаб ЗСУ офіційно підтвердив ураження заводу. Підприємство щороку виробляє понад 385 тисяч тонн синтетичних каучуків і термоеластопластів. Ця продукція використовується для випуску шин військової авіації та важкої колісної техніки, гумотехнічних виробів для бронетехніки й суднобудування, а також компонентів твердого ракетного палива для комплексів «Іскандер». Ураження заводу б'є по сировинній базі російського ВПК.",
+      "source": "Генштаб ЗСУ, губернатор Воронезької області, OSINT (ASTRA), Exilenova+, Supernova+"
+    },
+    "en": {
+      "region": "Voronezh Oblast, Voronezh",
+      "target": "Voronezhsynthezkauchuk JSC",
+      "category": "Military-Industrial",
+      "weapon": "Drone",
+      "details": "On the evening of December 13, 2026 (around 22:20 MSK), Ukrainian Defense Forces strike drones, operating alongside the Chernaya Iskra resistance movement, attacked the Voronezhsynthezkauchuk petrochemical plant in Voronezh. Eyewitnesses filmed powerful explosions, flaring, and a major fire visible across multiple city districts. Voronezh Oblast Governor Alexander Gusev confirmed a fire in one of the industrial facility's workshops, and the AFU General Staff officially confirmed the strike. The plant produces over 385,000 tons of synthetic rubber and thermoplastic elastomers annually. Its output is used to manufacture tires for military aircraft and heavy wheeled vehicles, rubber components for armored vehicles and shipbuilding, as well as solid rocket fuel ingredients for Iskander missiles. Damaging this plant disrupts a key raw-material supplier for Russia's defense industry.",
+      "source": "AFU General Staff, Voronezh Oblast Governor, OSINT (ASTRA), Exilenova+, Supernova+"
+    },
+    "id": 633
+  },
+  {
+    "date": "14.12.2026",
+    "lat": 52.8832,
+    "lng": 40.4851,
+    "distance": 436,
+    "images": [
+      "images/2026-12-14_lpds_nikolskoe_1.jpg"
+    ],
+    "video": [],
+    "ru": {
+      "region": "Тамбовская область, Мичуринский муниципальный округ (с. Новоникольское)",
+      "target": "ЛПДС «Никольское» (АО «Транснефть-Дружба»)",
+      "category": "Нефтегаз",
+      "weapon": "Дрон",
+      "details": "В ночь на 14 декабря 2026 года украинские ударные беспилотники атаковали линейную производственно-диспетчерскую станцию «Никольское» в селе Новоникольское Мичуринского округа Тамбовской области. Очевидцы зафиксировали высокий столб черного дыма над объектом на рассвете, а губернатор Евгений Первышов сообщил о возгорании на предприятии в Мичуринском округе и ранении одной женщины. Позже Генеральный штаб ВСУ официально подтвердил поражение станции. ЛПДС «Никольское» входит в структуру АО «Транснефть-Дружба» и является важным узлом магистральной трубопроводной сети, обеспечивающим прием, хранение и перекачку сырой нефти и светлых нефтепродуктов, включая дизельное топливо и авиакеросин. Нарушение работы этой станции осложняет снабжение российских НПЗ, экспортные потоки и топливную логистику вооруженных сил РФ.",
+      "source": "Генштаб ВСУ, губернатор Тамбовской области, Exilenova+, Supernova+, СМИ"
+    },
+    "uk": {
+      "region": "Тамбовська область, Мічурінський муніципальний округ (с. Новонікольське)",
+      "target": "ЛВДС «Нікольське» (АТ «Транснафта-Дружба»)",
+      "category": "Нафтогаз",
+      "weapon": "Дрон",
+      "details": "У ніч проти 14 грудня 2026 року українські ударні безпілотники атакували лінійну виробничо-диспетчерську станцію «Нікольське» у селі Новонікольське Мічурінського округу Тамбовської області. Очевидці зафіксували високий стовп чорного диму над об'єктом на світанку, а губернатор Євген Первишов повідомив про займання на підприємстві в Мічурінському окрузі та поранення однієї жінки. Згодом Генеральний штаб ЗСУ офіційно підтвердив ураження станції. ЛВДС «Нікольське» входить до структури АТ «Транснафта-Дружба» та є важливим вузлом магістральної трубопровідної мережі, що забезпечує прийом, зберігання і перекачування сирої нафти та світлих нафтопродуктів, включно з дизельним пальним і авіагасом. Порушення роботи цієї станції ускладнює постачання російських НПЗ, експортні потоки та паливну логістику збройних сил рф.",
+      "source": "Генштаб ЗСУ, губернатор Тамбовської області, Exilenova+, Supernova+, ЗМІ"
+    },
+    "en": {
+      "region": "Tambov Oblast, Michurinsky District (Novonikolskoye)",
+      "target": "Nikolskoye LPDS Pumping Station (Transneft-Druzhba)",
+      "category": "Oil & Gas",
+      "weapon": "Drone",
+      "details": "On the night of December 14, 2026, Ukrainian strike drones attacked the Nikolskoye linear production and dispatch station near Novonikolskoye in Tambov Oblast's Michurinsky District. Eyewitnesses photographed a tall column of black smoke rising from the site at dawn, while Governor Yevgeny Pervyshov reported a fire at an enterprise in the district and one injured woman. The AFU General Staff later officially confirmed the strike on the facility. Operated by Transneft-Druzhba, the Nikolskoye station is a key hub in Russia's trunk pipeline network responsible for receiving, storing, and pumping crude oil and refined products, including diesel and aviation kerosene. Disrupting operations at this node strains supplies to domestic refineries, export revenues, and fuel logistics for the Russian military.",
+      "source": "AFU General Staff, Tambov Oblast Governor, Exilenova+, Supernova+, Media"
+    },
+    "id": 634
+  },
+  {
+    "date": "14.12.2026",
+    "lat": 57.925,
+    "lng": 56.136,
+    "distance": 1564,
+    "images": [],
+    "video": [],
+    "ru": {
+      "region": "Пермский край, Пермь",
+      "target": "НПЗ «Лукойл-Пермнефтеоргсинтез»",
+      "category": "Нефтегаз",
+      "weapon": "Дрон",
+      "details": "14 декабря 2026 года Силы обороны Украины нанесли очередной дальнобойный удар по нефтеперерабатывающему заводу «Лукойл-Пермнефтеоргсинтез» в Перми, расположенному более чем в 1500 км от линии фронта. В городе неоднократно объявлялась воздушная тревога, местные жители сообщали о звуках взрывов и работе ПВО. 17 декабря Генеральный штаб ВСУ официально подтвердил результаты поражения объекта: на территории предприятия были повреждены здание атмосферной установки первичной переработки нефти и техническое помещение. «Лукойл-Пермнефтеоргсинтез» является одним из крупнейших НПЗ России проектной мощностью около 13,1 млн тонн нефти в год и обеспечивает топливом промышленность и армию РФ. Повреждение установки первичной переработки углубляет дефицит топлива в регионах России и ограничивает выпуск нефтепродуктов.",
+      "source": "Генштаб ВСУ, местные паблики, СМИ"
+    },
+    "uk": {
+      "region": "Пермський край, Перм",
+      "target": "НПЗ «Лукойл-Пермнафтооргсинтез»",
+      "category": "Нафтогаз",
+      "weapon": "Дрон",
+      "details": "14 грудня 2026 року Сили оборони України завдали чергового далекобійного удару по нафтопереробному заводу «Лукойл-Пермнафтооргсинтез» у Пермі, розташованому більш ніж за 1500 км від лінії фронту. У місті неодноразово оголошувалася повітряна тривога, місцеві жителі повідомляли про звуки вибухів та роботу ППО. 17 грудня Генеральний штаб ЗСУ офіційно підтвердив результати ураження об'єкта: на території підприємства було пошкоджено будівлю атмосферної установки первинної переробки нафти та технічне приміщення. «Лукойл-Пермнафтооргсинтез» є одним із найбільших НПЗ росії проєктною потужністю близько 13,1 млн тонн нафти на рік і забезпечує пальним промисловість та армію рф. Пошкодження установки первинної переробки поглиблює дефіцит пального в регіонах росії та обмежує випуск нафтопродуктів.",
+      "source": "Генштаб ЗСУ, місцеві пабліки, ЗМІ"
+    },
+    "en": {
+      "region": "Perm Krai, Perm",
+      "target": "Lukoil-Permnefteorgsintez Oil Refinery",
+      "category": "Oil & Gas",
+      "weapon": "Drone",
+      "details": "On December 14, 2026, Ukrainian Defense Forces conducted another long-range drone strike against the Lukoil-Permnefteorgsintez oil refinery in Perm, located more than 1,500 km from the front line. Air raid sirens sounded repeatedly across the city as residents reported explosions and air defense activity. On December 17, the AFU General Staff officially confirmed the damage assessment, reporting hits to the building housing a primary crude oil atmospheric distillation unit and a technical facility. With an annual refining capacity of roughly 13.1 million tons, Lukoil-Permnefteorgsintez is one of Russia's largest refineries supplying fuel to both industry and the armed forces. Damage to primary distillation infrastructure exacerbates domestic fuel shortages and constrains petroleum output.",
+      "source": "AFU General Staff, local channels, Media"
+    },
+    "id": 635
+  },
+  {
+    "date": "14.12.2026",
+    "lat": 47.2015,
+    "lng": 38.8663,
+    "distance": 196,
+    "images": [
+      "images/2026-12-14_taganrog_beriev_1.jpg",
+      "images/2026-12-14_taganrog_beriev_2.jpg",
+      "images/2026-12-14_taganrog_beriev_3.jpg"
+    ],
+    "video": [
+      "video/2026-12-14_taganrog_beriev_1.mp4"
+    ],
+    "ru": {
+      "region": "Ростовская область, Таганрог",
+      "target": "Промзона (ТАНТК им. Г. М. Бериева / завод «Прессмаш»)",
+      "category": "ВПК",
+      "weapon": "Дрон / Ракета",
+      "details": "Утром 14 декабря 2026 года (около 05:15 мск) Таганрог подвергся комбинированной атаке беспилотников и ракет, после чего в промышленной зоне города вспыхнул сильный пожар. На фото и видео очевидцев зафиксированы открытое пламя и густой черный дым; OSINT-аналитики ASTRA геолоцировали очаги возгорания по направлению к авиационному комплексу ТАНТК им. Г. М. Бериева, аэродрому «Таганрог-Южный», заводу «Прессмаш» и бывшему заводу торгового оборудования. Губернатор Ростовской области Юрий Слюсарь подтвердил возгорания на промышленных и складских объектах в результате атаки БПЛА, а мэр сообщил о трех легко пострадавших и эвакуации постояльцев соседнего пансионата. ТАНТК им. Бериева занимается ремонтом и модернизацией самолетов ДРЛО А-50, А-100 и стратегических бомбардировщиков Ту-95МС.",
+      "source": "OSINT (ASTRA), губернатор Ростовской области, Exilenova+, ASupersharij, СМИ"
+    },
+    "uk": {
+      "region": "Ростовська область, Таганрог",
+      "target": "Промзона (ТАНТК ім. Г. М. Берієва / завод «Пресмаш»)",
+      "category": "ВПК",
+      "weapon": "Дрон / Ракета",
+      "details": "Уранці 14 грудня 2026 року (близько 05:15 мск) Таганрог зазнав комбінованої атаки безпілотників і ракет, після чого в промисловій зоні міста спалахнула сильна пожежа. На фото та відео очевидців зафіксовано відкрите полум'я і густий чорний дим; OSINT-аналітики ASTRA геолокували осередки займання у напрямку авіаційного комплексу ТАНТК ім. Г. М. Берієва, аеродрому «Таганрог-Південний», заводу «Пресмаш» і колишнього заводу торгового обладнання. Губернатор Ростовської області Юрій Слюсар підтвердив займання на промислових і складських об'єктах унаслідок атаки БПЛА, а мер повідомив про трьох легко поранених та евакуацію мешканців сусіднього пансіонату. ТАНТК ім. Берієва виконує ремонт і модернізацію літаків ДРЛВ А-50, А-100 та стратегічних бомбардувальників Ту-95МС.",
+      "source": "OSINT (ASTRA), губернатор Ростовської області, Exilenova+, ASupersharij, ЗМІ"
+    },
+    "en": {
+      "region": "Rostov Oblast, Taganrog",
+      "target": "Industrial Zone (Beriev Aircraft Company / Pressmash Plant)",
+      "category": "Military-Industrial",
+      "weapon": "Drone / Missile",
+      "details": "Early on December 14, 2026 (around 05:15 MSK), Taganrog came under a combined drone and missile attack that sparked a major fire in the city's industrial zone. Eyewitness photos and videos captured bright flames and dense black smoke; ASTRA OSINT analysts geolocated the fires toward the Beriev Aircraft Company (TANTK), the Taganrog-Yuzhny airfield, the Pressmash plant, and the former commercial equipment factory. Rostov Oblast Governor Yuri Slyusar confirmed fires at industrial and warehouse sites following the UAV attack, while the mayor reported three minor injuries and evacuations from a nearby boarding house. The Beriev complex handles repairs and modernization of A-50 and A-100 AEW&C aircraft as well as Tu-95MS strategic bombers.",
+      "source": "OSINT (ASTRA), Rostov Oblast Governor, Exilenova+, ASupersharij, Media"
+    },
+    "id": 636
   }
 ];
