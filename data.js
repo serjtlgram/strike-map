@@ -18133,5 +18133,81 @@ const strikeData = [
       "source": "OSINT (ASTRA), Rostov Oblast Governor, Exilenova+, ASupersharij, Media"
     },
     "id": 636
+  },
+  {
+    "date": "16.12.2026",
+    "lat": 58.0041,
+    "lng": 55.9763,
+    "distance": 1559,
+    "images": [
+      "images/2026-12-16_perm_powder_1.jpg",
+      "images/2026-12-16_perm_powder_2.jpg",
+      "images/2026-12-16_perm_powder_3.jpg"
+    ],
+    "video": [
+      "video/2026-12-16_perm_powder_1.mp4",
+      "video/2026-12-16_perm_powder_2.mp4"
+    ],
+    "ru": {
+      "region": "Пермский край, Пермь (Закамск)",
+      "target": "ФКП «Пермский пороховой завод»",
+      "category": "ВПК",
+      "weapon": "Ракета",
+      "details": "В ночь на 16 декабря 2026 года Силы обороны Украины нанесли ракетный удар по Пермскому пороховому заводу в микрорайоне Закамск города Перми, примерно в 1500 км от границы. По данным украинской стороны, применялись дальнобойные ракеты «Фламинго» (FP-5), преодолевшие более 2100 км. Генштаб ВСУ подтвердил прямое попадание, задымление и пожар на территории предприятия. OSINT-аналитики сообщили о поражении заводской котельной с возгоранием на площади свыше 250 кв. м, что в уральские морозы от -15 до -25 °C критически нарушает подачу пара и горячей воды для выпуска порохов. Губернатор Дмитрий Махонин и МЧС подтвердили повреждение здания и гибель троих работников предприятия, еще семеро получили ранения. Завод производит порохи и твердое топливо для ракет «Искандер-М», «Кинжал», «Циркон», комплексов «Панцирь» и снарядов РСЗО.",
+      "source": "Генштаб ВСУ, губернатор Пермского края, МЧС РФ, КиберБорошно, Exilenova+, ASupersharij, СМИ"
+    },
+    "uk": {
+      "region": "Пермський край, Перм (Закамськ)",
+      "target": "ФКП «Пермський пороховий завод»",
+      "category": "ВПК",
+      "weapon": "Ракета",
+      "details": "У ніч на 16 грудня 2026 року Сили оборони України завдали ракетного удару по Пермському пороховому заводу в мікрорайоні Закамськ міста Пермі, приблизно за 1500 км від кордону. За даними української сторони, застосовувалися далекобійні ракети «Фламінго» (FP-5), які подолали понад 2100 км. Генштаб ЗСУ підтвердив влучання, задимлення та пожежу на території підприємства. OSINT-аналітики повідомили про ураження заводської котельні із займанням площею понад 250 кв. м, що в уральські морози від -15 до -25 °C критично порушує подачу пари та гарячої води для виробництва порохів. Губернатор Дмитро Махонін і МНС підтвердили пошкодження будівлі та загибель трьох працівників заводу, ще семеро зазнали поранень. Підприємство виготовляє порохи й тверде паливо для ракет «Іскандер-М», «Кинджал», «Циркон», комплексів «Панцирь» та РСЗВ.",
+      "source": "Генштаб ЗСУ, губернатор Пермського краю, МНС РФ, КіберБорошно, Exilenova+, ASupersharij, ЗМІ"
+    },
+    "en": {
+      "region": "Perm Krai, Perm (Zakamsk)",
+      "target": "Perm Powder Plant (FKP Perm Powder Plant)",
+      "category": "Military-Industrial",
+      "weapon": "Missile",
+      "details": "On the night of December 16, 2026, Ukrainian Defense Forces launched a missile strike on the Perm Powder Plant in Perm's Zakamsk district, roughly 1,500 km from the border. Ukrainian sources reported using long-range FP-5 Flamingo missiles that flew over 2,100 km. The AFU General Staff confirmed direct hits, smoke, and a fire on the plant's grounds. OSINT analysts noted damage to the facility's boiler house with a fire exceeding 250 sq. m—a critical disruption in -15 to -25 °C Ural frosts, where gunpowder and propellant production depends on continuous high-pressure steam and hot water. Governor Dmitry Makhonin and EMERCOM confirmed structural damage and casualties: three plant employees were killed and seven injured. The plant manufactures gunpowders and solid rocket propellant for Iskander-M, Kinzhal, and Zircon missiles, Pantsir SAMs, and MLRS.",
+      "source": "AFU General Staff, Perm Krai Governor, EMERCOM, CyberBoroshno, Exilenova+, ASupersharij, Media"
+    },
+    "id": 637
+  },
+  {
+    "date": "17.12.2026",
+    "lat": 54.5422,
+    "lng": 39.7719,
+    "distance": 525,
+    "images": [],
+    "video": [
+      "video/2026-12-17_ryazan_npz_1.mp4",
+      "video/2026-12-17_ryazan_npz_2.mp4"
+    ],
+    "ru": {
+      "region": "Рязанская область, Рязань",
+      "target": "Рязанский НПЗ (АО «Рязанская нефтеперерабатывающая компания»)",
+      "category": "Нефтегаз",
+      "weapon": "Дрон",
+      "details": "В ночь на 17 декабря 2026 года операторы 1-го отдельного центра беспилотных систем и 414-й бригады «Птицы Мадяра» СБС во взаимодействии с ГУР МО Украины атаковали Рязанский нефтеперерабатывающий завод. Генштаб ВСУ подтвердил поражение и возгорание двух установок первичной переработки нефти — АВТ-1 и АВТ-4. Выход этих узлов из строя останавливает разделение нефти на фракции и блокирует дальнейший выпуск бензина, дизеля и авиационного керосина. Минобороны РФ заявило о перехвате 408 дронов над регионами, а губернатор Рязанской области сообщил о пожаре на промышленном объекте и повреждении жилого дома на улице Быстрецкой, где пострадали пять человек. Рязанский НПЗ структуры «Роснефть» мощностью 17,1 млн тонн в год является одним из крупнейших в России и снабжает топливом армию и ВПК.",
+      "source": "Генштаб ВСУ, СБС ВСУ, ГУР МО Украины, губернатор Рязанской области, Exilenova+, Supernova+, ASupersharij, СМИ"
+    },
+    "uk": {
+      "region": "Рязанська область, Рязань",
+      "target": "Рязанський НПЗ (АТ «Рязанська нафтопереробна компанія»)",
+      "category": "Нафтогаз",
+      "weapon": "Дрон",
+      "details": "У ніч на 17 грудня 2026 року оператори 1-го окремого центру безпілотних систем та 414-ї бригади «Птахи Мадяра» СБС у взаємодії з ГУР МО України атакували Рязанський нафтопереробний завод. Генштаб ЗСУ підтвердив ураження та займання двох установок первинної переробки нафти — АВТ-1 і АВТ-4. Вихід цих вузлів із ладу зупиняє розділення нафти на фракції та блокує подальший випуск бензину, дизеля й авіагасу. Міноборони рф заявило про перехоплення 408 дронів над регіонами, а губернатор Рязанської області повідомив про пожежу на промисловому об'єкті та пошкодження житлового будинку на вулиці Бистрецькій, де постраждали п'ятеро людей. Рязанський НПЗ компанії «Роснєфть» потужністю 17,1 млн тонн на рік є одним із найбільших у росії та забезпечує пальним армію і ВПК.",
+      "source": "Генштаб ЗСУ, СБС ЗСУ, ГУР МО України, губернатор Рязанської області, Exilenova+, Supernova+, ASupersharij, ЗМІ"
+    },
+    "en": {
+      "region": "Ryazan Oblast, Ryazan",
+      "target": "Ryazan Oil Refinery (Ryazan Oil Refining Company)",
+      "category": "Oil & Gas",
+      "weapon": "Drone",
+      "details": "On the night of December 17, 2026, operators from the 1st Separate Center of Unmanned Systems and the 414th Brigade 'Birds of Magyar' (SBS), together with HUR MOU, struck the Ryazan Oil Refinery. The AFU General Staff confirmed damage and fires at two primary crude distillation units—AVT-1 and AVT-4—halting initial crude fractionation and downstream production of gasoline, diesel, and aviation kerosene. Russia's Defense Ministry claimed 408 drones were intercepted overnight, while the Ryazan Oblast Governor reported a fire at an industrial facility and damage to an apartment building on Bystretskaya Street, injuring five people. Operated by Rosneft with a design capacity of 17.1 million tonnes per year, the Ryazan refinery is one of Russia's largest and supplies fuel to the military and defense sector.",
+      "source": "AFU General Staff, AFU Unmanned Systems Forces, HUR MOU, Ryazan Oblast Governor, Exilenova+, Supernova+, ASupersharij, Media"
+    },
+    "id": 638
   }
 ];
