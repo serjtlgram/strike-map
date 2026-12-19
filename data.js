@@ -18209,5 +18209,118 @@ const strikeData = [
       "source": "AFU General Staff, AFU Unmanned Systems Forces, HUR MOU, Ryazan Oblast Governor, Exilenova+, Supernova+, ASupersharij, Media"
     },
     "id": 638
+  },
+  {
+    "date": "18.12.2026",
+    "lat": 44.8533,
+    "lng": 38.5684,
+    "distance": 424,
+    "images": [
+      "images/2026-12-18_ilsky_npz_1.jpg",
+      "images/2026-12-18_ilsky_npz_2.jpg"
+    ],
+    "video": [
+      "video/2026-12-18_ilsky_npz_1.mp4",
+      "video/2026-12-18_ilsky_npz_2.mp4"
+    ],
+    "ru": {
+      "region": "Краснодарский край, пгт Ильский",
+      "target": "Ильский НПЗ (ООО «КНГК-ИНПЗ»)",
+      "category": "Нефтегаз",
+      "weapon": "Дрон",
+      "details": "Вечером 18 декабря 2026 года около 22:00 по местному времени операторы 1-го отдельного центра СБС во взаимодействии с ГУР МО Украины атаковали Ильский нефтеперерабатывающий завод в Северском районе Краснодарского края. Налёт продолжался около двух часов и перешёл в ночь на 19 декабря; Генштаб ВСУ подтвердил попадания, взрывы и пожары. Спутники NASA FIRMS зафиксировали два очага возгорания, а OSINT-анализ ASTRA подтвердил пожар в западном секторе завода — в районе резервуарного парка и прилегающей технологической площадки. Оперштаб Кубани признал пожар на предприятии и повреждение ЛЭП в Северском районе, а на перегоне Северская — Ильская задержали четыре пассажирских поезда до 4 часов 45 минут. Ильский НПЗ мощностью 6,6 млн тонн нефти в год снабжает топливом группировку РФ на юге и оккупированных территориях.",
+      "source": "Генштаб ВСУ, СБС ВСУ, ГУР МО Украины, ASTRA, NASA FIRMS, оперштаб Краснодарского края, СКЖД, Exilenova+, Supernova+, Crimeanwind"
+    },
+    "uk": {
+      "region": "Краснодарський край, смт Ільський",
+      "target": "Ільський НПЗ (ТОВ «КНГК-ІНПЗ»)",
+      "category": "Нафтогаз",
+      "weapon": "Дрон",
+      "details": "Увечері 18 грудня 2026 року близько 22:00 за місцевим часом оператори 1-го окремого центру СБС у взаємодії з ГУР МО України атакували Ільський нафтопереробний завод у Сєверському районі Краснодарського краю. Атака тривала близько двох годин і перейшла в ніч на 19 грудня; Генштаб ЗСУ підтвердив влучання, вибухи та пожежі. Супутники NASA FIRMS зафіксували два осередки займання, а OSINT-аналіз ASTRA підтвердив пожежу в західному секторі заводу — у районі резервуарного парку та прилеглого технологічного майданчика. Оперштаб Кубані визнав пожежу на підприємстві та пошкодження ЛЕП у Сєверському районі, а на перегоні Сєверська — Ільська затримали чотири пасажирські поїзди до 4 годин 45 хвилин. Ільський НПЗ потужністю 6,6 млн тонн нафти на рік забезпечує пальним угруповання рф на півдні та окупованих територіях.",
+      "source": "Генштаб ЗСУ, СБС ЗСУ, ГУР МО України, ASTRA, NASA FIRMS, оперштаб Краснодарського краю, СКЗ, Exilenova+, Supernova+, Crimeanwind"
+    },
+    "en": {
+      "region": "Krasnodar Krai, Ilsky",
+      "target": "Ilsky Oil Refinery (KNGK-INPZ)",
+      "category": "Oil & Gas",
+      "weapon": "Drone",
+      "details": "On the evening of December 18, 2026, around 22:00 local time, operators from the 1st Separate Center of Ukraine's Unmanned Systems Forces (SBS), jointly with HUR MOU, struck the Ilsky Oil Refinery in Krasnodar Krai's Seversky District. The attack lasted about two hours into the night of December 19, and the AFU General Staff confirmed hits, explosions, and fires. NASA FIRMS satellite data detected two thermal hotspots, while ASTRA OSINT analysis confirmed burning in the western tank farm and adjacent process area. Kuban's emergency HQ acknowledged a fire at an industrial facility and damage to a power line, and four passenger trains were delayed up to 4 hours 45 minutes on the Severskaya–Ilskaya rail section. With a capacity of 6.6 million tonnes per year, the Ilsky refinery supplies fuel to Russian forces in the south.",
+      "source": "AFU General Staff, AFU Unmanned Systems Forces, HUR MOU, ASTRA, NASA FIRMS, Krasnodar Krai HQ, North Caucasus Railway, Exilenova+, Supernova+, Crimeanwind"
+    },
+    "id": 639
+  },
+  {
+    "date": "18.12.2026",
+    "lat": 53.7153,
+    "lng": 33.3391,
+    "distance": 283,
+    "images": [],
+    "video": [],
+    "ru": {
+      "region": "Брянская область, п. Сеща",
+      "target": "Военный аэродром «Сеща»",
+      "category": "Аэродромы",
+      "weapon": "Дрон / ракетное вооружение",
+      "details": "18 декабря 2026 года Силы обороны Украины нанесли удар по военному аэродрому «Сеща» в Дубровском районе Брянской области. Факт поражения официально подтвердил Генеральный штаб ВСУ в дневной сводке. «Сеща» является одним из ключевых российских военных аэродромов вблизи украинской границы: здесь базируется полк военно-транспортной авиации с тяжёлыми самолётами Ил-76 и Ан-124, которые перебрасывают к фронту личный состав, технику и боеприпасы. На территории базы также размещены склады и инфраструктура для запуска ударных беспилотников по городам Украины. Минобороны РФ заявило о перехвате 341 беспилотника над регионами, включая Брянскую область, однако подробностей о повреждениях на самом аэродроме российские власти не раскрывали.",
+      "source": "Генштаб ВСУ, ASTRA, Минобороны РФ, СМИ"
+    },
+    "uk": {
+      "region": "Брянська область, с. Сеща",
+      "target": "Військовий аеродром «Сеща»",
+      "category": "Аеродроми",
+      "weapon": "Дрон / ракетне озброєння",
+      "details": "18 грудня 2026 року Сили оборони України завдали удару по військовому аеродрому «Сеща» в Дубровському районі Брянської області. Факт ураження офіційно підтвердив Генеральний штаб ЗСУ у денному зведенні. «Сеща» є одним із ключових російських військових аеродромів поблизу українського кордону: тут базується полк військово-транспортної авіації з важкими літаками Іл-76 та Ан-124, які перекидають до фронту особовий склад, техніку й боєприпаси. На території бази також розміщені склади та інфраструктура для запуску ударних безпілотників по містах України. Міноборони рф заявило про перехоплення 341 безпілотника над регіонами, зокрема Брянською областю, однак подробиць про пошкодження на самому аеродромі російська влада не розкривала.",
+      "source": "Генштаб ЗСУ, ASTRA, Міноборони рф, ЗМІ"
+    },
+    "en": {
+      "region": "Bryansk Oblast, Sescha",
+      "target": "Sescha Military Airfield",
+      "category": "Airfields",
+      "weapon": "Drone / Missile strike",
+      "details": "On December 18, 2026, Ukrainian Defense Forces struck the Sescha military airfield in Bryansk Oblast's Dubrovsky District, officially confirmed by the AFU General Staff. Located close to the Ukrainian border, Sescha is one of Russia's key military airbases, hosting a military transport aviation regiment equipped with Il-76 and An-124 heavy cargo aircraft used to deliver troops, equipment, and ammunition to the front. The base also houses supply depots and launch infrastructure for long-range attack drones targeting Ukrainian cities. Russia's Defense Ministry claimed 341 UAVs were intercepted overnight across several regions, including Bryansk Oblast, while Russian authorities withheld details regarding damage inside the airfield perimeter.",
+      "source": "AFU General Staff, ASTRA, Russian Defense Ministry, Media"
+    },
+    "id": 640
+  },
+  {
+    "date": "18.12.2026",
+    "lat": 45.3117,
+    "lng": 36.5126,
+    "distance": 300,
+    "images": [
+      "images/2026-12-18_kerch_bridge_1.jpg",
+      "images/2026-12-18_kerch_bridge_2.jpg",
+      "images/2026-12-18_kerch_bridge_3.jpg",
+      "images/2026-12-18_kerch_bridge_4.jpg"
+    ],
+    "video": [
+      "video/2026-12-18_kerch_bridge_1.mp4",
+      "video/2026-12-18_kerch_bridge_2.mp4"
+    ],
+    "ru": {
+      "region": "Керченский пролив (Крым / Краснодарский край)",
+      "target": "Крымский мост (железнодорожная часть)",
+      "category": "Логистика",
+      "weapon": "Ракеты (предварительно «Нептун») / БПЛА",
+      "details": "В ночь на 18 декабря 2026 года Силы обороны Украины нанесли комбинированный удар беспилотниками и ракетами (предварительно «Нептун») по железнодорожной части Крымского моста. Около 03:30 по местному времени камеры зафиксировали серию мощных вспышек в районе переправы и работу ПВО над Керченским проливом. Спутниковые снимки подтвердили поражение арки со стороны Тамани, её деформацию в верхней части и повреждение более 100 метров железнодорожного полотна (в дополнение к удару 17 ноября со стороны Крыма). Минтранс РФ временно остановил движение поездов и задержал четыре состава на станции «Тамань-Пассажирская», позже возобновив ограниченное сообщение. На снимках также видно строительство объездной автодороги вместо одного из снятых ж/д путей.",
+      "source": "Exilenova+, КиберБорошно, Crimeanwind, ASupersharij, ASTRA, Минтранс РФ"
+    },
+    "uk": {
+      "region": "Керченська протока (Крим / Краснодарський край)",
+      "target": "Кримський міст (залізнична частина)",
+      "category": "Логістика",
+      "weapon": "Ракети (попередньо «Нептун») / БпЛА",
+      "details": "У ніч на 18 грудня 2026 року Сили оборони України завдали комбінованого удару безпілотниками та ракетами (попередньо «Нептун») по залізничній частині Кримського мосту. Близько 03:30 за місцевим часом камери зафіксували серію потужних спалахів у районі переправи та роботу ППО над Керченською протокою. Супутникові знімки підтвердили ураження арки з боку Тамані, її деформацію у верхній частині та пошкодження понад 100 метрів залізничного полотна (на додаток до удару 17 листопада з боку Криму). Мінтранс рф тимчасово зупинив рух поїздів і затримав чотири склади на станції «Тамань-Пасажирська», пізніше відновивши обмежене сполучення. На знімках також видно будівництво об'їзної автодороги замість однієї зі знятих залізничних колій.",
+      "source": "Exilenova+, КіберБорошно, Crimeanwind, ASupersharij, ASTRA, Мінтранс рф"
+    },
+    "en": {
+      "region": "Kerch Strait (Crimea / Krasnodar Krai)",
+      "target": "Crimean Bridge (Railway Section)",
+      "category": "Logistics",
+      "weapon": "Missiles (preliminarily Neptune) / UAVs",
+      "details": "On the night of December 18, 2026, Ukrainian Defense Forces launched a combined drone and missile strike (preliminarily Neptune) against the railway section of the Crimean Bridge. Around 03:30 local time, cameras captured bright explosions near the crossing alongside air defense fire across the Kerch Strait. Satellite imagery confirmed damage to the Taman-side arch truss, visible bending at the upper arch, and over 100 meters of damaged rail track—adding to the November 17 strike on the Crimean side. Russia's Transport Ministry temporarily halted rail traffic, delaying four trains at Taman-Passazhirskaya before resuming limited service. Satellite views also showed crews building a bypass road over one dismantled rail line to sustain military logistics to Crimea.",
+      "source": "Exilenova+, KiberBoroshno, Crimeanwind, ASupersharij, ASTRA, Russian Transport Ministry"
+    },
+    "id": 641
   }
 ];
