@@ -18322,5 +18322,157 @@ const strikeData = [
       "source": "Exilenova+, KiberBoroshno, Crimeanwind, ASupersharij, ASTRA, Russian Transport Ministry"
     },
     "id": 641
+  },
+  {
+    "date": "19.12.2026",
+    "lat": 46.063,
+    "lng": 38.239,
+    "distance": 302,
+    "images": [
+      "images/2026-12-19_primorsko_akhtarsk_1.jpg",
+      "images/2026-12-19_primorsko_akhtarsk_2.jpg"
+    ],
+    "video": [],
+    "ru": {
+      "region": "Краснодарский край, г. Приморско-Ахтарск",
+      "target": "Военный аэродром (дронопорт) «Приморско-Ахтарск»",
+      "category": "Аэродромы",
+      "weapon": "Дрон",
+      "details": "В ночь на 19 декабря 2026 года Силы обороны Украины нанесли удар по военному аэродрому и дронопорту в Приморско-Ахтарске Краснодарского края РФ. Этот объект активно используется российскими войсками для запуска ударных беспилотников типа «Шахед» и «Герань» по украинским городам, а также для хранения боеприпасов и обслуживания авиации. Генеральный штаб ВСУ официально подтвердил поражение дронопорта. Мониторинговая группа «Крымский ветер» со ссылкой на спутниковые снимки зафиксировала пожар непосредственно на территории объекта, обозначенного на картах как «Arsenal», где хранятся ударные беспилотники. Вывод из строя инфраструктуры хранения и запуска на этом направлении осложняет организацию массированных ночных налётов на юг и центр Украины.",
+      "source": "Генштаб ВСУ, Crimeanwind"
+    },
+    "uk": {
+      "region": "Краснодарський край, м. Приморсько-Ахтарськ",
+      "target": "Військовий аеродром (дронопорт) «Приморсько-Ахтарськ»",
+      "category": "Аеродроми",
+      "weapon": "Дрон",
+      "details": "У ніч на 19 грудня 2026 року Сили оборони України завдали удару по військовому аеродрому та дронопорту в Приморсько-Ахтарську Краснодарського краю рф. Цей об'єкт активно використовується російськими військами для запуску ударних безпілотників типу «Шахед» і «Герань» по українських містах, а також для зберігання боєприпасів та обслуговування авіації. Генеральний штаб ЗСУ офіційно підтвердив ураження дронопорту. Моніторингова група «Кримський вітер» із посиланням на супутникові знімки зафіксувала пожежу безпосередньо на території об'єкта, позначеного на картах як «Arsenal», де зберігаються ударні безпілотники. Виведення з ладу інфраструктури зберігання та запуску на цьому напрямку ускладнює організацію масованих нічних нальотів на південь і центр України.",
+      "source": "Генштаб ЗСУ, Crimeanwind"
+    },
+    "en": {
+      "region": "Krasnodar Krai, Primorsko-Akhtarsk",
+      "target": "Primorsko-Akhtarsk Military Airfield (Drone Base)",
+      "category": "Airfields",
+      "weapon": "UAV",
+      "details": "On the night of December 19, 2026, Ukrainian Defense Forces struck the military airfield and drone base in Primorsko-Akhtarsk, Krasnodar Krai, Russia. The facility is regularly used by Russian forces to launch Shahed and Geran strike drones against Ukrainian cities and to store munitions and aviation fuel. The General Staff of the Armed Forces of Ukraine officially confirmed the hit on the drone port. The Crimean Wind monitoring group, citing satellite imagery, documented a fire on the territory of a depot marked as Arsenal, where strike drones are stored. Disrupting storage and launch infrastructure at this base complicates Russia's ability to organize mass night drone attacks on southern and central Ukraine.",
+      "source": "General Staff of the AFU, Crimeanwind"
+    },
+    "id": 642
+  },
+  {
+    "date": "19.12.2026",
+    "lat": 47.2539,
+    "lng": 39.7114,
+    "distance": 229,
+    "images": [
+      "images/2026-12-19_rostvertol_1.jpg"
+    ],
+    "video": [
+      "video/2026-12-19_rostvertol_1.mp4",
+      "video/2026-12-19_rostvertol_2.mp4"
+    ],
+    "ru": {
+      "region": "Ростовская область, г. Ростов-на-Дону",
+      "target": "Авиационный завод «Роствертол»",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "В ночь на 19 декабря 2026 года Ростов-на-Дону подвергся массированной атаке беспилотников, во время которой активно работали средства ПВО и РЭБ. По данным OSINT-анализа ASTRA и очевидцев, предварительно поражена производственная площадка авиационного завода «Роствертол». Предприятие входит в госкорпорацию «Ростех» и является одним из крупнейших российских производителей военных вертолётов, включая ударные Ми-28Н, Ми-35М и тяжёлые транспортные Ми-26, активно применяемые на фронте. В результате падения обломков и работы ПВО в Ворошиловском и Железнодорожном районах города повреждены шесть многоквартирных домов, эвакуированы 350 жильцов, а городские власти ввели локальный режим чрезвычайной ситуации.",
+      "source": "ASTRA, Exilenova+, Crimeanwind, ASupersharij"
+    },
+    "uk": {
+      "region": "Ростовська область, м. Ростов-на-Дону",
+      "target": "Авіаційний завод «Роствертол»",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "У ніч на 19 грудня 2026 року Ростов-на-Дону зазнав масованої атаки безпілотників, під час якої активно працювали засоби ППО та РЕБ. За даними OSINT-аналізу ASTRA та очевидців, попередньо уражено виробничий майданчик авіаційного заводу «Роствертол». Підприємство входить до держкорпорації «Ростех» і є одним із найбільших російських виробників військових вертольотів, зокрема ударних Мі-28Н, Мі-35М і важких транспортних Мі-26, які активно застосовуються на фронті. Внаслідок падіння уламків і роботи ППО у Ворошиловському та Залізничному районах міста пошкоджено шість багатоквартирних будинків, евакуйовано 350 мешканців, а міська влада запровадила локальний режим надзвичайної ситуації.",
+      "source": "ASTRA, Exilenova+, Crimeanwind, ASupersharij"
+    },
+    "en": {
+      "region": "Rostov Oblast, Rostov-on-Don",
+      "target": "Rostvertol Aviation Plant",
+      "category": "Defense Industry",
+      "weapon": "UAV",
+      "details": "On the night of December 19, 2026, Rostov-on-Don came under a massive drone attack accompanied by heavy air defense and electronic warfare activity. According to OSINT analysis by ASTRA and local eyewitness footage, the production site of the Rostvertol aviation plant was preliminarily hit. Part of the state-owned Rostec corporation, Rostvertol is one of Russia's largest manufacturers of military helicopters, producing Mi-28N and Mi-35M attack helicopters as well as Mi-26 heavy transports used in the war. Debris and air defense fire damaged six apartment buildings in the Voroshilovsky and Zheleznodorozhny districts, prompting the evacuation of 350 residents and a localized state of emergency.",
+      "source": "ASTRA, Exilenova+, Crimeanwind, ASupersharij"
+    },
+    "id": 643
+  },
+  {
+    "date": "20.12.2026",
+    "lat": 45.3117,
+    "lng": 36.5126,
+    "distance": 300,
+    "images": [
+      "images/2026-12-20_kerch_bridge_1.jpg",
+      "images/2026-12-20_kerch_bridge_2.jpg",
+      "images/2026-12-20_kerch_bridge_3.jpg"
+    ],
+    "video": [
+      "video/2026-12-20_kerch_bridge_1.mp4",
+      "video/2026-12-20_kerch_bridge_2.mp4"
+    ],
+    "ru": {
+      "region": "Керченский пролив (Крым / Краснодарский край)",
+      "target": "Крымский мост (железнодорожная часть)",
+      "category": "Логистика",
+      "weapon": "Ракеты / БПЛА",
+      "details": "В ночь на 20 декабря 2026 года Силы обороны Украины завершили многоэтапную спецоперацию, нанеся массированный комбинированный удар по железнодорожной части Крымского моста. По данным Генштаба ВСУ, зафиксировано более 20 попаданий, в результате чего железнодорожная ветка стала непригодной для перевозок. В операции применялись украинские средства поражения, включая ракеты и дроны. Спутниковые снимки подтвердили серьёзную деформацию арки со стороны Керчи и повреждения дорожного полотна в центральной части переправы. Российские власти полностью остановили движение поездов и автобусов, задержав пассажирские составы и открыв пункты временного размещения в Анапе.",
+      "source": "Генштаб ВСУ, Exilenova+, Crimeanwind, ASupersharij, ASTRA"
+    },
+    "uk": {
+      "region": "Керченська протока (Крим / Краснодарський край)",
+      "target": "Кримський міст (залізнична частина)",
+      "category": "Логістика",
+      "weapon": "Ракети / БпЛА",
+      "details": "У ніч на 20 грудня 2026 року Сили оборони України завершили багатоетапну спецоперацію, завдавши масованого комбінованого удару по залізничній частині Кримського мосту. За даними Генштабу ЗСУ, зафіксовано понад 20 влучань, внаслідок чого залізнична гілка стала непридатною для перевезень. В операції застосовувалися українські засоби ураження, зокрема ракети та дрони. Супутникові знімки підтвердили серйозну деформацію арки з боку Керчі та пошкодження дорожнього полотна в центральній частині переправи. Російська влада повністю зупинила рух поїздів і автобусів, затримавши пасажирські склади та відкривши пункти тимчасового розміщення в Анапі.",
+      "source": "Генштаб ЗСУ, Exilenova+, Crimeanwind, ASupersharij, ASTRA"
+    },
+    "en": {
+      "region": "Kerch Strait (Crimea / Krasnodar Krai)",
+      "target": "Crimean Bridge (Railway Section)",
+      "category": "Logistics",
+      "weapon": "Missiles / UAVs",
+      "details": "On the night of December 20, 2026, Ukrainian Defense Forces concluded a multi-stage special operation with a massive combined strike on the railway section of the Crimean Bridge. According to the General Staff of the Armed Forces of Ukraine, over 20 hits were recorded, rendering the railway crossing unusable for transport. The operation utilized domestically produced Ukrainian missiles and drones to overwhelm air defenses before striking the bridge. Satellite imagery confirmed severe deformation of the Kerch-side arch and damage to the deck in the central span. Russian authorities halted all train and bus traffic, stranded passengers, and opened temporary shelters in Anapa.",
+      "source": "General Staff of the AFU, Exilenova+, Crimeanwind, ASupersharij, ASTRA"
+    },
+    "id": 644
+  },
+  {
+    "date": "20.12.2026",
+    "lat": 45.2841,
+    "lng": 36.4182,
+    "distance": 300,
+    "images": [
+      "images/2026-12-20_kerch_oil_depot_1.jpg"
+    ],
+    "video": [
+      "video/2026-12-20_kerch_oil_depot_1.mp4",
+      "video/2026-12-20_kerch_oil_depot_2.mp4"
+    ],
+    "ru": {
+      "region": "Крым, г. Керчь",
+      "target": "Нефтебаза у морского рыбного порта",
+      "category": "Нефтегаз",
+      "weapon": "Дрон",
+      "details": "В ночь на 20 декабря 2026 года, одновременно с массированной атакой на Крымский мост, в Керчи под удар беспилотников попала нефтебаза в районе морского рыбного порта на Камыш-Бурунском шоссе. Очевидцы и мониторинговая группа «Крымский ветер» опубликовали видео ночных взрывов и возгорания в промзоне возле портовой инфраструктуры. Объект используется для хранения и перевалки топлива, обеспечивающего логистику и транспортный узел на востоке оккупированного полуострова. Пожар и работа ПВО сопровождались отключениями электроэнергии и сбоями мобильной связи в нескольких районах города. На фоне атаки на переправу и топливные мощности в Керчи также фиксировались перебои с железнодорожным сообщением.",
+      "source": "Crimeanwind, ASupersharij, ASTRA, Exilenova+"
+    },
+    "uk": {
+      "region": "Крим, м. Керч",
+      "target": "Нафтобаза біля морського рибного порту",
+      "category": "Нафтогаз",
+      "weapon": "Дрон",
+      "details": "У ніч на 20 грудня 2026 року, одночасно з масованою атакою на Кримський міст, у Керчі під удар безпілотників потрапила нафтобаза в районі морського рибного порту на Камиш-Бурунському шосе. Очевидці та моніторингова група «Кримський вітер» опублікували відео нічних вибухів і займання в промзоні біля портової інфраструктури. Об'єкт використовується для зберігання та перевалки пального, що забезпечує логістику та транспортний вузол на сході окупованого півострова. Пожежа та робота ППО супроводжувалися відключеннями електроенергії та перебоями мобільного зв'язку в кількох районах міста. На тлі атаки на переправу та паливні потужності в Керчі також фіксувалися перебої із залізничним сполученням.",
+      "source": "Crimeanwind, ASupersharij, ASTRA, Exilenova+"
+    },
+    "en": {
+      "region": "Crimea, Kerch",
+      "target": "Oil Depot near the Sea Fishing Port",
+      "category": "Oil & Gas",
+      "weapon": "UAV",
+      "details": "On the night of December 20, 2026, alongside the massive attack on the Crimean Bridge, drones struck an oil depot near the sea fishing port on Kamysh-Burunskoye Highway in Kerch. Eyewitnesses and the Crimean Wind monitoring group shared footage of nighttime explosions and fires erupting in the industrial zone next to the port infrastructure. The facility is used for storing and transshipping fuel supporting logistics across the eastern part of the occupied peninsula. The strike and intense air defense activity were accompanied by power outages and mobile network disruptions in several districts of the city.",
+      "source": "Crimeanwind, ASupersharij, ASTRA, Exilenova+"
+    },
+    "id": 645
   }
 ];
