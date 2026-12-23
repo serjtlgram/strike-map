@@ -18474,5 +18474,115 @@ const strikeData = [
       "source": "Crimeanwind, ASupersharij, ASTRA, Exilenova+"
     },
     "id": 645
+  },
+  {
+    "date": "21.12.2026",
+    "lat": 43.77,
+    "lng": 44.62,
+    "distance": 773,
+    "images": [],
+    "video": [
+      "video/mozdok_68_arsenal_1.mp4",
+      "video/mozdok_68_arsenal_2.mp4"
+    ],
+    "ru": {
+      "region": "Северная Осетия, Моздокский р-н",
+      "target": "68-й арсенал ГРАУ (Моздок)",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "Утром 21 декабря 2026 года Силы обороны Украины нанесли удар беспилотниками по 68-му арсеналу Главного ракетно-артиллерийского управления (ГРАУ) Минобороны РФ в районе города Моздок в Северной Осетии. Этот объект является крупной базой хранения и технического обслуживания боеприпасов, обеспечивающей российские группировки на южном направлении. Недалеко от арсенала также расположен одноименный военный аэродром «Моздок», с которого регулярно взлетают носители ракет «Кинжал» МиГ-31К и дальние бомбардировщики Ту-22М3. Очевидцы и мониторинговые каналы опубликовали видео работы систем ПВО и пролетов беспилотников в районе цели. Атака стала очередным ударом по глубокому тылу и инфраструктуре боепитания российской армии на Северном Кавказе.",
+      "source": "Crimeanwind, ASupersharij"
+    },
+    "uk": {
+      "region": "Північна Осетія, Моздокський р-н",
+      "target": "68-й арсенал ГРАУ (Моздок)",
+      "category": "ВПК",
+      "weapon": "Дрон",
+      "details": "Вранці 21 грудня 2026 року Сили оборони України завдали удару безпілотниками по 68-му арсеналу Головного ракетно-артилерійського управління (ГРАУ) Міноборони РФ поблизу міста Моздок у Північній Осетії. Цей об'єкт є великою базою зберігання та технічного обслуговування боєприпасів, що забезпечує російські угруповання на південному напрямку. Неподалік від арсеналу також розташований однойменний військовий аеродром «Моздок», з якого регулярно злітають носії ракет «Кинджал» МіГ-31К та дальні бомбардувальники Ту-22М3. Очевидці та моніторингові канали оприлюднили відео роботи систем ППО та прольотів дронів у районі цілі. Атака стала черговим ударом по глибокому тилу та інфраструктурі боєпостачання російської армії на Північному Кавказі.",
+      "source": "Crimeanwind, ASupersharij"
+    },
+    "en": {
+      "region": "North Ossetia, Mozdok District",
+      "target": "68th GRAU Arsenal (Mozdok)",
+      "category": "Defense Industry",
+      "weapon": "UAV",
+      "details": "On the morning of December 21, 2026, Ukrainian Defense Forces struck the 68th Arsenal of the Russian Ministry of Defense's Main Missile and Artillery Directorate (GRAU) near Mozdok in North Ossetia. The facility is a major ammunition storage and maintenance depot supplying Russian forces on the southern front. Nearby lies the Mozdok military airfield, used regularly by MiG-31K Kinzhal carriers and Tu-22M3 long-range bombers. Local eyewitnesses and monitoring channels published footage of air defense activity and drones operating in the area. The attack marked another deep strike targeting Russia's rear ammunition supply infrastructure in the North Caucasus.",
+      "source": "Crimeanwind, ASupersharij"
+    },
+    "id": 646
+  },
+  {
+    "date": "21.12.2026",
+    "lat": 46.1667,
+    "lng": 34.8122,
+    "distance": 176,
+    "images": [
+      "images/genichesk_bridge_1.jpg",
+      "images/genichesk_bridge_2.jpg"
+    ],
+    "video": [
+      "video/genichesk_bridge_1.mp4"
+    ],
+    "ru": {
+      "region": "Херсонская область, Генический р-н",
+      "target": "Автомобильный мост через пролив Тонкий (Арабатская стрелка)",
+      "category": "Логистика",
+      "weapon": "Дрон",
+      "details": "В ночь на 22 декабря (по данным ГУР — 21 декабря 2026 года) операторы беспилотных систем Департамента активных действий ГУР МО Украины поразили автомобильный мост через пролив Тонкий, соединяющий Геническ с Арабатской стрелкой. Эта переправа служит важной альтернативной логистической артерией, по которой российские войска перебрасывают технику, топливо, боеприпасы и личный состав между оккупированным Крымом и югом Украины. Оккупационная администрация Херсонской области подтвердила атаку десятью дронами и полную остановку движения по мосту. На опубликованных кадрах видны точные попадания по конструкциям переправы, после чего оккупантам пришлось организовывать временные лодочные переправы.",
+      "source": "DIUkraine, Exilenova+, ASTRA"
+    },
+    "uk": {
+      "region": "Херсонська область, Генічеський р-н",
+      "target": "Автомобільний міст через протоку Тонка (Арабатська стрілка)",
+      "category": "Логістика",
+      "weapon": "Дрон",
+      "details": "У ніч на 22 грудня (за даними ГУР — 21 грудня 2026 року) оператори безпілотних систем Департаменту активних дій ГУР МО України уразили автомобільний міст через протоку Тонка, що з'єднує Генічеськ з Арабатською стрілкою. Ця переправа є важливою альтернативною логістичною артерією, якою російські війська перекидають техніку, пальне, боєприпаси та особовий склад між окупованим Кримом і півднем України. Окупаційна адміністрація Херсонської області підтвердила атаку десятьма дронами та повне перекриття руху мостом. На оприлюднених кадрах зафіксовано влучання по конструкціях переправи, після чого окупантам довелося шукати тимчасові способи сполучення.",
+      "source": "DIUkraine, Exilenova+, ASTRA"
+    },
+    "en": {
+      "region": "Kherson Oblast, Henichesk District",
+      "target": "Road Bridge over Tonkyi Strait (Arabat Spit)",
+      "category": "Logistics",
+      "weapon": "UAV",
+      "details": "On December 21, 2026 (overnight into December 22), drone operators of the Active Operations Department of Ukraine's Defense Intelligence (HUR) struck the road bridge across the Tonkyi Strait linking occupied Henichesk to the Arabat Spit. The crossing serves as a key alternative logistics artery used by Russian forces to move equipment, fuel, ammunition, and personnel between Crimea and southern Ukraine. Russian-installed occupation authorities in Kherson Oblast confirmed an attack involving ten UAVs and announced a complete halt to traffic on the bridge. Footage released by HUR shows direct hits on the bridge structure, forcing Russian officials to organize temporary alternative crossings.",
+      "source": "DIUkraine, Exilenova+, ASTRA"
+    },
+    "id": 647
+  },
+  {
+    "date": "22.12.2026",
+    "lat": 45.9869,
+    "lng": 34.5586,
+    "distance": 166,
+    "images": [
+      "images/sivash_bridge_1.jpg",
+      "images/sivash_bridge_2.jpg"
+    ],
+    "video": [],
+    "ru": {
+      "region": "Херсонская область / Крым",
+      "target": "Железнодорожный мост «Сиваш»",
+      "category": "Логистика",
+      "weapon": "Дрон",
+      "details": "В ночь на 22 декабря 2026 года Силы обороны Украины нанесли удар по железнодорожному мосту «Сиваш», соединяющему материковую часть Херсонской области с временно оккупированным Крымом. По данным Генерального штаба ВСУ, эта переправа является критическим звеном российской военной логистики и используется для снабжения южной группировки оккупационных войск. В сочетании с недавним выведением из строя железнодорожной части Крымского моста и ударом по автомобильному мосту через пролив Тонкий в Геническе поражение моста «Сиваш» системно осложняет переброску эшелонов с техникой, топливом и боеприпасами на полуостров и обратно.",
+      "source": "GeneralStaffZSU, Exilenova+"
+    },
+    "uk": {
+      "region": "Херсонська область / Крим",
+      "target": "Залізничний міст «Сиваш»",
+      "category": "Логістика",
+      "weapon": "Дрон",
+      "details": "У ніч на 22 грудня 2026 року Сили оборони України завдали удару по залізничному мосту «Сиваш», який з'єднує материкову частину Херсонської області з тимчасово окупованим Кримом. За даними Генерального штабу ЗСУ, ця переправа є критичною ланкою російської військової логістики та використовується для постачання південного угруповання окупаційних військ. У поєднанні з нещодавнім виведенням з ладу залізничної частини Кримського мосту та ударом по автомобільному мосту через протоку Тонка в Генічеську ураження мосту «Сиваш» системно ускладнює перекидання ешелонів із технікою, пальним і боєприпасами на півострів та у зворотному напрямку.",
+      "source": "GeneralStaffZSU, Exilenova+"
+    },
+    "en": {
+      "region": "Kherson Oblast / Crimea",
+      "target": "Sivash Railway Bridge",
+      "category": "Logistics",
+      "weapon": "UAV",
+      "details": "On the night of December 22, 2026, Ukrainian Defense Forces struck the Sivash railway bridge connecting mainland Kherson Oblast with temporarily occupied Crimea. According to the General Staff of the Armed Forces of Ukraine, the crossing is a critical link in Russia's military logistics network used to supply its southern troop grouping. Combined with the recent strike that disabled the railway span of the Crimean Bridge and the attack on the Tonkyi Strait road bridge in Henichesk, the hit on the Sivash bridge systematically disrupts Russian rail shipments of armor, fuel, and ammunition to and from the peninsula.",
+      "source": "GeneralStaffZSU, Exilenova+"
+    },
+    "id": 648
   }
 ];
