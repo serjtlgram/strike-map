@@ -18584,5 +18584,111 @@ const strikeData = [
       "source": "GeneralStaffZSU, Exilenova+"
     },
     "id": 648
+  },
+  {
+    "date": "23.12.2026",
+    "lat": 46.738,
+    "lng": 35.634,
+    "distance": 128,
+    "images": [
+      "images/domuzla_bridge_1.jpg",
+      "images/domuzla_bridge_2.jpg",
+      "images/domuzla_bridge_3.jpg",
+      "images/domuzla_bridge_4.jpg"
+    ],
+    "ru": {
+      "region": "Запорожская область, Приазовский р-н",
+      "target": "Автомобильный мост через реку Домузла",
+      "category": "Логистика",
+      "weapon": "Дрон",
+      "details": "В ночь на 23 декабря 2026 года Силы обороны Украины поразили автомобильный мост через реку Домузла в районе временно оккупированного посёлка Приазовское. Через этот населённый пункт проходит стратегическая трасса Р-280 Мелитополь — Бердянск, которая служит частью сухопутного коридора из Ростовской области РФ в Крым. Российские войска используют маршрут для переброски личного состава, бронетехники, топлива и боеприпасов для своей южной группировки. На опубликованных снимках видны сквозное пробитие дорожного полотна, разрушенные ограждения и следы взрыва под пролётами моста. Оккупационная администрация подтвердила повреждение переправы и перекрыла движение по мосту и объездной дороге, пустив транспорт через сам посёлок. Удар стал очередным шагом в кампании по нарушению российской военной логистики на юге.",
+      "source": "GeneralStaffZSU, Exilenova+, Supernova+"
+    },
+    "uk": {
+      "region": "Запорізька область, Приазовський р-н",
+      "target": "Автомобільний міст через річку Домузла",
+      "category": "Логістика",
+      "weapon": "Дрон",
+      "details": "У ніч на 23 грудня 2026 року Сили оборони України уразили автомобільний міст через річку Домузла в районі тимчасово окупованого селища Приазовське. Через цей населений пункт проходить стратегічна траса Р-280 Мелітополь — Бердянськ, яка є частиною сухопутного коридору з Ростовської області рф до Криму. Російські війська використовують маршрут для перекидання особового складу, бронетехніки, пального й боєприпасів для свого південного угруповання. На оприлюднених знімках видно наскрізне пробиття дорожнього полотна, зруйновані огорожі та сліди вибуху під прольотами мосту. Окупаційна адміністрація підтвердила пошкодження переправи та перекрила рух мостом і об'їзною дорогою, спрямувавши транспорт через селище. Удар став черговим кроком у кампанії з порушення ворожої логістики на півдні України.",
+      "source": "GeneralStaffZSU, Exilenova+, Supernova+"
+    },
+    "en": {
+      "region": "Zaporizhzhia Oblast, Pryazovske District",
+      "target": "Road Bridge over the Domuzla River",
+      "category": "Logistics",
+      "weapon": "UAV",
+      "details": "On the night of December 23, 2026, Ukrainian Defense Forces struck the road bridge over the Domuzla River near the temporarily occupied town of Pryazovske in Zaporizhzhia Oblast. The strategic R-280 Melitopol-Berdiansk highway runs through the area, forming part of the overland supply corridor linking Russia's Rostov Oblast with occupied Crimea. Russian forces rely on this route to move personnel, armored vehicles, fuel, and ammunition for their southern grouping. Published photographs show a gaping hole punched through the road deck, damaged guardrails, and blast marks beneath the bridge spans. Occupation authorities confirmed the strike and closed both the bridge and the nearby bypass road, forcing traffic to detour through Pryazovske. The attack adds further strain to Russia's military logistics network across southern Ukraine.",
+      "source": "GeneralStaffZSU, Exilenova+, Supernova+"
+    },
+    "id": 649
+  },
+  {
+    "date": "23.12.2026",
+    "lat": 50.0465,
+    "lng": 38.0009,
+    "distance": 127,
+    "ru": {
+      "region": "Белгородская область, Валуйский г.о.",
+      "target": "Автомобильный мост через реку Оскол",
+      "category": "Логистика",
+      "weapon": "Дрон",
+      "details": "В ночь на 23 декабря 2026 года Силы обороны Украины нанесли удар по автомобильному мосту через реку Оскол в районе хутора Бережанка Валуйского городского округа Белгородской области РФ. По данным Генерального штаба ВСУ, эта приграничная переправа задействована в системе материально-технического снабжения российских подразделений, действующих на Купянском направлении. По прилегающей дорожной сети к линии фронта перебрасываются военная техника, боеприпасы, горючее и пополнение. Выведение из строя или повреждение мостового перехода вблизи границы заставляет российское командование перестраивать маршруты подвоза, увеличивать плечо доставки и концентрировать колонны на более уязвимых обходных дорогах. Операция была проведена одновременно с поражением переправы через реку Домузла в Запорожской области.",
+      "source": "GeneralStaffZSU"
+    },
+    "uk": {
+      "region": "Бєлгородська область, Валуйський м.о.",
+      "target": "Автомобільний міст через річку Оскіл",
+      "category": "Логістика",
+      "weapon": "Дрон",
+      "details": "У ніч на 23 грудня 2026 року Сили оборони України завдали удару по автомобільному мосту через річку Оскіл у районі хутора Бережанка Валуйського міського округу Бєлгородської області рф. За даними Генерального штабу ЗСУ, ця прикордонна переправа залучена до системи матеріально-технічного забезпечення російських підрозділів, які діють на Куп'янському напрямку. Прилеглою дорожньою мережею до лінії фронту перекидаються військова техніка, боєприпаси, пальне та поповнення. Пошкодження мостового переходу поблизу кордону змушує російське командування перебудовувати маршрути підвезення, збільшувати плече доставки та концентрувати колони на вразливіших об'їзних дорогах. Операція відбулася одночасно з ураженням переправи через річку Домузла в Запорізькій області.",
+      "source": "GeneralStaffZSU"
+    },
+    "en": {
+      "region": "Belgorod Oblast, Valuyki Urban District",
+      "target": "Road Bridge over the Oskil River",
+      "category": "Logistics",
+      "weapon": "UAV",
+      "details": "On the night of December 23, 2026, Ukrainian Defense Forces struck the road bridge over the Oskil River near the hamlet of Berezhanka in the Valuyki district of Russia's Belgorod Oblast. According to the General Staff of the Armed Forces of Ukraine, this border-area crossing plays an important role in supplying Russian units operating along the Kupiansk front. Local roads connected to the bridge carry military vehicles, ammunition, fuel, and reinforcements toward the line of contact. Damaging the crossing forces Russian commanders to reroute supply convoys, lengthen delivery distances, and expose logistics traffic on fewer alternative roads. The strike was carried out simultaneously with the attack on the Domuzla River bridge in occupied Zaporizhzhia Oblast.",
+      "source": "GeneralStaffZSU"
+    },
+    "id": 650
+  },
+  {
+    "date": "23.12.2026",
+    "lat": 47.2814,
+    "lng": 39.7711,
+    "distance": 230,
+    "images": [
+      "images/rostov_mvd_mercury_1.jpg"
+    ],
+    "video": [
+      "video/rostov_mvd_mercury_1.mp4",
+      "video/rostov_mvd_mercury_2.mp4"
+    ],
+    "ru": {
+      "region": "Ростовская область, Ростов-на-Дону",
+      "target": "База снабжения МВД и склад «Меркурий»",
+      "category": "Логистика",
+      "weapon": "Дрон",
+      "details": "Вечером 23 декабря 2026 года Ростов-на-Дону подвергся массированной атаке ударных беспилотников. По сообщениям местных очевидцев и мониторинговых каналов, около 21:40 по московскому времени в городе прозвучала серия мощных взрывов, работали системы ПВО, а в ряде районов пропало электричество. Мэр города Александр Скрябин подтвердил последствия на земле в Первомайском районе, где расположены Северо-Кавказская база хранения ресурсов снабжения МВД РФ на улице Вятской и расположенный рядом оптово-складской комплекс «Меркурий» на улице Орской. После попадания в районе этих объектов вспыхнул крупный пожар. На опубликованных видеозаписях зафиксированы яркие вспышки детонации, зарево и поднимающийся столб дыма над промышленной зоной. Губернатор Юрий Слюсарь сообщил о пострадавших.",
+      "source": "ASupersharij, Exilenova+, Supernova+, ASTRA"
+    },
+    "uk": {
+      "region": "Ростовська область, Ростов-на-Дону",
+      "target": "База постачання МВС та склад «Меркурій»",
+      "category": "Логістика",
+      "weapon": "Дрон",
+      "details": "Увечері 23 грудня 2026 року Ростов-на-Дону зазнав масованої атаки ударних безпілотників. За повідомленнями місцевих очевидців і моніторингових каналів, близько 21:40 за московським часом у місті пролунала серія потужних вибухів, працювали засоби ППО, а в низці районів зникло світло. Мер міста Олександр Скрябін підтвердив наслідки на землі в Первомайському районі, де розташовані Північно-Кавказька база зберігання ресурсів постачання МВС рф на вулиці Вятській і сусідній оптово-складський комплекс «Меркурій» на вулиці Орській. Після влучання в районі цих об'єктів спалахнула велика пожежа. На оприлюднених відеозаписах зафіксовано яскраві спалахи детонації, заграву та стовп диму над промисловою зоною. Губернатор Юрій Слюсар повідомив про постраждалих.",
+      "source": "ASupersharij, Exilenova+, Supernova+, ASTRA"
+    },
+    "en": {
+      "region": "Rostov Oblast, Rostov-on-Don",
+      "target": "MVD Supply Base & Mercury Warehouse",
+      "category": "Logistics",
+      "weapon": "UAV",
+      "details": "On the evening of December 23, 2026, Rostov-on-Don came under a massive drone attack. According to local eyewitnesses and monitoring channels, a series of powerful explosions echoed across the city around 21:40 Moscow time as air defenses engaged incoming targets, while power outages were reported in several districts. Mayor Alexander Skryabin confirmed ground impacts in the Pervomaisky district, home to Russia's North Caucasian MVD supply storage base on Vyatskaya Street and the adjacent Mercury wholesale warehouse complex on Orskaya Street. A large fire erupted in the area following the impact. Eyewitness videos captured bright explosion flashes, a glowing skyline, and rising smoke over the industrial zone. Regional governor Yuri Slyusar reported casualties and emergency crews operating on site.",
+      "source": "ASupersharij, Exilenova+, Supernova+, ASTRA"
+    },
+    "id": 651
   }
 ];
